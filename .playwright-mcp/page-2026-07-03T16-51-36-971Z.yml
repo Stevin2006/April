@@ -1,0 +1,790 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19]:
+              - img
+          - generic [ref=e20]: IN
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Skip navigation
+      - generic [ref=e29]:
+        - search [ref=e30]:
+          - generic [ref=e32]:
+            - combobox "Search" [expanded] [ref=e35]
+            - button "Search" [ref=e36] [cursor=pointer]:
+              - generic [ref=e39]:
+                - img
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]:
+            - generic [ref=e47]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e52]:
+        - button "Settings" [ref=e57] [cursor=pointer]:
+          - generic [ref=e60]:
+            - img
+        - link "Sign in" [ref=e63] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&hl=en&ec=65620
+          - generic [ref=e67]:
+            - img
+          - generic [ref=e68]: Sign in
+  - navigation [ref=e72]:
+    - generic [ref=e73]:
+      - link "Home" [ref=e75] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e78]:
+          - img
+        - generic [ref=e79]: Home
+      - link "Shorts" [ref=e81] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e84]:
+          - img
+        - generic [ref=e85]: Shorts
+      - link "Subscriptions" [ref=e87] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e90]:
+          - img
+        - generic [ref=e91]: Subscriptions
+      - link "You" [ref=e93] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e96]:
+          - img
+        - generic [ref=e97]: You
+  - generic [ref=e98]:
+    - main [ref=e99]:
+      - generic [ref=e102]:
+        - generic [ref=e106]:
+          - tablist [ref=e108]:
+            - tab "All" [selected] [ref=e112] [cursor=pointer]:
+              - generic [ref=e114]: All
+            - tab "Music" [ref=e121] [cursor=pointer]:
+              - generic [ref=e123]: Music
+            - tab "Christmas carol" [ref=e130] [cursor=pointer]:
+              - generic [ref=e132]: Christmas carol
+            - tab "Lindsey Stirling" [ref=e139] [cursor=pointer]:
+              - generic [ref=e141]: Lindsey Stirling
+            - tab "Disha Vakani" [ref=e148] [cursor=pointer]:
+              - generic [ref=e150]: Disha Vakani
+            - tab "Gaming" [ref=e157] [cursor=pointer]:
+              - generic [ref=e159]: Gaming
+            - tab "Podcasts" [ref=e166] [cursor=pointer]:
+              - generic [ref=e168]: Podcasts
+            - tab "News" [ref=e175] [cursor=pointer]:
+              - generic [ref=e177]: News
+            - tab "Harry Potter" [ref=e184] [cursor=pointer]:
+              - generic [ref=e186]: Harry Potter
+            - tab "Theme music" [ref=e193] [cursor=pointer]:
+              - generic [ref=e195]: Theme music
+            - tab "Playlists" [ref=e202] [cursor=pointer]:
+              - generic [ref=e204]: Playlists
+            - tab "Tamil Cinema" [ref=e211] [cursor=pointer]:
+              - generic [ref=e213]: Tamil Cinema
+            - tab "Lo-fi" [ref=e220] [cursor=pointer]:
+              - generic [ref=e222]: Lo-fi
+            - tab "Dance-Pop" [ref=e229] [cursor=pointer]:
+              - generic [ref=e231]: Dance-Pop
+            - tab "Live" [ref=e238] [cursor=pointer]:
+              - generic [ref=e240]: Live
+            - tab "Instrumentals" [ref=e247] [cursor=pointer]:
+              - generic [ref=e249]: Instrumentals
+            - tab "Indian pop music" [ref=e256] [cursor=pointer]:
+              - generic [ref=e258]: Indian pop music
+            - tab "Telenovelas" [ref=e265] [cursor=pointer]:
+              - generic [ref=e267]: Telenovelas
+            - tab "Folk Music" [ref=e274] [cursor=pointer]:
+              - generic [ref=e276]: Folk Music
+            - tab "Gadgets" [ref=e283] [cursor=pointer]:
+              - generic [ref=e285]: Gadgets
+            - tab "Recently uploaded" [ref=e292] [cursor=pointer]:
+              - generic [ref=e294]: Recently uploaded
+          - generic [ref=e300]:
+            - button "Next" [ref=e302] [cursor=pointer]:
+              - generic [ref=e306]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e310]:
+          - generic [ref=e317] [cursor=pointer]:
+            - img [ref=e324]:
+              - generic [ref=e326]:
+                - img
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - link "Get Reliable, Accurate Data" [ref=e333]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrrVBluhHasnvO7rp1d8P18aisQvQ96yIhgG0--e2iRRkEAEgAGDlkuiD2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABpOa0owOoAwTIAwqqBNUBT9Ba8qHVQaglz6nXuPx7coVNRPKdUs2onbpQ9GNSw4Xh_LOnjTAEEGSOjCWFAU3FGIc3L5cH9OF7_NA31phwtHtrgR9eEJD_t0KzsKtCvH6JH-rM_hRy_p_c9QhumK-5bEzU7QdjShc0uuQhn7BXeKeuvICq1x8s8KhFgeHqGkvxmd9h9sshvbNvMQvtYhXAJS8rkdFZRglYwx4tFCM78bEOzb9ye9qfS3Tlsohz0u6HZscnygVwgCJcvZM0hJms7i18xRzzU7s_IPWD1fOMdLWh1Qr6iAWEpseGVJIFCQgTaAF4uc_pXKAGboAHxJnLXJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjQ-6bm-7aVA2ABmgktaHR0cHM6Ly9icmlnaHRkYXRhLmNvbS9scC93ZWItZGF0YS9zY3JhcGluZy0ysQk-GhHfMrL8ZMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCEboDBXZpdHBl0AsS0gwCEAHaDCYKCxCggbych4rG-IUBEgIBAxoNGISmx4ZUIO_jttmnBUABSgIQH5oNARKqDQJJTsgNAdIN4QNodHRwczovL2JyaWdodGRhdGEuY29tL2xwL3dlYi1kYXRhL3NjcmFwaW5nLTI_a3c9JmNwbj0yMjU2MjMyOTM0OCZ1dG1fbWF0Y2h0eXBlPSZ1dG1fbWF0Y2h0eXBlPSZjcV9zcmM9Z29vZ2xlX2FkcyZjcV9jbXA9MjI1NjIzMjkzNDgmY3FfdGVybT0mY3FfcGxhYz0mY3FfbmV0PSZjcV9wbHQ9Z3AmdXRtX3Rlcm09JnV0bV9jYW1wYWlnbj1XRF9BbGwtR2Vvc19EZW1hbmRfR2VuX1JNS1RfR2VuZXJpYyZ1dG1fc291cmNlPWFkd29yZHMmdXRtX21lZGl1bT1wcGMmdXRtX2NvbnRlbnQ9d2QtdmlzaXRvcnMtcm1rdC1kZW1hbmQtZ2VuJmhzYV9hY2M9MTM5MzE3NTQwMyZoc2FfY2FtPTIyNTYyMzI5MzQ4JmhzYV9ncnA9MTgyNDU1MjE4NjcxJmhzYV9hZD03NTIxNTQ0NTA0MzImaHNhX3NyYz0maHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIyNTYyMzI5MzQ4uBP___________8BiBQBsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1VdRijptINeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIyZKn5vu2lQMVunT1BR1Xoyi2EAEYASAAEgKGHvD_BwE&num=1&cid=CAASwgHkaIm_jVS2gj_igTonpWVr2YS6ODU4YjDpQ0GH7cH9raR-wQDIpobbDKhqnLojai7Kk8Sxqmiup0FrGDK_WCq6majeDVpDujaQwc8new39oEV9MQuiBUOpVdscPNbG4eYOk5TwLXNpExYs5dBlRZ4coHUzUlc4wVu3coTT0A_zMNh9NuAQsXPjlpwPHRxzMVnljgwnBxosMvs2Wg3xV_ta_hK388Ht0WWs03mBmTmLY-nh1TfwgD9lsIpvwXIipo_dxw&sig=AOD64_3qzNLTdDoJPsidKNz47dAGmyBpnQ&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - link "Stop maintaining scrapers—Bright Data handles it while you focus on results." [ref=e336]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrrVBluhHasnvO7rp1d8P18aisQvQ96yIhgG0--e2iRRkEAEgAGDlkuiD2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABpOa0owOoAwTIAwqqBNUBT9Ba8qHVQaglz6nXuPx7coVNRPKdUs2onbpQ9GNSw4Xh_LOnjTAEEGSOjCWFAU3FGIc3L5cH9OF7_NA31phwtHtrgR9eEJD_t0KzsKtCvH6JH-rM_hRy_p_c9QhumK-5bEzU7QdjShc0uuQhn7BXeKeuvICq1x8s8KhFgeHqGkvxmd9h9sshvbNvMQvtYhXAJS8rkdFZRglYwx4tFCM78bEOzb9ye9qfS3Tlsohz0u6HZscnygVwgCJcvZM0hJms7i18xRzzU7s_IPWD1fOMdLWh1Qr6iAWEpseGVJIFCQgTaAF4uc_pXKAGboAHxJnLXJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjQ-6bm-7aVA2ABmgktaHR0cHM6Ly9icmlnaHRkYXRhLmNvbS9scC93ZWItZGF0YS9zY3JhcGluZy0ysQk-GhHfMrL8ZMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCEboDBXZpdHBl0AsS0gwCEAHaDCYKCxCggbych4rG-IUBEgIBAxoNGISmx4ZUIO_jttmnBUABSgIQH5oNARKqDQJJTsgNAdIN4QNodHRwczovL2JyaWdodGRhdGEuY29tL2xwL3dlYi1kYXRhL3NjcmFwaW5nLTI_a3c9JmNwbj0yMjU2MjMyOTM0OCZ1dG1fbWF0Y2h0eXBlPSZ1dG1fbWF0Y2h0eXBlPSZjcV9zcmM9Z29vZ2xlX2FkcyZjcV9jbXA9MjI1NjIzMjkzNDgmY3FfdGVybT0mY3FfcGxhYz0mY3FfbmV0PSZjcV9wbHQ9Z3AmdXRtX3Rlcm09JnV0bV9jYW1wYWlnbj1XRF9BbGwtR2Vvc19EZW1hbmRfR2VuX1JNS1RfR2VuZXJpYyZ1dG1fc291cmNlPWFkd29yZHMmdXRtX21lZGl1bT1wcGMmdXRtX2NvbnRlbnQ9d2QtdmlzaXRvcnMtcm1rdC1kZW1hbmQtZ2VuJmhzYV9hY2M9MTM5MzE3NTQwMyZoc2FfY2FtPTIyNTYyMzI5MzQ4JmhzYV9ncnA9MTgyNDU1MjE4NjcxJmhzYV9hZD03NTIxNTQ0NTA0MzImaHNhX3NyYz0maHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIyNTYyMzI5MzQ4uBP___________8BiBQBsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1VdRijptINeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIyZKn5vu2lQMVunT1BR1Xoyi2EAEYASAAEgKGHvD_BwE&num=1&cid=CAASwgHkaIm_jVS2gj_igTonpWVr2YS6ODU4YjDpQ0GH7cH9raR-wQDIpobbDKhqnLojai7Kk8Sxqmiup0FrGDK_WCq6majeDVpDujaQwc8new39oEV9MQuiBUOpVdscPNbG4eYOk5TwLXNpExYs5dBlRZ4coHUzUlc4wVu3coTT0A_zMNh9NuAQsXPjlpwPHRxzMVnljgwnBxosMvs2Wg3xV_ta_hK388Ht0WWs03mBmTmLY-nh1TfwgD9lsIpvwXIipo_dxw&sig=AOD64_3qzNLTdDoJPsidKNz47dAGmyBpnQ&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e337]:
+                  - generic [ref=e339]:
+                    - generic [ref=e340]: Sponsored
+                    - text: ·
+                  - generic [ref=e341]: Bright Data
+              - button "My Ad Center" [ref=e344]:
+                - generic [ref=e348]:
+                  - img
+          - generic [ref=e355] [cursor=pointer]:
+            - link [ref=e356]:
+              - /url: /watch?v=1O0kFDyZ2Ik&list=RD1O0kFDyZ2Ik&start_radio=1&pp=oAcB
+              - generic [ref=e362]:
+                - generic [ref=e365]:
+                  - img
+                - generic [ref=e366]: 1:26
+            - generic [ref=e368]:
+              - button "Go to channel 7clouds" [ref=e372]
+              - generic [ref=e376]:
+                - heading "John Williams - Carol of the Bells (Lyrics)" [level=3] [ref=e377]:
+                  - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 26 seconds" [ref=e378]:
+                    - /url: /watch?v=1O0kFDyZ2Ik&list=RD1O0kFDyZ2Ik&start_radio=1&pp=oAcB
+                    - text: John Williams - Carol of the Bells (Lyrics)
+                - generic [ref=e380]:
+                  - group [ref=e381]:
+                    - link "7clouds" [ref=e384]:
+                      - /url: /@7clouds
+                      - text: 7clouds
+                      - img [ref=e387]:
+                        - generic [ref=e389]:
+                          - img
+                  - group [ref=e390]:
+                    - generic [ref=e391]: 453K views
+                    - generic [ref=e392]: •
+                    - generic "1 year ago" [ref=e393]
+              - button "More actions" [ref=e396]:
+                - generic [ref=e400]:
+                  - img
+          - generic [ref=e407] [cursor=pointer]:
+            - link [ref=e408]:
+              - /url: /watch?v=7AW6ORQLWvU
+              - generic [ref=e415]: 19:07
+            - generic [ref=e417]:
+              - button "Go to channel Aleena Rais Live" [ref=e421]
+              - generic [ref=e425]:
+                - heading "If You Know These 36 Words, Your English is EXCELLENT!" [level=3] [ref=e426]:
+                  - link "If You Know These 36 Words, Your English is EXCELLENT! 19 minutes" [ref=e427]:
+                    - /url: /watch?v=7AW6ORQLWvU
+                    - text: If You Know These 36 Words, Your English is EXCELLENT!
+                - generic [ref=e429]:
+                  - group [ref=e430]:
+                    - link "Aleena Rais Live" [ref=e433]:
+                      - /url: /@AleenaRaisLive
+                      - text: Aleena Rais Live
+                      - img [ref=e436]:
+                        - generic [ref=e438]:
+                          - img
+                  - group [ref=e439]:
+                    - generic [ref=e440]: 4.4M views
+                    - generic [ref=e441]: •
+                    - generic "3 months ago" [ref=e442]
+              - button "More actions" [ref=e445]:
+                - generic [ref=e449]:
+                  - img
+          - generic [ref=e456] [cursor=pointer]:
+            - link [ref=e457]:
+              - /url: /watch?v=7x2DOA3EI8k&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e464]: 31:34
+            - generic [ref=e466]:
+              - button "Go to channel Du Cinema" [ref=e470]
+              - generic [ref=e474]:
+                - heading "when an audition changed cinema forever" [level=3] [ref=e475]:
+                  - link "when an audition changed cinema forever 31 minutes" [ref=e476]:
+                    - /url: /watch?v=7x2DOA3EI8k&pp=ugUEEgJlbg%3D%3D
+                    - text: when an audition changed cinema forever
+                - generic [ref=e478]:
+                  - group [ref=e479]:
+                    - link "Du Cinema" [ref=e482]:
+                      - /url: /@DuCinema1
+                      - text: Du Cinema
+                      - img [ref=e485]:
+                        - generic [ref=e487]:
+                          - img
+                  - group [ref=e488]:
+                    - generic [ref=e489]: 305K views
+                    - generic [ref=e490]: •
+                    - generic "1 month ago" [ref=e491]
+              - button "More actions" [ref=e494]:
+                - generic [ref=e498]:
+                  - img
+          - generic [ref=e505]:
+            - heading "Shorts" [level=2] [ref=e508]:
+              - generic [ref=e511]:
+                - img
+              - generic [ref=e514]: Shorts
+            - generic [ref=e517]:
+              - generic [ref=e521]:
+                - link [ref=e522] [cursor=pointer]:
+                  - /url: /shorts/Unxt6otggQk
+                - generic [ref=e526] [cursor=pointer]:
+                  - link "👰🏼‍♀️Wifeyy💎🫀🫂🌎..!!…" [ref=e527]:
+                    - /url: /shorts/Unxt6otggQk
+                  - generic [ref=e528]: 7.4M views
+                - button "More actions" [ref=e530] [cursor=pointer]:
+                  - generic [ref=e534]:
+                    - img
+              - generic [ref=e541]:
+                - link [ref=e542] [cursor=pointer]:
+                  - /url: /shorts/wn6gsUg9zTM
+                - generic [ref=e546] [cursor=pointer]:
+                  - link "\"Carol of the bells\" like never before?" [ref=e547]:
+                    - /url: /shorts/wn6gsUg9zTM
+                  - generic [ref=e548]: 22M views
+                - button "More actions" [ref=e550] [cursor=pointer]:
+                  - generic [ref=e554]:
+                    - img
+              - generic [ref=e561]:
+                - link [ref=e562] [cursor=pointer]:
+                  - /url: /shorts/WUSF6yXk2Gw
+                - generic [ref=e566] [cursor=pointer]:
+                  - link "Afghan Jalebi || Girls Dance || WhatsApp (Lyrics) Dance Status ||…" [ref=e567]:
+                    - /url: /shorts/WUSF6yXk2Gw
+                  - generic [ref=e568]: 4.9M views
+                - button "More actions" [ref=e570] [cursor=pointer]:
+                  - generic [ref=e574]:
+                    - img
+          - generic [ref=e581] [cursor=pointer]:
+            - link [ref=e582]:
+              - /url: /watch?v=s0mjO2RI4pE&list=RDs0mjO2RI4pE&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e588]:
+                - generic [ref=e591]:
+                  - img
+                - generic [ref=e592]: 2:18
+            - generic [ref=e594]:
+              - button "Go to channel h4rxo" [ref=e598]
+              - generic [ref=e602]:
+                - heading "Alexander rybak - fairy tale (lyrics) trending song" [level=3] [ref=e603]:
+                  - link "Alexander rybak - fairy tale (lyrics) trending song 2 minutes, 18 seconds" [ref=e604]:
+                    - /url: /watch?v=s0mjO2RI4pE&list=RDs0mjO2RI4pE&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Alexander rybak - fairy tale (lyrics) trending song
+                - generic [ref=e606]:
+                  - group [ref=e607]:
+                    - link "h4rxo" [ref=e610]:
+                      - /url: /@h4rxo158
+                  - group [ref=e611]:
+                    - generic [ref=e612]: 46M views
+                    - generic [ref=e613]: •
+                    - generic "4 years ago" [ref=e614]
+              - button "More actions" [ref=e617]:
+                - generic [ref=e621]:
+                  - img
+          - generic [ref=e628] [cursor=pointer]:
+            - link [ref=e629]:
+              - /url: /watch?v=c2Y2-RH3jXI&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e636]: 25:18
+            - generic [ref=e638]:
+              - button "Go to channel Quizify Space" [ref=e642]
+              - generic [ref=e646]:
+                - heading "The ULTIMATE 101-Question Brain Quiz Challenge! 🧠 | Flags, Riddles, GK & More!" [level=3] [ref=e647]:
+                  - link "The ULTIMATE 101-Question Brain Quiz Challenge! 🧠 | Flags, Riddles, GK & More! 25 minutes" [ref=e648]:
+                    - /url: /watch?v=c2Y2-RH3jXI&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: The ULTIMATE 101-Question Brain Quiz Challenge! 🧠 | Flags, Riddles, GK & More!
+                - generic [ref=e650]:
+                  - group [ref=e651]:
+                    - link "Quizify Space" [ref=e654]:
+                      - /url: /@QuizifySpace
+                  - group [ref=e655]:
+                    - generic [ref=e656]: 601 views
+                    - generic [ref=e657]: •
+                    - generic "3 days ago" [ref=e658]
+              - button "More actions" [ref=e661]:
+                - generic [ref=e665]:
+                  - img
+          - generic [ref=e672]:
+            - heading "Shorts" [level=2] [ref=e675]:
+              - generic [ref=e678]:
+                - img
+              - generic [ref=e681]: Shorts
+            - generic [ref=e684]:
+              - generic [ref=e688]:
+                - link [ref=e689] [cursor=pointer]:
+                  - /url: /shorts/jf4adc_IzaI
+                - generic [ref=e693] [cursor=pointer]:
+                  - link "Ranking the best violin sounds with music moment…" [ref=e694]:
+                    - /url: /shorts/jf4adc_IzaI
+                  - generic [ref=e695]: 3.8M views
+                - button "More actions" [ref=e697] [cursor=pointer]:
+                  - generic [ref=e701]:
+                    - img
+              - generic [ref=e708]:
+                - link [ref=e709] [cursor=pointer]:
+                  - /url: /shorts/UepQUl_CubA
+                - generic [ref=e713] [cursor=pointer]:
+                  - link "Class Leader Alaparaigal 🤣| Wait till end | Share with your friends 😂…" [ref=e714]:
+                    - /url: /shorts/UepQUl_CubA
+                  - generic [ref=e715]: 3.9M views
+                - button "More actions" [ref=e717] [cursor=pointer]:
+                  - generic [ref=e721]:
+                    - img
+              - generic [ref=e728]:
+                - link [ref=e729] [cursor=pointer]:
+                  - /url: /shorts/rcQ_OLJ0vzk
+                - generic [ref=e733] [cursor=pointer]:
+                  - 'link "Carols of the bells (lyrics)~Music Cinnamon #lyrics Talent 💯❤️" [ref=e734]':
+                    - /url: /shorts/rcQ_OLJ0vzk
+                  - generic [ref=e735]: 20M views
+                - button "More actions" [ref=e737] [cursor=pointer]:
+                  - generic [ref=e741]:
+                    - img
+          - generic [ref=e748] [cursor=pointer]:
+            - link [ref=e749]:
+              - /url: /watch?v=iNyUmbmQQZg
+              - generic [ref=e756]: 5:19
+            - generic [ref=e758]:
+              - button "Go to channel TED-Ed" [ref=e762]
+              - generic [ref=e766]:
+                - heading "Is it normal to talk to yourself?" [level=3] [ref=e767]:
+                  - link "Is it normal to talk to yourself? 5 minutes, 19 seconds" [ref=e768]:
+                    - /url: /watch?v=iNyUmbmQQZg
+                    - text: Is it normal to talk to yourself?
+                - generic [ref=e770]:
+                  - group [ref=e771]:
+                    - link "TED-Ed" [ref=e774]:
+                      - /url: /@TEDEd
+                      - text: TED-Ed
+                      - img [ref=e777]:
+                        - generic [ref=e779]:
+                          - img
+                  - group [ref=e780]:
+                    - generic [ref=e781]: 11M views
+                    - generic [ref=e782]: •
+                    - generic "3 years ago" [ref=e783]
+              - button "More actions" [ref=e786]:
+                - generic [ref=e790]:
+                  - img
+          - generic [ref=e797] [cursor=pointer]:
+            - link [ref=e798]:
+              - /url: /watch?v=9Q7cR8G4BaI&list=RD9Q7cR8G4BaI&start_radio=1&pp=oAcB
+              - generic [ref=e804]:
+                - generic [ref=e807]:
+                  - img
+                - generic [ref=e808]: 3:51
+            - generic [ref=e810]:
+              - button "Go to channel Vibe Music" [ref=e814]
+              - generic [ref=e818]:
+                - heading "Brandon Lake - That's Who I Praise (Lyrics)" [level=3] [ref=e819]:
+                  - link "Brandon Lake - That's Who I Praise (Lyrics) 3 minutes, 51 seconds" [ref=e820]:
+                    - /url: /watch?v=9Q7cR8G4BaI&list=RD9Q7cR8G4BaI&start_radio=1&pp=oAcB
+                    - text: Brandon Lake - That's Who I Praise (Lyrics)
+                - generic [ref=e822]:
+                  - group [ref=e823]:
+                    - link "Vibe Music" [ref=e826]:
+                      - /url: /@vibemusic.
+                      - text: Vibe Music
+                      - img [ref=e829]:
+                        - generic [ref=e831]:
+                          - img
+                  - group [ref=e832]:
+                    - generic [ref=e833]: 2.7M views
+                    - generic [ref=e834]: •
+                    - generic "1 year ago" [ref=e835]
+              - button "More actions" [ref=e838]:
+                - generic [ref=e842]:
+                  - img
+          - generic [ref=e849] [cursor=pointer]:
+            - link [ref=e850]:
+              - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+              - generic [ref=e856]:
+                - generic [ref=e859]:
+                  - img
+                - generic [ref=e860]: 3:07
+            - generic [ref=e862]:
+              - button "Go to channel Lindsey Stirling" [ref=e866]
+              - generic [ref=e870]:
+                - heading "Lindsey Stirling - Carol of the Bells (Official Music Video)" [level=3] [ref=e871]:
+                  - link "Lindsey Stirling - Carol of the Bells (Official Music Video) 3 minutes, 7 seconds" [ref=e872]:
+                    - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+                    - text: Lindsey Stirling - Carol of the Bells (Official Music Video)
+                - generic [ref=e874]:
+                  - group [ref=e875]:
+                    - link "Lindsey Stirling" [ref=e878]:
+                      - /url: /channel/UCyC_4jvPzLiSkJkLIkA7B8g
+                      - text: Lindsey Stirling
+                      - img [ref=e881]:
+                        - generic [ref=e883]:
+                          - img
+                  - group [ref=e884]:
+                    - generic [ref=e885]: 194M views
+                    - generic [ref=e886]: •
+                    - generic "8 years ago" [ref=e887]
+              - button "More actions" [ref=e890]:
+                - generic [ref=e894]:
+                  - img
+          - generic [ref=e901] [cursor=pointer]:
+            - link [ref=e902]:
+              - /url: /watch?v=rz8HnajkPt4&list=RDrz8HnajkPt4&start_radio=1&pp=oAcB
+              - generic [ref=e908]:
+                - generic [ref=e911]:
+                  - img
+                - generic [ref=e912]: 1:07:14
+            - generic [ref=e914]:
+              - link "Collaboration channels" [ref=e916]
+              - generic [ref=e933]:
+                - heading "(playlist) i fell in love with you" [level=3] [ref=e934]:
+                  - link "(playlist) i fell in love with you 1 hour, 7 minutes" [ref=e935]:
+                    - /url: /watch?v=rz8HnajkPt4&list=RDrz8HnajkPt4&start_radio=1&pp=oAcB
+                    - text: (playlist) i fell in love with you
+                - generic [ref=e937]:
+                  - group [ref=e938]:
+                    - generic [ref=e939]: Celestara and I Wanna Be Yours
+                  - group [ref=e940]:
+                    - generic [ref=e941]: 2.3M views
+                    - generic [ref=e942]: •
+                    - generic "10 months ago" [ref=e943]
+              - button "More actions" [ref=e946]:
+                - generic [ref=e950]:
+                  - img
+          - generic [ref=e957] [cursor=pointer]:
+            - link [ref=e958]:
+              - /url: /watch?v=XdxST-cUM2k&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e965]: 3:10
+            - generic [ref=e967]:
+              - button "Go to channel TIPS TAMIL TECH (OFFICIAL)" [ref=e971]
+              - generic [ref=e975]:
+                - heading "How to link Email ID to Aadhaar Card Free Process || Link Email ID to Aadhaar for free 2026 ||" [level=3] [ref=e976]:
+                  - link "How to link Email ID to Aadhaar Card Free Process || Link Email ID to Aadhaar for free 2026 || 3 minutes, 10 seconds" [ref=e977]:
+                    - /url: /watch?v=XdxST-cUM2k&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: How to link Email ID to Aadhaar Card Free Process || Link Email ID to Aadhaar for free 2026 ||
+                - generic [ref=e979]:
+                  - group [ref=e980]:
+                    - link "TIPS TAMIL TECH (OFFICIAL)" [ref=e983]:
+                      - /url: /@TipsTamilTechofficial
+                  - group [ref=e984]:
+                    - generic [ref=e985]: 304 views
+                    - generic [ref=e986]: •
+                    - generic "2 days ago" [ref=e987]
+                  - group [ref=e988]:
+                    - generic [ref=e991]:
+                      - generic [ref=e994]:
+                        - img
+                      - generic [ref=e995]: Auto-dubbed
+              - button "More actions" [ref=e998]:
+                - generic [ref=e1002]:
+                  - img
+          - generic [ref=e1009] [cursor=pointer]:
+            - link [ref=e1010]:
+              - /url: /watch?v=RPassbDKT4s&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1017]: 16:18
+            - generic [ref=e1019]:
+              - button "Go to channel KK Create" [ref=e1023]
+              - generic [ref=e1027]:
+                - heading "Life inside WORLD'S WETTEST place!" [level=3] [ref=e1028]:
+                  - link "Life inside WORLD'S WETTEST place! 16 minutes" [ref=e1029]:
+                    - /url: /watch?v=RPassbDKT4s&pp=ugUEEgJlbg%3D%3D
+                    - text: Life inside WORLD'S WETTEST place!
+                - generic [ref=e1031]:
+                  - group [ref=e1032]:
+                    - link "KK Create" [ref=e1035]:
+                      - /url: /@kk.create.original
+                      - text: KK Create
+                      - img [ref=e1038]:
+                        - generic [ref=e1040]:
+                          - img
+                  - group [ref=e1041]:
+                    - generic [ref=e1042]: 10M views
+                    - generic [ref=e1043]: •
+                    - generic "1 year ago" [ref=e1044]
+                  - group [ref=e1045]:
+                    - generic [ref=e1048]:
+                      - generic [ref=e1051]:
+                        - img
+                      - generic [ref=e1052]: Dubbed
+              - button "More actions" [ref=e1055]:
+                - generic [ref=e1059]:
+                  - img
+          - generic [ref=e1066] [cursor=pointer]:
+            - link [ref=e1067]:
+              - /url: /watch?v=lJzVc2uN5tc&list=RDlJzVc2uN5tc&start_radio=1&pp=oAcB
+              - generic [ref=e1073]:
+                - generic [ref=e1076]:
+                  - img
+                - generic [ref=e1077]: 15:42
+            - generic [ref=e1079]:
+              - button "Go to channel Jolie Lyrics" [ref=e1083]
+              - generic [ref=e1087]:
+                - heading "A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics)" [level=3] [ref=e1088]:
+                  - link "A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics) 15 minutes" [ref=e1089]:
+                    - /url: /watch?v=lJzVc2uN5tc&list=RDlJzVc2uN5tc&start_radio=1&pp=oAcB
+                    - text: A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics)
+                - generic [ref=e1091]:
+                  - group [ref=e1092]:
+                    - link "Jolie Lyrics" [ref=e1095]:
+                      - /url: /@JolieLyrics-j6o
+                  - group [ref=e1096]:
+                    - generic [ref=e1097]: 7.2M views
+                    - generic [ref=e1098]: •
+                    - generic "1 year ago" [ref=e1099]
+              - button "More actions" [ref=e1102]:
+                - generic [ref=e1106]:
+                  - img
+          - generic [ref=e1113] [cursor=pointer]:
+            - link [ref=e1114]:
+              - /url: /watch?v=P_kny8X0pAA
+              - generic [ref=e1121]: 13:28
+            - generic [ref=e1123]:
+              - button "Go to channel Awesome World 어썸월드" [ref=e1127]
+              - generic [ref=e1131]:
+                - heading "Koreans Try To Pronounce HARDEST Indian names l Feat. Ghost9" [level=3] [ref=e1132]:
+                  - link "Koreans Try To Pronounce HARDEST Indian names l Feat. Ghost9 13 minutes, 28 seconds" [ref=e1133]:
+                    - /url: /watch?v=P_kny8X0pAA
+                    - text: Koreans Try To Pronounce HARDEST Indian names l Feat. Ghost9
+                - generic [ref=e1135]:
+                  - group [ref=e1136]:
+                    - link "Awesome World 어썸월드" [ref=e1139]:
+                      - /url: /@awesomeworld12
+                  - group [ref=e1140]:
+                    - generic [ref=e1141]: 6.7M views
+                    - generic [ref=e1142]: •
+                    - generic "2 years ago" [ref=e1143]
+              - button "More actions" [ref=e1146]:
+                - generic [ref=e1150]:
+                  - img
+          - generic [ref=e1157] [cursor=pointer]:
+            - link [ref=e1158]:
+              - /url: /watch?v=LNBn2BWWtU0
+              - generic [ref=e1165]: 18:42
+            - generic [ref=e1167]:
+              - button "Go to channel Satvic Movement" [ref=e1171]
+              - generic [ref=e1175]:
+                - heading "5 Daily Habits Destroying Your Brain Health and Memory (Most People Do All 5)" [level=3] [ref=e1176]:
+                  - link "5 Daily Habits Destroying Your Brain Health and Memory (Most People Do All 5) 18 minutes" [ref=e1177]:
+                    - /url: /watch?v=LNBn2BWWtU0
+                    - text: 5 Daily Habits Destroying Your Brain Health and Memory (Most People Do All 5)
+                - generic [ref=e1179]:
+                  - group [ref=e1180]:
+                    - link "Satvic Movement" [ref=e1183]:
+                      - /url: /@SatvicMovement
+                      - text: Satvic Movement
+                      - img [ref=e1186]:
+                        - generic [ref=e1188]:
+                          - img
+                  - group [ref=e1189]:
+                    - generic [ref=e1190]: 800K views
+                    - generic [ref=e1191]: •
+                    - generic "7 days ago" [ref=e1192]
+              - button "More actions" [ref=e1195]:
+                - generic [ref=e1199]:
+                  - img
+          - generic [ref=e1206] [cursor=pointer]:
+            - link [ref=e1207]:
+              - /url: /watch?v=LnOmSg5ET5k&list=RDLnOmSg5ET5k&start_radio=1&pp=oAcB
+              - generic [ref=e1213]:
+                - generic [ref=e1216]:
+                  - img
+                - generic [ref=e1217]: 4:03
+            - generic [ref=e1219]:
+              - button "Go to channel Tips Tamil" [ref=e1223]
+              - generic [ref=e1227]:
+                - heading "Aga Naga - Lyrical | Ponniyin Selvan Part-2 | @ARRahman | Karthi, Trisha | Shakthisree Gopalan" [level=3] [ref=e1228]:
+                  - link "Aga Naga - Lyrical | Ponniyin Selvan Part-2 | @ARRahman | Karthi, Trisha | Shakthisree Gopalan 4 minutes, 3 seconds" [ref=e1229]:
+                    - /url: /watch?v=LnOmSg5ET5k&list=RDLnOmSg5ET5k&start_radio=1&pp=oAcB
+                    - text: Aga Naga - Lyrical | Ponniyin Selvan Part-2 | @ARRahman | Karthi, Trisha | Shakthisree Gopalan
+                - generic [ref=e1231]:
+                  - group [ref=e1232]:
+                    - link "Tips Tamil" [ref=e1235]:
+                      - /url: /@TipsTamil
+                      - text: Tips Tamil
+                      - img [ref=e1238]:
+                        - generic [ref=e1240]:
+                          - img
+                  - group [ref=e1241]:
+                    - generic [ref=e1242]: 694K views
+                    - generic [ref=e1243]: •
+                    - generic "4 months ago" [ref=e1244]
+              - button "More actions" [ref=e1247]:
+                - generic [ref=e1251]:
+                  - img
+          - generic [ref=e1258] [cursor=pointer]:
+            - link [ref=e1259]:
+              - /url: /watch?v=YpF6N-tL70Y&list=RDYpF6N-tL70Y&start_radio=1&pp=oAcB
+              - generic [ref=e1265]:
+                - generic [ref=e1268]:
+                  - img
+                - generic [ref=e1269]: 59:41
+            - generic [ref=e1271]:
+              - button "Go to channel Pixel Peace" [ref=e1275]
+              - generic [ref=e1279]:
+                - heading "Fall Grounds at Hogwarts | Harry Potter Music and Ambience from Hogwarts Legacy" [level=3] [ref=e1280]:
+                  - link "Fall Grounds at Hogwarts | Harry Potter Music and Ambience from Hogwarts Legacy 59 minutes" [ref=e1281]:
+                    - /url: /watch?v=YpF6N-tL70Y&list=RDYpF6N-tL70Y&start_radio=1&pp=oAcB
+                    - text: Fall Grounds at Hogwarts | Harry Potter Music and Ambience from Hogwarts Legacy
+                - generic [ref=e1283]:
+                  - group [ref=e1284]:
+                    - link "Pixel Peace" [ref=e1287]:
+                      - /url: /@Pixel-Peace
+                  - group [ref=e1288]:
+                    - generic [ref=e1289]: 3.2M views
+                    - generic [ref=e1290]: •
+                    - generic "1 year ago" [ref=e1291]
+              - button "More actions" [ref=e1294]:
+                - generic [ref=e1298]:
+                  - img
+          - generic [ref=e1305] [cursor=pointer]:
+            - link [ref=e1306]:
+              - /url: /watch?v=u4w36qKZu3I&list=RDu4w36qKZu3I&start_radio=1&pp=oAcB
+              - generic [ref=e1312]:
+                - generic [ref=e1315]:
+                  - img
+                - generic [ref=e1316]: 24:09
+            - generic [ref=e1318]:
+              - button "Go to channel Berges Sonza" [ref=e1322]
+              - generic [ref=e1326]:
+                - heading "Dominic Fike - Babydoll (Lyrics)" [level=3] [ref=e1327]:
+                  - link "Dominic Fike - Babydoll (Lyrics) 24 minutes" [ref=e1328]:
+                    - /url: /watch?v=u4w36qKZu3I&list=RDu4w36qKZu3I&start_radio=1&pp=oAcB
+                    - text: Dominic Fike - Babydoll (Lyrics)
+                - generic [ref=e1330]:
+                  - group [ref=e1331]:
+                    - link "Berges Sonza" [ref=e1334]:
+                      - /url: /@BergesSonza
+                  - group [ref=e1335]:
+                    - generic [ref=e1336]: 670K views
+                    - generic [ref=e1337]: •
+                    - generic "3 months ago" [ref=e1338]
+              - button "More actions" [ref=e1341]:
+                - generic [ref=e1345]:
+                  - img
+          - generic [ref=e1352] [cursor=pointer]:
+            - link [ref=e1353]:
+              - /url: /watch?v=ZGWSPeV3m68
+              - generic [ref=e1360]: 1:34
+            - generic [ref=e1362]:
+              - button "Go to channel Cinmaboyyy" [ref=e1366]
+              - generic [ref=e1370]:
+                - heading "Mahaan || Use Headphones 🎧 || Karthik Subbaraj || Chiyyan Vikram || Dhruv Vikram ||" [level=3] [ref=e1371]:
+                  - link "Mahaan || Use Headphones 🎧 || Karthik Subbaraj || Chiyyan Vikram || Dhruv Vikram || 1 minute, 34 seconds" [ref=e1372]:
+                    - /url: /watch?v=ZGWSPeV3m68
+                    - text: Mahaan || Use Headphones 🎧 || Karthik Subbaraj || Chiyyan Vikram || Dhruv Vikram ||
+                - generic [ref=e1374]:
+                  - group [ref=e1375]:
+                    - link "Cinmaboyyy" [ref=e1378]:
+                      - /url: /@cinmaboyyy
+                  - group [ref=e1379]:
+                    - generic [ref=e1380]: 45K views
+                    - generic [ref=e1381]: •
+                    - generic "2 weeks ago" [ref=e1382]
+              - button "More actions" [ref=e1385]:
+                - generic [ref=e1389]:
+                  - img
+          - generic [ref=e1396] [cursor=pointer]:
+            - link [ref=e1397]:
+              - /url: /watch?v=ASCMw-UCafA&list=RDASCMw-UCafA&start_radio=1&pp=oAcB
+              - generic [ref=e1403]:
+                - generic [ref=e1406]:
+                  - img
+                - generic [ref=e1407]: 1:00:26
+            - generic [ref=e1409]:
+              - button "Go to channel 달밤의 오보에 Moonlight Oboe" [ref=e1413]
+              - generic [ref=e1417]:
+                - heading "[oboe cover] 1Hours Studio Ghibli Animation OST No middle Ads" [level=3] [ref=e1418]:
+                  - link "[oboe cover] 1Hours Studio Ghibli Animation OST No middle Ads 1 hour" [ref=e1419]:
+                    - /url: /watch?v=ASCMw-UCafA&list=RDASCMw-UCafA&start_radio=1&pp=oAcB
+                    - text: "[oboe cover] 1Hours Studio Ghibli Animation OST No middle Ads"
+                - generic [ref=e1421]:
+                  - group [ref=e1422]:
+                    - link "달밤의 오보에 Moonlight Oboe" [ref=e1425]:
+                      - /url: /@MoonlightOboe
+                  - group [ref=e1426]:
+                    - generic [ref=e1427]: 18M views
+                    - generic [ref=e1428]: •
+                    - generic "5 years ago" [ref=e1429]
+              - button "More actions" [ref=e1432]:
+                - generic [ref=e1436]:
+                  - img
+          - generic [ref=e1443] [cursor=pointer]:
+            - link [ref=e1444]:
+              - /url: /watch?v=DZIASl9q90s&pp=ugUEEgJlbtIHCQlMCwGHKiGM7w%3D%3D
+              - generic [ref=e1451]: 27:53
+            - generic [ref=e1453]:
+              - button "Go to channel MrBeast" [ref=e1457]
+              - generic [ref=e1461]:
+                - heading "Beat Neymar, Win $500,000" [level=3] [ref=e1462]:
+                  - link "Beat Neymar, Win $500,000 27 minutes" [ref=e1463]:
+                    - /url: /watch?v=DZIASl9q90s&pp=ugUEEgJlbtIHCQlMCwGHKiGM7w%3D%3D
+                    - text: Beat Neymar, Win $500,000
+                - generic [ref=e1465]:
+                  - group [ref=e1466]:
+                    - link "MrBeast" [ref=e1469]:
+                      - /url: /@MrBeast
+                      - text: MrBeast
+                      - img [ref=e1472]:
+                        - generic [ref=e1474]:
+                          - img
+                  - group [ref=e1475]:
+                    - generic [ref=e1476]: 181M views
+                    - generic [ref=e1477]: •
+                    - generic "1 year ago" [ref=e1478]
+              - button "More actions" [ref=e1481]:
+                - generic [ref=e1485]:
+                  - img
+          - generic [ref=e1492] [cursor=pointer]:
+            - link [ref=e1493]:
+              - /url: /watch?v=6KHf09HrsAE&pp=ugUEEgJlbtIHCQlMCwGHKiGM7w%3D%3D
+              - generic [ref=e1500]: 7:49
+            - generic [ref=e1502]:
+              - button "Go to channel Shock Quiz" [ref=e1506]
+              - generic [ref=e1510]:
+                - heading "Who is the gold digger? Find the Hidden Clue! 🔍" [level=3] [ref=e1511]:
+                  - link "Who is the gold digger? Find the Hidden Clue! 🔍 7 minutes, 49 seconds" [ref=e1512]:
+                    - /url: /watch?v=6KHf09HrsAE&pp=ugUEEgJlbtIHCQlMCwGHKiGM7w%3D%3D
+                    - text: Who is the gold digger? Find the Hidden Clue! 🔍
+                - generic [ref=e1514]:
+                  - group [ref=e1515]:
+                    - link "Shock Quiz" [ref=e1518]:
+                      - /url: /@ShockQuiz-n7z
+                  - group [ref=e1519]:
+                    - generic [ref=e1520]: 2.7K views
+                    - generic [ref=e1521]: •
+                    - generic "2 days ago" [ref=e1522]
+              - button "More actions" [ref=e1525]:
+                - generic [ref=e1529]:
+                  - img
+          - generic [ref=e1536] [cursor=pointer]:
+            - link [ref=e1537]:
+              - /url: /watch?v=oyGNTnmE83w&list=RDoyGNTnmE83w&start_radio=1&pp=oAcB
+              - generic [ref=e1543]:
+                - generic [ref=e1546]:
+                  - img
+                - generic [ref=e1547]: 15:22
+            - generic [ref=e1549]:
+              - button "Go to channel Starry Night" [ref=e1553]
+              - generic [ref=e1557]:
+                - heading "Justin Bieber - Beauty And A Beat (Lyric Video) | Justin Bieber, One Direction,..." [level=3] [ref=e1558]:
+                  - link "Justin Bieber - Beauty And A Beat (Lyric Video) | Justin Bieber, One Direction,... 15 minutes" [ref=e1559]:
+                    - /url: /watch?v=oyGNTnmE83w&list=RDoyGNTnmE83w&start_radio=1&pp=oAcB
+                    - text: Justin Bieber - Beauty And A Beat (Lyric Video) | Justin Bieber, One Direction,...
+                - generic [ref=e1561]:
+                  - group [ref=e1562]:
+                    - link "Starry Night" [ref=e1565]:
+                      - /url: /@starrynight-o8f
+                  - group [ref=e1566]:
+                    - generic [ref=e1567]: 7.7M views
+                    - generic [ref=e1568]: •
+                    - generic "3 months ago" [ref=e1569]
+              - button "More actions" [ref=e1572]:
+                - generic [ref=e1576]:
+                  - img
+          - generic [ref=e1583] [cursor=pointer]:
+            - link [ref=e1584]:
+              - /url: /watch?v=TVIFIBlfqE0&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1591]: 5:01
+            - generic [ref=e1593]:
+              - button "Go to channel Jead" [ref=e1597]
+              - generic [ref=e1601]:
+                - heading "7 Rare Hobbies That Give You an Unfair Advantage" [level=3] [ref=e1602]:
+                  - link "7 Rare Hobbies That Give You an Unfair Advantage 5 minutes, 1 second" [ref=e1603]:
+                    - /url: /watch?v=TVIFIBlfqE0&pp=ugUEEgJlbg%3D%3D
+                    - text: 7 Rare Hobbies That Give You an Unfair Advantage
+                - generic [ref=e1605]:
+                  - group [ref=e1606]:
+                    - link "Jead" [ref=e1609]:
+                      - /url: /@jeadinyt
+                  - group [ref=e1610]:
+                    - generic [ref=e1611]: 98K views
+                    - generic [ref=e1612]: •
+                    - generic "3 days ago" [ref=e1613]
+              - button "More actions" [ref=e1616]:
+                - generic [ref=e1620]:
+                  - img
+    - text: •

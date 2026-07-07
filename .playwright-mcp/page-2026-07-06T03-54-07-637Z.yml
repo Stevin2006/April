@@ -1,0 +1,934 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - button "Guide" [active] [ref=e9] [cursor=pointer]:
+            - generic [ref=e12]:
+              - img
+          - generic [ref=e13]:
+            - link "YouTube Home" [ref=e14] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e19]:
+                - img
+            - generic [ref=e20]: IN
+          - button "Skip navigation" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]: Skip navigation
+        - generic [ref=e29]:
+          - search [ref=e30]:
+            - generic [ref=e32]:
+              - generic [ref=e33]:
+                - combobox "Search" [expanded] [ref=e35]: carol of bells
+                - button "Clear search query" [ref=e1800] [cursor=pointer]:
+                  - generic [ref=e1803]:
+                    - img
+              - button "Search" [ref=e36] [cursor=pointer]:
+                - generic [ref=e39]:
+                  - img
+          - generic [ref=e41]:
+            - button "Search with your voice" [ref=e43] [cursor=pointer]:
+              - generic [ref=e1807]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e50]:
+          - button "Settings" [ref=e55] [cursor=pointer]:
+            - generic [ref=e1651]:
+              - img
+          - link "Sign in" [ref=e59] [cursor=pointer]:
+            - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dcarol%252Bof%252Bbells&hl=en&ec=65620
+            - generic [ref=e1808]:
+              - img
+            - generic [ref=e62]: Sign in
+    - navigation [ref=e66]:
+      - generic [ref=e67]:
+        - link "Home" [ref=e69] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e1809]:
+            - img
+          - generic [ref=e71]: Home
+        - link "Shorts" [ref=e73] [cursor=pointer]:
+          - /url: /shorts/
+          - generic [ref=e1657]:
+            - img
+          - generic [ref=e75]: Shorts
+        - link "Subscriptions" [ref=e77] [cursor=pointer]:
+          - /url: /feed/subscriptions
+          - generic [ref=e1659]:
+            - img
+          - generic [ref=e79]: Subscriptions
+        - link "You" [ref=e81] [cursor=pointer]:
+          - /url: /feed/you
+          - generic [ref=e1661]:
+            - img
+          - generic [ref=e83]: You
+    - generic [ref=e84]:
+      - text: · · · •
+      - main [ref=e1810]:
+        - generic [ref=e1811]:
+          - generic [ref=e1813]:
+            - tablist [ref=e1818]:
+              - tab "All" [selected] [ref=e1822] [cursor=pointer]:
+                - generic [ref=e1824]: All
+              - tab "Shorts" [ref=e1831] [cursor=pointer]:
+                - generic [ref=e1833]: Shorts
+              - tab "Unwatched" [ref=e1840] [cursor=pointer]:
+                - generic [ref=e1842]: Unwatched
+              - tab "Watched" [ref=e1849] [cursor=pointer]:
+                - generic [ref=e1851]: Watched
+              - tab "Videos" [ref=e1858] [cursor=pointer]:
+                - generic [ref=e1860]: Videos
+              - tab "Recently uploaded" [ref=e1867] [cursor=pointer]:
+                - generic [ref=e1869]: Recently uploaded
+              - tab "Live" [ref=e1876] [cursor=pointer]:
+                - generic [ref=e1878]: Live
+            - generic [ref=e1883]:
+              - button "Search filters" [ref=e1885] [cursor=pointer]:
+                - generic [ref=e1886]: Filters
+                - generic [ref=e1890]:
+                  - img
+              - tooltip "tooltip"
+          - generic [ref=e1899]:
+            - generic [ref=e1908] [cursor=pointer]:
+              - link [ref=e1909]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdDQp3SZLasCgKuD8694PmJeQoQrt3YeciAHlroTOohWwkB8QASAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoEvAJP0NG3Yv4mBkZI7PoUSH77fx8FdS3KIdZncn1EMl5MiyrvcsCKU0oxFCXI8k79dBu4QlaT9GQ4x9dl-KBohBpZ3Al0WoDdko5_guU5NAKnkAlYRx_-HIngH4-tQjYiOqi71Y7mGReUtM5BqUMDHuL6Xrb7lpnkTXWpNhS7zWgdp7WHIp-yxnxuMtgqrwNB_91KaCDYatf996zLf7P_nGX5-7calm7NXjoDkMxlgKx1Y5ZpFw0rCDvlyYn8ASN1vrcR-Y653ImBX7LXrB9H6X7-TTbgqTt-WEf78Yj5BDfFIKP0FBIAZnumHCDnb5XBPYmhLpL2OFAWyqyJjqM3Lp-e10FNbufibHdig1PdlG3U9g8cyvK2OnEpk192Lyi0ZUmVfOMkLXvOki2E99j-i6qb_3aBHOGkQ8bL8xtmiAWP5Z7LV5IFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC3dlMGFNanlhejJvqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqOmwzpO9lQNgAZoJQ2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWyxCey3c45S770lyAkXyAmPAcgJwgHICZcCugs_CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awd2aXNpbnJi0AsS4AsBogwvYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAdoMJQoKEIDkz8qm0bPAfxICAQMaDRiP5Z7LVyDszK6F7AVAAUoCEB-aDQESqg0CSU7IDQHSDcMEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL045NzI5NTIuMjc5MzgyQklETUFOQUdFUl9ERkFTSVRFL0IyNjEyNjIwMC4zMTcxMzk0NTk7ZGNfdHJrX2FpZD01MDk5NjI4NzM7ZGNfdHJrX2NpZD0xNTk5NDMzMTc7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBN0NqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJai1XZXkxZW9Bb3VBOE9BQ3NBS1J1b1huQTBBN0VKZm51Z0g1amFfMjM3SDAxQ2UyS2VhVldrcDk7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCQlJzVVBwR2NmSWI0SXZGVnRvVVZaTE5BekdwU0MtMkI0WFY3d2k5b2ZNZ3A2OFhNalJUR096VTA2V2F1Y1RJOW5KZ0pGQVAyNVE2bTdwQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWw_c2RpZD0zWDcyOVBCNSZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBPJw6sjuBP___________8BiBQDsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&ase=2&gclid=EAIaIQobChMIgIOxzpO9lQMVYP7aBR2YCySkEAEYASAAEgKvtPD_BwE&num=1&cid=CAASqgHkaPy3VnZcN3nwI3sWaPqsdtTI_71b_PYjfhZfKzxr4BEkbnOQOvFcbTpCdFeM4XtDpsaAxHhWY7JwS4LILGeMbWfRK_B-pX86ib30kYW_pjZzWXCOHf7fkEdQJnW4J3nMptGTvPbcpDBBEmHH6KnbZbUxPFygL7SoSSv99k7nCVid7Xa-CCXf2w31UDreTKgmdA_frn0WIcBjd21FKLVdTm2P0DQyy-TfuA&ad_cpn=%5BCPN%5D&sig=AOD64_2KJh73Hx5Njz86za-aiR4e9_OMHA&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - button [ref=e1914]:
+                  - generic [ref=e1918]:
+                    - img
+              - generic [ref=e1922]:
+                - generic [ref=e1923]:
+                  - generic [ref=e1924]:
+                    - link "Use Acrobat to summarise key points in your documents quickly, using the AI Assistant." [ref=e1927]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdDQp3SZLasCgKuD8694PmJeQoQrt3YeciAHlroTOohWwkB8QASAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoEvAJP0NG3Yv4mBkZI7PoUSH77fx8FdS3KIdZncn1EMl5MiyrvcsCKU0oxFCXI8k79dBu4QlaT9GQ4x9dl-KBohBpZ3Al0WoDdko5_guU5NAKnkAlYRx_-HIngH4-tQjYiOqi71Y7mGReUtM5BqUMDHuL6Xrb7lpnkTXWpNhS7zWgdp7WHIp-yxnxuMtgqrwNB_91KaCDYatf996zLf7P_nGX5-7calm7NXjoDkMxlgKx1Y5ZpFw0rCDvlyYn8ASN1vrcR-Y653ImBX7LXrB9H6X7-TTbgqTt-WEf78Yj5BDfFIKP0FBIAZnumHCDnb5XBPYmhLpL2OFAWyqyJjqM3Lp-e10FNbufibHdig1PdlG3U9g8cyvK2OnEpk192Lyi0ZUmVfOMkLXvOki2E99j-i6qb_3aBHOGkQ8bL8xtmiAWP5Z7LV5IFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC3dlMGFNanlhejJvqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqOmwzpO9lQNgAZoJQ2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWyxCey3c45S770lyAkXyAmPAcgJwgHICZcCugs_CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awd2aXNpbnJi0AsS4AsBogwvYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAdoMJQoKEIDkz8qm0bPAfxICAQMaDRiP5Z7LVyDszK6F7AVAAUoCEB-aDQESqg0CSU7IDQHSDcMEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL045NzI5NTIuMjc5MzgyQklETUFOQUdFUl9ERkFTSVRFL0IyNjEyNjIwMC4zMTcxMzk0NTk7ZGNfdHJrX2FpZD01MDk5NjI4NzM7ZGNfdHJrX2NpZD0xNTk5NDMzMTc7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBN0NqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJai1XZXkxZW9Bb3VBOE9BQ3NBS1J1b1huQTBBN0VKZm51Z0g1amFfMjM3SDAxQ2UyS2VhVldrcDk7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCQlJzVVBwR2NmSWI0SXZGVnRvVVZaTE5BekdwU0MtMkI0WFY3d2k5b2ZNZ3A2OFhNalJUR096VTA2V2F1Y1RJOW5KZ0pGQVAyNVE2bTdwQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWw_c2RpZD0zWDcyOVBCNSZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBPJw6sjuBP___________8BiBQDsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&ase=2&gclid=EAIaIQobChMIgIOxzpO9lQMVYP7aBR2YCySkEAEYASAAEgKvtPD_BwE&num=1&cid=CAASqgHkaPy3VnZcN3nwI3sWaPqsdtTI_71b_PYjfhZfKzxr4BEkbnOQOvFcbTpCdFeM4XtDpsaAxHhWY7JwS4LILGeMbWfRK_B-pX86ib30kYW_pjZzWXCOHf7fkEdQJnW4J3nMptGTvPbcpDBBEmHH6KnbZbUxPFygL7SoSSv99k7nCVid7Xa-CCXf2w31UDreTKgmdA_frn0WIcBjd21FKLVdTm2P0DQyy-TfuA&ad_cpn=%5BCPN%5D&sig=AOD64_2KJh73Hx5Njz86za-aiR4e9_OMHA&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - link "Edit, e-sign documents on the go using Acrobat across mobile, desktop." [ref=e1930]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdDQp3SZLasCgKuD8694PmJeQoQrt3YeciAHlroTOohWwkB8QASAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoEvAJP0NG3Yv4mBkZI7PoUSH77fx8FdS3KIdZncn1EMl5MiyrvcsCKU0oxFCXI8k79dBu4QlaT9GQ4x9dl-KBohBpZ3Al0WoDdko5_guU5NAKnkAlYRx_-HIngH4-tQjYiOqi71Y7mGReUtM5BqUMDHuL6Xrb7lpnkTXWpNhS7zWgdp7WHIp-yxnxuMtgqrwNB_91KaCDYatf996zLf7P_nGX5-7calm7NXjoDkMxlgKx1Y5ZpFw0rCDvlyYn8ASN1vrcR-Y653ImBX7LXrB9H6X7-TTbgqTt-WEf78Yj5BDfFIKP0FBIAZnumHCDnb5XBPYmhLpL2OFAWyqyJjqM3Lp-e10FNbufibHdig1PdlG3U9g8cyvK2OnEpk192Lyi0ZUmVfOMkLXvOki2E99j-i6qb_3aBHOGkQ8bL8xtmiAWP5Z7LV5IFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC3dlMGFNanlhejJvqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqOmwzpO9lQNgAZoJQ2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWyxCey3c45S770lyAkXyAmPAcgJwgHICZcCugs_CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awd2aXNpbnJi0AsS4AsBogwvYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAdoMJQoKEIDkz8qm0bPAfxICAQMaDRiP5Z7LVyDszK6F7AVAAUoCEB-aDQESqg0CSU7IDQHSDcMEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL045NzI5NTIuMjc5MzgyQklETUFOQUdFUl9ERkFTSVRFL0IyNjEyNjIwMC4zMTcxMzk0NTk7ZGNfdHJrX2FpZD01MDk5NjI4NzM7ZGNfdHJrX2NpZD0xNTk5NDMzMTc7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBN0NqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJai1XZXkxZW9Bb3VBOE9BQ3NBS1J1b1huQTBBN0VKZm51Z0g1amFfMjM3SDAxQ2UyS2VhVldrcDk7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCQlJzVVBwR2NmSWI0SXZGVnRvVVZaTE5BekdwU0MtMkI0WFY3d2k5b2ZNZ3A2OFhNalJUR096VTA2V2F1Y1RJOW5KZ0pGQVAyNVE2bTdwQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWw_c2RpZD0zWDcyOVBCNSZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBPJw6sjuBP___________8BiBQDsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&ase=2&gclid=EAIaIQobChMIgIOxzpO9lQMVYP7aBR2YCySkEAEYASAAEgKvtPD_BwE&num=1&cid=CAASqgHkaPy3VnZcN3nwI3sWaPqsdtTI_71b_PYjfhZfKzxr4BEkbnOQOvFcbTpCdFeM4XtDpsaAxHhWY7JwS4LILGeMbWfRK_B-pX86ib30kYW_pjZzWXCOHf7fkEdQJnW4J3nMptGTvPbcpDBBEmHH6KnbZbUxPFygL7SoSSv99k7nCVid7Xa-CCXf2w31UDreTKgmdA_frn0WIcBjd21FKLVdTm2P0DQyy-TfuA&ad_cpn=%5BCPN%5D&sig=AOD64_2KJh73Hx5Njz86za-aiR4e9_OMHA&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e1931]:
+                      - button "Adobe Document Cloud Media" [ref=e1935]
+                      - generic [ref=e1939]:
+                        - generic [ref=e1940]: Sponsored
+                        - text: ·
+                      - generic [ref=e1942]: Adobe Acrobat
+                  - button "My Ad Center" [ref=e1945]:
+                    - generic [ref=e1949]:
+                      - img
+                - generic [ref=e1955]:
+                  - link "Watch" [ref=e1958]:
+                    - /url: /watch?v=we0aMjyaz2o
+                    - generic [ref=e1959]: Watch
+                  - link "Learn more" [ref=e1965]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdDQp3SZLasCgKuD8694PmJeQoQrt3YeciAHlroTOohWwkB8QASAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoEvAJP0NG3Yv4mBkZI7PoUSH77fx8FdS3KIdZncn1EMl5MiyrvcsCKU0oxFCXI8k79dBu4QlaT9GQ4x9dl-KBohBpZ3Al0WoDdko5_guU5NAKnkAlYRx_-HIngH4-tQjYiOqi71Y7mGReUtM5BqUMDHuL6Xrb7lpnkTXWpNhS7zWgdp7WHIp-yxnxuMtgqrwNB_91KaCDYatf996zLf7P_nGX5-7calm7NXjoDkMxlgKx1Y5ZpFw0rCDvlyYn8ASN1vrcR-Y653ImBX7LXrB9H6X7-TTbgqTt-WEf78Yj5BDfFIKP0FBIAZnumHCDnb5XBPYmhLpL2OFAWyqyJjqM3Lp-e10FNbufibHdig1PdlG3U9g8cyvK2OnEpk192Lyi0ZUmVfOMkLXvOki2E99j-i6qb_3aBHOGkQ8bL8xtmiAWP5Z7LV5IFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC3dlMGFNanlhejJvqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqOmwzpO9lQNgAZoJQ2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWyxCey3c45S770lyAkXyAmPAcgJwgHICZcCugs_CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awd2aXNpbnJi0AsS4AsBogwvYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAdoMJQoKEIDkz8qm0bPAfxICAQMaDRiP5Z7LVyDszK6F7AVAAUoCEB-aDQESqg0CSU7IDQHSDcMEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL045NzI5NTIuMjc5MzgyQklETUFOQUdFUl9ERkFTSVRFL0IyNjEyNjIwMC4zMTcxMzk0NTk7ZGNfdHJrX2FpZD01MDk5NjI4NzM7ZGNfdHJrX2NpZD0xNTk5NDMzMTc7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBN0NqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJai1XZXkxZW9Bb3VBOE9BQ3NBS1J1b1huQTBBN0VKZm51Z0g1amFfMjM3SDAxQ2UyS2VhVldrcDk7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCQlJzVVBwR2NmSWI0SXZGVnRvVVZaTE5BekdwU0MtMkI0WFY3d2k5b2ZNZ3A2OFhNalJUR096VTA2V2F1Y1RJOW5KZ0pGQVAyNVE2bTdwQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LmFkb2JlLmNvbS9pbi9hY3JvYmF0L2NhbXBhaWduL2RvLXRoYXQtd2l0aC1hY3JvYmF0Lmh0bWw_c2RpZD0zWDcyOVBCNSZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBPJw6sjuBP___________8BiBQDsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&ase=2&gclid=EAIaIQobChMIgIOxzpO9lQMVYP7aBR2YCySkEAEYASAAEgKvtPD_BwE&num=1&cid=CAASqgHkaPy3VnZcN3nwI3sWaPqsdtTI_71b_PYjfhZfKzxr4BEkbnOQOvFcbTpCdFeM4XtDpsaAxHhWY7JwS4LILGeMbWfRK_B-pX86ib30kYW_pjZzWXCOHf7fkEdQJnW4J3nMptGTvPbcpDBBEmHH6KnbZbUxPFygL7SoSSv99k7nCVid7Xa-CCXf2w31UDreTKgmdA_frn0WIcBjd21FKLVdTm2P0DQyy-TfuA&ad_cpn=%5BCPN%5D&sig=AOD64_2KJh73Hx5Njz86za-aiR4e9_OMHA&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e1966]: Learn more
+            - generic [ref=e1971]:
+              - link [ref=e1973] [cursor=pointer]:
+                - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                - img [ref=e1975]
+                - img [ref=e1978]:
+                  - generic [ref=e1981]:
+                    - img
+                  - generic [ref=e1982]: 1:27
+                - generic:
+                  - generic: Now playing
+                  - generic:
+                    - img
+              - generic [ref=e1983] [cursor=pointer]:
+                - generic [ref=e1984]:
+                  - generic [ref=e1985]:
+                    - heading "John Williams - Carol of the Bells (Lyrics) 1 minute, 27 seconds" [level=3] [ref=e1986]:
+                      - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 27 seconds" [ref=e1987]:
+                        - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: John Williams - Carol of the Bells (Lyrics)
+                    - button "Action menu" [ref=e1991]:
+                      - generic [ref=e1994]:
+                        - img
+                  - generic [ref=e1997]:
+                    - generic [ref=e1998]: 4.7M views
+                    - generic [ref=e1999]: •1 year ago
+                - generic [ref=e2000]:
+                  - link "Go to channel Vibe Music" [ref=e2001]:
+                    - /url: /@vibemusic.
+                  - generic [ref=e2003]:
+                    - link "Vibe Music" [ref=e2007]:
+                      - /url: /@vibemusic.
+                    - img "Verified" [ref=e2012]:
+                      - generic [ref=e2015]:
+                        - img
+                - generic [ref=e2016]:
+                  - generic [ref=e2017]: "John Williams - Carol of the Bells Stream/Download: (Lyrics): Hark! how the bells, sweet silver bells All seem to say, throw cares ..."
+                  - tooltip "tooltip"
+            - generic [ref=e2019]:
+              - link [ref=e2021] [cursor=pointer]:
+                - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                - img [ref=e2023]
+                - img [ref=e2026]:
+                  - generic [ref=e2029]:
+                    - img
+                  - generic [ref=e2030]: 3:07
+                - generic:
+                  - generic: Now playing
+                  - generic:
+                    - img
+              - generic [ref=e2031] [cursor=pointer]:
+                - generic [ref=e2032]:
+                  - generic [ref=e2033]:
+                    - heading "Lindsey Stirling - Carol of the Bells (Official Music Video) 3 minutes, 7 seconds" [level=3] [ref=e2034]:
+                      - link "Lindsey Stirling - Carol of the Bells (Official Music Video) 3 minutes, 7 seconds" [ref=e2035]:
+                        - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Lindsey Stirling - Carol of the Bells (Official Music Video)
+                    - button "Action menu" [ref=e2039]:
+                      - generic [ref=e2042]:
+                        - img
+                  - generic [ref=e2045]:
+                    - generic [ref=e2046]: 194M views
+                    - generic [ref=e2047]: •8 years ago
+                - generic [ref=e2048]:
+                  - link "Go to channel Lindsey Stirling" [ref=e2049]:
+                    - /url: /channel/UCyC_4jvPzLiSkJkLIkA7B8g
+                  - generic [ref=e2051]:
+                    - link "Lindsey Stirling" [ref=e2055]:
+                      - /url: /channel/UCyC_4jvPzLiSkJkLIkA7B8g
+                    - img "Official Artist Channel" [ref=e2060]:
+                      - generic [ref=e2063]:
+                        - img
+                - generic [ref=e2064]:
+                  - text: "Come see me on the #ArtemisTour! Tickets are on sale now! Head here for tour dates, tickets, and VIP upgrades: ..."
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e2069]:
+                  - generic [ref=e2070]: CC
+            - generic [ref=e2072]:
+              - link [ref=e2074] [cursor=pointer]:
+                - /url: /watch?v=1FXGMxZW_PM&list=RD1FXGMxZW_PM&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2076] [cursor=pointer]:
+                - generic [ref=e2077]:
+                  - generic [ref=e2078]:
+                    - heading "Carol of the Bells 1 minute, 28 seconds" [level=3] [ref=e2079]:
+                      - link "Carol of the Bells 1 minute, 28 seconds" [ref=e2080]:
+                        - /url: /watch?v=1FXGMxZW_PM&list=RD1FXGMxZW_PM&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol of the Bells
+                    - button "Action menu" [ref=e2084]:
+                      - generic [ref=e2087]:
+                        - img
+                  - generic [ref=e2091]: 1.7M views
+                - generic [ref=e2092]:
+                  - link "Go to channel Cimorelli - Topic" [ref=e2093]:
+                    - /url: /channel/UCTKDB3h5zMdf_2siDHsd_yw
+                  - generic [ref=e2095]:
+                    - link "Cimorelli" [ref=e2099]:
+                      - /url: /channel/UCTKDB3h5zMdf_2siDHsd_yw
+                    - img "Official Artist Channel" [ref=e2104]:
+                      - generic [ref=e2107]:
+                        - img
+                - generic [ref=e2108]:
+                  - generic [ref=e2109]: "Provided to YouTube by TuneCore Carol of the Bells · Cimorelli Christmas Magic ℗ 2016 Eleven Productions, LLC Released on: ..."
+                  - tooltip "tooltip"
+            - generic [ref=e2110]:
+              - generic [ref=e2113]:
+                - img [ref=e2115]:
+                  - generic [ref=e2117]:
+                    - img
+                - heading "Shorts" [level=2] [ref=e2120]
+              - generic [ref=e2121]:
+                - generic [ref=e2122]:
+                  - generic [ref=e2125]:
+                    - link [ref=e2126] [cursor=pointer]:
+                      - /url: /shorts/1hQs0-_ahAA
+                    - generic [ref=e2130] [cursor=pointer]:
+                      - 'link "Carol of the bells - John Williams (Lyrics) #music #christmas #song #christmascarols" [ref=e2131]':
+                        - /url: /shorts/1hQs0-_ahAA
+                      - generic [ref=e2132]: 543K views
+                    - button "More actions" [ref=e2134] [cursor=pointer]:
+                      - generic [ref=e2138]:
+                        - img
+                  - generic [ref=e2144]:
+                    - link [ref=e2145] [cursor=pointer]:
+                      - /url: /shorts/7y81KUQBwr4
+                    - generic [ref=e2149] [cursor=pointer]:
+                      - link "The most EPIC Carol of the Bells FLASHMOB 🤯 Everyone was shocked 😱" [ref=e2150]:
+                        - /url: /shorts/7y81KUQBwr4
+                      - generic [ref=e2151]: 249M views
+                    - button "More actions" [ref=e2153] [cursor=pointer]:
+                      - generic [ref=e2157]:
+                        - img
+                  - generic [ref=e2163]:
+                    - link [ref=e2164] [cursor=pointer]:
+                      - /url: /shorts/Qcemh-wgLHY
+                    - generic [ref=e2168] [cursor=pointer]:
+                      - 'link "Carol of the bells #song #lyrics #bestcreationforever @Panchi makes" [ref=e2169]':
+                        - /url: /shorts/Qcemh-wgLHY
+                      - generic [ref=e2170]: 2M views
+                    - button "More actions" [ref=e2172] [cursor=pointer]:
+                      - generic [ref=e2176]:
+                        - img
+                - generic [ref=e2180]:
+                  - generic [ref=e2183]:
+                    - link [ref=e2184] [cursor=pointer]:
+                      - /url: /shorts/D3v3C1iBAHg
+                    - generic [ref=e2188] [cursor=pointer]:
+                      - 'link "Carol of the Bells Lyrics Song by John Williams part 1 #carolofthebells #johnwilliams #lyrics" [ref=e2189]':
+                        - /url: /shorts/D3v3C1iBAHg
+                      - generic [ref=e2190]: 1.8M views
+                    - button "More actions" [ref=e2192] [cursor=pointer]:
+                      - generic [ref=e2196]:
+                        - img
+                  - generic [ref=e2202]:
+                    - link [ref=e2203] [cursor=pointer]:
+                      - /url: /shorts/rcQ_OLJ0vzk
+                    - generic [ref=e2207] [cursor=pointer]:
+                      - 'link "Carols of the bells (lyrics)~Music Cinnamon #lyrics Talent 💯❤️" [ref=e2208]':
+                        - /url: /shorts/rcQ_OLJ0vzk
+                      - generic [ref=e2209]: 20M views
+                    - button "More actions" [ref=e2211] [cursor=pointer]:
+                      - generic [ref=e2215]:
+                        - img
+            - generic [ref=e2220]:
+              - link [ref=e2222] [cursor=pointer]:
+                - /url: /watch?v=1O0kFDyZ2Ik&list=RD1O0kFDyZ2Ik&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2224] [cursor=pointer]:
+                - generic [ref=e2225]:
+                  - generic [ref=e2226]:
+                    - heading "John Williams - Carol of the Bells (Lyrics) 1 minute, 26 seconds" [level=3] [ref=e2227]:
+                      - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 26 seconds" [ref=e2228]:
+                        - /url: /watch?v=1O0kFDyZ2Ik&list=RD1O0kFDyZ2Ik&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: John Williams - Carol of the Bells (Lyrics)
+                    - button "Action menu" [ref=e2232]:
+                      - generic [ref=e2235]:
+                        - img
+                  - generic [ref=e2238]:
+                    - generic [ref=e2239]: 453K views
+                    - generic [ref=e2240]: •1 year ago
+                - generic [ref=e2241]:
+                  - link "Go to channel 7clouds" [ref=e2242]:
+                    - /url: /@7clouds
+                  - generic [ref=e2243]:
+                    - link "7clouds" [ref=e2247]:
+                      - /url: /@7clouds
+                    - img "Verified" [ref=e2252]:
+                      - generic [ref=e2255]:
+                        - img
+                - generic [ref=e2256]:
+                  - generic [ref=e2257]: "Follow the official 7clouds playlist on Spotify : http://spoti.fi/2SJsUcZ John Williams - Carol of the Bells (Lyrics) ⏬ Download ..."
+                  - tooltip "tooltip"
+            - generic [ref=e2259]:
+              - link [ref=e2261] [cursor=pointer]:
+                - /url: /watch?v=GI0yFJj_vHg&list=RDGI0yFJj_vHg&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2263] [cursor=pointer]:
+                - generic [ref=e2264]:
+                  - generic [ref=e2265]:
+                    - heading "Carol of the Bells (From \"Home Alone\") by John Williams (Official Fireplace Video) 1 minute, 32 seconds" [level=3] [ref=e2266]:
+                      - link "Carol of the Bells (From \"Home Alone\") by John Williams (Official Fireplace Video) 1 minute, 32 seconds" [ref=e2267]:
+                        - /url: /watch?v=GI0yFJj_vHg&list=RDGI0yFJj_vHg&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol of the Bells (From "Home Alone") by John Williams (Official Fireplace Video)
+                    - button "Action menu" [ref=e2271]:
+                      - generic [ref=e2274]:
+                        - img
+                  - generic [ref=e2277]:
+                    - generic [ref=e2278]: 2.3M views
+                    - generic [ref=e2279]: •3 years ago
+                - generic [ref=e2280]:
+                  - link "Go to channel Christmas Music" [ref=e2281]:
+                    - /url: /@ChristmasMusicOfficial
+                  - generic [ref=e2282]:
+                    - link "Christmas Music" [ref=e2286]:
+                      - /url: /@ChristmasMusicOfficial
+                    - img "Verified" [ref=e2291]:
+                      - generic [ref=e2294]:
+                        - img
+                - generic [ref=e2295]:
+                  - generic [ref=e2296]: Best Christmas Songs ➤ https://ChristmasSongs.lnk.to/bestID Official Yule Log Version of "Carol of the Bells (From "Home ...
+                  - tooltip "tooltip"
+            - generic [ref=e2298]:
+              - link [ref=e2300] [cursor=pointer]:
+                - /url: /watch?v=PSAqfuQ-2LI&list=RDPSAqfuQ-2LI&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2302] [cursor=pointer]:
+                - generic [ref=e2303]:
+                  - generic [ref=e2304]:
+                    - heading "Carol Of The Bells (lyrics) | Cimorelli 1 minute, 27 seconds" [level=3] [ref=e2305]:
+                      - link "Carol Of The Bells (lyrics) | Cimorelli 1 minute, 27 seconds" [ref=e2306]:
+                        - /url: /watch?v=PSAqfuQ-2LI&list=RDPSAqfuQ-2LI&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol Of The Bells (lyrics) | Cimorelli
+                    - button "Action menu" [ref=e2310]:
+                      - generic [ref=e2313]:
+                        - img
+                  - generic [ref=e2316]:
+                    - generic [ref=e2317]: 6.7M views
+                    - generic [ref=e2318]: •4 years ago
+                - generic [ref=e2319]:
+                  - link "Go to channel Lyrical Duniya" [ref=e2320]:
+                    - /url: /@lyrical-duniya
+                  - link "Lyrical Duniya" [ref=e2325]:
+                    - /url: /@lyrical-duniya
+                - generic [ref=e2326]:
+                  - text: Merry Christmas and New Year from our family to yours! ❤️ Subscribe and press ( ) to join the Notification Squad and stay ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=e2331]:
+                  - generic [ref=e2332]: 4K
+            - generic [ref=e2333]:
+              - generic [ref=e2336]:
+                - img [ref=e2338]:
+                  - generic [ref=e2340]:
+                    - img
+                - heading "Shorts" [level=2] [ref=e2343]
+              - generic [ref=e2344]:
+                - generic [ref=e2345]:
+                  - generic [ref=e2348]:
+                    - link [ref=e2349] [cursor=pointer]:
+                      - /url: /shorts/P5IjdEOrJZI
+                    - generic [ref=e2353] [cursor=pointer]:
+                      - link "#carolofthebells" [ref=e2354]:
+                        - /url: /shorts/P5IjdEOrJZI
+                      - generic [ref=e2355]: 23M views
+                    - button "More actions" [ref=e2357] [cursor=pointer]:
+                      - generic [ref=e2361]:
+                        - img
+                  - generic [ref=e2367]:
+                    - link [ref=e2368] [cursor=pointer]:
+                      - /url: /shorts/lSsEuIc5AUM
+                    - generic [ref=e2372] [cursor=pointer]:
+                      - 'link "Christmas Songs – Carol of the Bells Lyrics #christmassong #lyrics #merrychristmas" [ref=e2373]':
+                        - /url: /shorts/lSsEuIc5AUM
+                      - generic [ref=e2374]: 95K views
+                    - button "More actions" [ref=e2376] [cursor=pointer]:
+                      - generic [ref=e2380]:
+                        - img
+                  - generic [ref=e2386]:
+                    - link [ref=e2387] [cursor=pointer]:
+                      - /url: /shorts/coy7_vyGijk
+                    - generic [ref=e2391] [cursor=pointer]:
+                      - 'link "The harmony in their voices is amazing ❤️Song: Carol Of The Bells (Sang by the tone tok)" [ref=e2392]':
+                        - /url: /shorts/coy7_vyGijk
+                      - generic [ref=e2393]: 12M views
+                    - button "More actions" [ref=e2395] [cursor=pointer]:
+                      - generic [ref=e2399]:
+                        - img
+                - generic [ref=e2403]:
+                  - generic [ref=e2406]:
+                    - link [ref=e2407] [cursor=pointer]:
+                      - /url: /shorts/wn6gsUg9zTM
+                    - generic [ref=e2411] [cursor=pointer]:
+                      - link "\"Carol of the bells\" like never before?" [ref=e2412]:
+                        - /url: /shorts/wn6gsUg9zTM
+                      - generic [ref=e2413]: 22M views
+                    - button "More actions" [ref=e2415] [cursor=pointer]:
+                      - generic [ref=e2419]:
+                        - img
+                  - generic [ref=e2425]:
+                    - link [ref=e2426] [cursor=pointer]:
+                      - /url: /shorts/fiGdG8lv_v8
+                    - generic [ref=e2430] [cursor=pointer]:
+                      - 'link "Hark of the bells ❤️ || Beautifully cover || #song #cover #carolofthebells" [ref=e2431]':
+                        - /url: /shorts/fiGdG8lv_v8
+                      - generic [ref=e2432]: 5.4M views
+                    - button "More actions" [ref=e2434] [cursor=pointer]:
+                      - generic [ref=e2438]:
+                        - img
+                  - generic [ref=e2444]:
+                    - link [ref=e2445] [cursor=pointer]:
+                      - /url: /shorts/xY232aSEHTw
+                    - generic [ref=e2449] [cursor=pointer]:
+                      - link "Epic Violin & Piano Duet in Shopping Mall | Carol of the Bells" [ref=e2450]:
+                        - /url: /shorts/xY232aSEHTw
+                      - generic [ref=e2451]: 742K views
+                    - button "More actions" [ref=e2453] [cursor=pointer]:
+                      - generic [ref=e2457]:
+                        - img
+                - generic [ref=e2461]:
+                  - generic [ref=e2464]:
+                    - link [ref=e2465] [cursor=pointer]:
+                      - /url: /shorts/sBVBuwQMlec
+                    - generic [ref=e2469] [cursor=pointer]:
+                      - link "Carol of the Bells 🎄🔔- Hark! How the bells , Sweet silver bells" [ref=e2470]:
+                        - /url: /shorts/sBVBuwQMlec
+                      - generic [ref=e2471]: 1.7M views
+                    - button "More actions" [ref=e2473] [cursor=pointer]:
+                      - generic [ref=e2477]:
+                        - img
+                  - generic [ref=e2483]:
+                    - link [ref=e2484] [cursor=pointer]:
+                      - /url: /shorts/6WpuXESKaPA
+                    - generic [ref=e2488] [cursor=pointer]:
+                      - link "Julien Cohen – Carol of the Bells Flashmob in Paris (Part 1)" [ref=e2489]:
+                        - /url: /shorts/6WpuXESKaPA
+                      - generic [ref=e2490]: 51K views
+                    - button "More actions" [ref=e2492] [cursor=pointer]:
+                      - generic [ref=e2496]:
+                        - img
+                  - generic [ref=e2502]:
+                    - link [ref=e2503] [cursor=pointer]:
+                      - /url: /shorts/3Nvg3NScmlY
+                    - generic [ref=e2507] [cursor=pointer]:
+                      - link "Playing Carol of the Bells on EVERY Instrument!" [ref=e2508]:
+                        - /url: /shorts/3Nvg3NScmlY
+                      - generic [ref=e2509]: 7.9M views
+                    - button "More actions" [ref=e2511] [cursor=pointer]:
+                      - generic [ref=e2515]:
+                        - img
+                - generic [ref=e2519]:
+                  - generic [ref=e2522]:
+                    - link [ref=e2523] [cursor=pointer]:
+                      - /url: /shorts/zOT3CYJYyBM
+                    - generic [ref=e2527] [cursor=pointer]:
+                      - link "Carol of the Bells on different instruments" [ref=e2528]:
+                        - /url: /shorts/zOT3CYJYyBM
+                      - generic [ref=e2529]: 2.2M views
+                    - button "More actions" [ref=e2531] [cursor=pointer]:
+                      - generic [ref=e2535]:
+                        - img
+                  - generic [ref=e2541]:
+                    - link [ref=e2542] [cursor=pointer]:
+                      - /url: /shorts/_DqAFzFePt8
+                    - generic [ref=e2546] [cursor=pointer]:
+                      - 'link "Best CAROL OF THE BELLS ❄️ Violin covers #poviolinist" [ref=e2547]':
+                        - /url: /shorts/_DqAFzFePt8
+                      - generic [ref=e2548]: 235K views
+                    - button "More actions" [ref=e2550] [cursor=pointer]:
+                      - generic [ref=e2554]:
+                        - img
+                  - generic [ref=e2560]:
+                    - link [ref=e2561] [cursor=pointer]:
+                      - /url: /shorts/f9QY8exWBDI
+                    - generic [ref=e2565] [cursor=pointer]:
+                      - 'link "Carol of the Bells - Lindsey Stirling #cello #violin #coversong #lindseystirling #carolofthebells" [ref=e2566]':
+                        - /url: /shorts/f9QY8exWBDI
+                      - generic [ref=e2567]: 225K views
+                    - button "More actions" [ref=e2569] [cursor=pointer]:
+                      - generic [ref=e2573]:
+                        - img
+              - button "Show more" [ref=e2580] [cursor=pointer]:
+                - generic [ref=e2581]: Show more
+                - generic [ref=e2585]:
+                  - img
+            - generic [ref=e2590]:
+              - link [ref=e2592] [cursor=pointer]:
+                - /url: /watch?v=FSCo5dZ42v8&list=RDFSCo5dZ42v8&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2594] [cursor=pointer]:
+                - generic [ref=e2595]:
+                  - generic [ref=e2596]:
+                    - heading "Cimorelli - Carol Of The Bells (Official Video) 1 minute, 34 seconds" [level=3] [ref=e2597]:
+                      - link "Cimorelli - Carol Of The Bells (Official Video) 1 minute, 34 seconds" [ref=e2598]:
+                        - /url: /watch?v=FSCo5dZ42v8&list=RDFSCo5dZ42v8&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Cimorelli - Carol Of The Bells (Official Video)
+                    - button "Action menu" [ref=e2602]:
+                      - generic [ref=e2605]:
+                        - img
+                  - generic [ref=e2608]:
+                    - generic [ref=e2609]: 13M views
+                    - generic [ref=e2610]: •8 years ago
+                - generic [ref=e2611]:
+                  - link "Go to channel Cimorelli" [ref=e2612]:
+                    - /url: /channel/UCTKDB3h5zMdf_2siDHsd_yw
+                  - generic [ref=e2613]:
+                    - link "Cimorelli" [ref=e2617]:
+                      - /url: /channel/UCTKDB3h5zMdf_2siDHsd_yw
+                    - img "Official Artist Channel" [ref=e2622]:
+                      - generic [ref=e2625]:
+                        - img
+                - generic [ref=e2626]:
+                  - text: We answer our messages on Patreon! Join the family and get close with us ❤️ https://www.patreon.com/Cimorelli Stream this ...
+                  - tooltip "tooltip"
+            - generic [ref=e2628]:
+              - link [ref=e2630] [cursor=pointer]:
+                - /url: /watch?v=cikBX6qIdLQ&list=RDcikBX6qIdLQ&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwHSBwkJTgsBhyohjO8%3D
+              - generic [ref=e2632] [cursor=pointer]:
+                - generic [ref=e2633]:
+                  - generic [ref=e2634]:
+                    - heading "John Williams - Carol of the Bells (Lyrics) 1 minute, 29 seconds" [level=3] [ref=e2635]:
+                      - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 29 seconds" [ref=e2636]:
+                        - /url: /watch?v=cikBX6qIdLQ&list=RDcikBX6qIdLQ&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwHSBwkJTgsBhyohjO8%3D
+                        - text: John Williams - Carol of the Bells (Lyrics)
+                    - button "Action menu" [ref=e2640]:
+                      - generic [ref=e2643]:
+                        - img
+                  - generic [ref=e2646]:
+                    - generic [ref=e2647]: 145K views
+                    - generic [ref=e2648]: •1 year ago
+                - generic [ref=e2649]:
+                  - link "Go to channel Watermelon Music" [ref=e2650]:
+                    - /url: /@WatermeIonMusic
+                  - generic [ref=e2651]:
+                    - link "Watermelon Music" [ref=e2655]:
+                      - /url: /@WatermeIonMusic
+                    - img "Verified" [ref=e2660]:
+                      - generic [ref=e2663]:
+                        - img
+                - generic [ref=e2664]:
+                  - generic [ref=e2665]: "John Williams - Carol of the Bells (Lyrics) Stream \" Carol of the Bells \" by John Williams: ..."
+                  - tooltip "tooltip"
+            - generic [ref=e2667]:
+              - link [ref=e2669] [cursor=pointer]:
+                - /url: /watch?v=ivVPqwFiocg&list=RDivVPqwFiocg&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwHSBwkJTgsBhyohjO8%3D
+              - generic [ref=e2671] [cursor=pointer]:
+                - generic [ref=e2672]:
+                  - generic [ref=e2673]:
+                    - 'heading "The BIGGEST Flashmob Ever: Carol of the Bells with 100 Musicians in Paris!! 3 minutes, 4 seconds" [level=3] [ref=e2674]':
+                      - 'link "The BIGGEST Flashmob Ever: Carol of the Bells with 100 Musicians in Paris!! 3 minutes, 4 seconds" [ref=e2675]':
+                        - /url: /watch?v=ivVPqwFiocg&list=RDivVPqwFiocg&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwHSBwkJTgsBhyohjO8%3D
+                        - text: "The BIGGEST Flashmob Ever: Carol of the Bells with 100 Musicians in Paris!!"
+                    - button "Action menu" [ref=e2679]:
+                      - generic [ref=e2682]:
+                        - img
+                  - generic [ref=e2685]:
+                    - generic [ref=e2686]: 10M views
+                    - generic [ref=e2687]: •7 months ago
+                - generic [ref=e2688]:
+                  - link "Collaboration channels" [ref=e2690]
+                  - generic [ref=e2710]:
+                    - text: Julien Cohen and Violin Phonix
+                    - img [ref=e2713]:
+                      - generic [ref=e2715]:
+                        - img
+                - generic [ref=e2716]:
+                  - generic [ref=e2717]: Our biggest flashmob ever.. Together with Violin Phonix we gathered 100 musicians to perform a new orchestral version of Carol ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=e2722]:
+                  - generic [ref=e2723]: 4K
+            - generic [ref=e2725]:
+              - link [ref=e2727] [cursor=pointer]:
+                - /url: /watch?v=SQadcm_dwEM&list=RDSQadcm_dwEM&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2729] [cursor=pointer]:
+                - generic [ref=e2730]:
+                  - generic [ref=e2731]:
+                    - heading "Libera - Carol of the Bells 3 minutes, 5 seconds" [level=3] [ref=e2732]:
+                      - link "Libera - Carol of the Bells 3 minutes, 5 seconds" [ref=e2733]:
+                        - /url: /watch?v=SQadcm_dwEM&list=RDSQadcm_dwEM&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Libera - Carol of the Bells
+                    - button "Action menu" [ref=e2737]:
+                      - generic [ref=e2740]:
+                        - img
+                  - generic [ref=e2743]:
+                    - generic [ref=e2744]: 42M views
+                    - generic [ref=e2745]: •6 years ago
+                - generic [ref=e2746]:
+                  - link "Go to channel Libera Official" [ref=e2747]:
+                    - /url: /channel/UCd0Y5kNcb6DKSDyAkQXtMpg
+                  - generic [ref=e2748]:
+                    - link "Libera Official" [ref=e2752]:
+                      - /url: /channel/UCd0Y5kNcb6DKSDyAkQXtMpg
+                    - img "Official Artist Channel" [ref=e2757]:
+                      - generic [ref=e2760]:
+                        - img
+                - generic [ref=e2761]:
+                  - text: Discover and save our latest EP, released on 20 March 2026 https://orcd.co/ihd98. For more information see ...
+                  - tooltip "tooltip"
+                - generic [ref=e2763]:
+                  - img "1 product" [ref=e2766]:
+                    - generic [ref=e2769]:
+                      - img
+                    - generic [ref=e2770]: 1 product
+                  - img "4K" [ref=e2773]:
+                    - generic [ref=e2774]: 4K
+            - generic [ref=e2776]:
+              - link [ref=e2778] [cursor=pointer]:
+                - /url: /watch?v=8wGb2vu9lQ0&list=RD8wGb2vu9lQ0&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2780] [cursor=pointer]:
+                - generic [ref=e2781]:
+                  - generic [ref=e2782]:
+                    - heading "Carol of the Bells from “Home Alone” - Official Lyric Video 1 minute, 26 seconds" [level=3] [ref=e2783]:
+                      - link "Carol of the Bells from “Home Alone” - Official Lyric Video 1 minute, 26 seconds" [ref=e2784]:
+                        - /url: /watch?v=8wGb2vu9lQ0&list=RD8wGb2vu9lQ0&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol of the Bells from “Home Alone” - Official Lyric Video
+                    - button "Action menu" [ref=e2788]:
+                      - generic [ref=e2791]:
+                        - img
+                  - generic [ref=e2794]:
+                    - generic [ref=e2795]: 9K views
+                    - generic [ref=e2796]: •1 year ago
+                - generic [ref=e2797]:
+                  - link "Go to channel Sony Music India" [ref=e2798]:
+                    - /url: /@SonyMusicIndia
+                  - generic [ref=e2799]:
+                    - link "Sony Music India" [ref=e2803]:
+                      - /url: /@SonyMusicIndia
+                    - img "Verified" [ref=e2808]:
+                      - generic [ref=e2811]:
+                        - img
+                - generic [ref=e2812]:
+                  - text: होम अलोन” से कैरोल ऑफ़ द बेल्स - ऑफ़िशियल लिरिक वीडियो Audio on Sony Music ...
+                  - tooltip "tooltip"
+            - generic [ref=e2814]:
+              - link [ref=e2816] [cursor=pointer]:
+                - /url: /watch?v=bASV0bki4VE&list=RDbASV0bki4VE&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2818] [cursor=pointer]:
+                - generic [ref=e2819]:
+                  - generic [ref=e2820]:
+                    - heading "🤯she sings CAROL OF THE BELLS at only 9 years-old ? 3 minutes, 2 seconds" [level=3] [ref=e2821]:
+                      - link "🤯she sings CAROL OF THE BELLS at only 9 years-old ? 3 minutes, 2 seconds" [ref=e2822]:
+                        - /url: /watch?v=bASV0bki4VE&list=RDbASV0bki4VE&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: 🤯she sings CAROL OF THE BELLS at only 9 years-old ?
+                    - button "Action menu" [ref=e2826]:
+                      - generic [ref=e2829]:
+                        - img
+                  - generic [ref=e2832]:
+                    - generic [ref=e2833]: 8.3M views
+                    - generic [ref=e2834]: •6 months ago
+                - generic [ref=e2835]:
+                  - link "Go to channel Aurélien Froissart - piano" [ref=e2836]:
+                    - /url: /@aurelienfroissart
+                  - generic [ref=e2837]:
+                    - link "Aurélien Froissart - piano" [ref=e2841]:
+                      - /url: /@aurelienfroissart
+                    - img "Verified" [ref=e2846]:
+                      - generic [ref=e2849]:
+                        - img
+                - generic [ref=e2850]:
+                  - text: wait for the EPIC ending.. . I was playing in Paris when this group of kids came close to the piano.. one little girl stood out of the ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=e2855]:
+                  - generic [ref=e2856]: 4K
+            - generic [ref=e2858]:
+              - link [ref=e2860] [cursor=pointer]:
+                - /url: /watch?v=51oP-C9e0Wc&list=RD51oP-C9e0Wc&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e2862] [cursor=pointer]:
+                - generic [ref=e2863]:
+                  - generic [ref=e2864]:
+                    - heading "Carol of the Bells 2 minutes, 14 seconds" [level=3] [ref=e2865]:
+                      - link "Carol of the Bells 2 minutes, 14 seconds" [ref=e2866]:
+                        - /url: /watch?v=51oP-C9e0Wc&list=RD51oP-C9e0Wc&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol of the Bells
+                    - button "Action menu" [ref=e2870]:
+                      - generic [ref=e2873]:
+                        - img
+                  - generic [ref=e2877]: 873K views
+                - generic [ref=e2878]:
+                  - link "Go to channel Monique Danielle - Topic" [ref=e2879]:
+                    - /url: /channel/UCCQoprMGuGS-pfk8eFNYElA
+                  - link "Monique Danielle - Topic" [ref=e2884]:
+                    - /url: /channel/UCCQoprMGuGS-pfk8eFNYElA
+                - generic [ref=e2885]:
+                  - generic [ref=e2886]: Provided to YouTube by SyncVault.com Carol of the Bells · Monique Danielle Carol of the Bells(Christmas Special) ℗ EAHB ...
+                  - tooltip "tooltip"
+            - generic [ref=e2888]:
+              - heading "People also search for" [level=2] [ref=e2890]:
+                - generic [ref=e2894]: People also search for
+              - generic [ref=e2895]:
+                - generic [ref=e2897]:
+                  - link "Silent Night" [ref=e2899] [cursor=pointer]:
+                    - /url: /results?search_query=Franz+Xaver+Gruber+Silent+Night&sp=Ei-SASwKCS9tLzAxNWY3ciofRnJhbnogWGF2ZXIgR3J1YmVyIFNpbGVudCBOaWdodHgB
+                    - generic [ref=e2903]: Silent Night
+                  - link "We Wish You a Merry Christmas" [ref=e2905] [cursor=pointer]:
+                    - /url: /results?search_query=We+Wish+You+a+Merry+Christmas&sp=Ei2SASoKCS9tLzA3aHB3aCodV2UgV2lzaCBZb3UgYSBNZXJyeSBDaHJpc3RtYXN4AQ%253D%253D
+                    - generic [ref=e2909]: We Wish You a Merry Christmas
+                  - link "The First Noel" [ref=e2911] [cursor=pointer]:
+                    - /url: /results?search_query=The+First+Noel&sp=Eh6SARsKCS9tLzA0NWZyayoOVGhlIEZpcnN0IE5vZWx4AQ%253D%253D
+                    - generic [ref=e2915]: The First Noel
+                  - link "Jingle Bells" [ref=e2917] [cursor=pointer]:
+                    - /url: /results?search_query=James+Pierpont+Jingle+Bells&sp=EiuSASgKCS9tLzAza3A2eiobSmFtZXMgUGllcnBvbnQgSmluZ2xlIEJlbGxzeAE%253D
+                    - generic [ref=e2921]: Jingle Bells
+                  - link "Joy to the World" [ref=e2923] [cursor=pointer]:
+                    - /url: /results?search_query=George+Frideric+Handel+Joy+to+the+World&sp=EjeSATQKCS9tLzAyemhmcSonR2VvcmdlIEZyaWRlcmljIEhhbmRlbCBKb3kgdG8gdGhlIFdvcmxkeAE%253D
+                    - generic [ref=e2927]: Joy to the World
+                  - link "O Holy Night" [ref=e2929] [cursor=pointer]:
+                    - /url: /results?search_query=Adolphe+Adam+O+Holy+Night&sp=Ei2SASoKDS9nLzExYmM1eDV2Z3oqGUFkb2xwaGUgQWRhbSBPIEhvbHkgTmlnaHR4AQ%253D%253D
+                    - generic [ref=e2933]: O Holy Night
+                  - link "Hark! The Herald Angels Sing" [ref=e2935] [cursor=pointer]:
+                    - /url: /results?search_query=Felix+Mendelssohn+Hark%21+The+Herald+Angels+Sing&sp=Ej6SATsKCS9tLzA0NWZiMiouRmVsaXggTWVuZGVsc3NvaG4gSGFyayEgVGhlIEhlcmFsZCBBbmdlbHMgU2luZ3gB
+                    - generic [ref=e2939]: Hark! The Herald Angels Sing
+                  - link "O Come, All Ye Faithful" [ref=e2941] [cursor=pointer]:
+                    - /url: /results?search_query=John+Francis+Wade+O+Come%2C+All+Ye+Faithful&sp=EjmSATYKCS9tLzA0NWcxZCopSm9obiBGcmFuY2lzIFdhZGUgTyBDb21lLCBBbGwgWWUgRmFpdGhmdWx4AQ%253D%253D
+                    - generic [ref=e2945]: O Come, All Ye Faithful
+                  - link "Have Yourself a Merry Little Christmas" [ref=e2947] [cursor=pointer]:
+                    - /url: /results?search_query=Hugh+Martin+Have+Yourself+a+Merry+Little+Christmas&sp=EkKSAT8KCS9tLzA0c3BuNioySHVnaCBNYXJ0aW4gSGF2ZSBZb3Vyc2VsZiBhIE1lcnJ5IExpdHRsZSBDaHJpc3RtYXN4AQ%253D%253D
+                    - generic [ref=e2951]: Have Yourself a Merry Little Christmas
+                  - link "The Twelve Days of Christmas" [ref=e2953] [cursor=pointer]:
+                    - /url: /results?search_query=The+Twelve+Days+of+Christmas&sp=Ei2SASoKCi9tLzAyN2pieHQqHFRoZSBUd2VsdmUgRGF5cyBvZiBDaHJpc3RtYXN4AQ%253D%253D
+                    - generic [ref=e2957]: The Twelve Days of Christmas
+                - button [ref=e2960] [cursor=pointer]:
+                  - generic [ref=e2964]:
+                    - img
+            - generic [ref=e2969]:
+              - link [ref=e2971] [cursor=pointer]:
+                - /url: /watch?v=bQ_FCKnmBY8&pp=ygUOY2Fyb2wgb2YgYmVsbHM%3D
+              - generic [ref=e2973] [cursor=pointer]:
+                - generic [ref=e2974]:
+                  - generic [ref=e2975]:
+                    - heading "The video that broke TikTok (160 million views) 1 minute, 57 seconds" [level=3] [ref=e2976]:
+                      - link "The video that broke TikTok (160 million views) 1 minute, 57 seconds" [ref=e2977]:
+                        - /url: /watch?v=bQ_FCKnmBY8&pp=ygUOY2Fyb2wgb2YgYmVsbHM%3D
+                        - text: The video that broke TikTok (160 million views)
+                    - button "Action menu" [ref=e2981]:
+                      - generic [ref=e2984]:
+                        - img
+                  - generic [ref=e2987]:
+                    - generic [ref=e2988]: 14M views
+                    - generic [ref=e2989]: •2 years ago
+                - generic [ref=e2990]:
+                  - link "Go to channel Julien Cohen" [ref=e2991]:
+                    - /url: /@julien_cohen
+                  - link "Julien Cohen" [ref=e2996]:
+                    - /url: /@julien_cohen
+                - generic [ref=e2997]:
+                  - generic [ref=e2998]: The most EPIC Carol of the Bells FLASHMOB With 2 violins (@violin_phonix), 4 singers (@sone_sings and @DDKNOFF) and ...
+                  - tooltip "tooltip"
+            - generic [ref=e3000]:
+              - link [ref=e3002] [cursor=pointer]:
+                - /url: /watch?v=V7nSKqfBk6k&list=RDV7nSKqfBk6k&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e3004] [cursor=pointer]:
+                - generic [ref=e3005]:
+                  - generic [ref=e3006]:
+                    - heading "Carol of the Bells (Original) Lyrics 2 minutes, 14 seconds" [level=3] [ref=e3007]:
+                      - link "Carol of the Bells (Original) Lyrics 2 minutes, 14 seconds" [ref=e3008]:
+                        - /url: /watch?v=V7nSKqfBk6k&list=RDV7nSKqfBk6k&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol of the Bells (Original) Lyrics
+                    - button "Action menu" [ref=e3012]:
+                      - generic [ref=e3015]:
+                        - img
+                  - generic [ref=e3018]:
+                    - generic [ref=e3019]: 15M views
+                    - generic [ref=e3020]: •8 years ago
+                - generic [ref=e3021]:
+                  - link "Go to channel Anne Malaya" [ref=e3022]:
+                    - /url: /@annemalaya2556
+                  - link "Anne Malaya" [ref=e3027]:
+                    - /url: /@annemalaya2556
+                - generic [ref=e3028]:
+                  - generic [ref=e3029]: CAROL OF THE BELLS LYRICS Hark! how the bells Sweet silver bells All seem to say, "Throw cares away." Christmas is here ...
+                  - tooltip "tooltip"
+            - generic [ref=e3031]:
+              - link [ref=e3033] [cursor=pointer]:
+                - /url: /watch?v=WSUFzC6_fp8&list=RDWSUFzC6_fp8&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e3035] [cursor=pointer]:
+                - generic [ref=e3036]:
+                  - generic [ref=e3037]:
+                    - heading "Pentatonix - Carol of the Bells (Official Video) 4 minutes, 11 seconds" [level=3] [ref=e3038]:
+                      - link "Pentatonix - Carol of the Bells (Official Video) 4 minutes, 11 seconds" [ref=e3039]:
+                        - /url: /watch?v=WSUFzC6_fp8&list=RDWSUFzC6_fp8&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Pentatonix - Carol of the Bells (Official Video)
+                    - button "Action menu" [ref=e3043]:
+                      - generic [ref=e3046]:
+                        - img
+                  - generic [ref=e3049]:
+                    - generic [ref=e3050]: 201M views
+                    - generic [ref=e3051]: •13 years ago
+                - generic [ref=e3052]:
+                  - link "Go to channel PentatonixVEVO" [ref=e3053]:
+                    - /url: /channel/UCmv1CLT6ZcFdTJMHxaR9XeA
+                  - generic [ref=e3054]:
+                    - link "Pentatonix" [ref=e3058]:
+                      - /url: /channel/UCmv1CLT6ZcFdTJMHxaR9XeA
+                    - img "Official Artist Channel" [ref=e3063]:
+                      - generic [ref=e3066]:
+                        - img
+                - generic [ref=e3067]:
+                  - text: "'THE GREATEST CHRISTMAS HITS' AVAILABLE NOW https://ptx.lnk.to/greatestchristmashits PENTATONIX THE MOST ..."
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e3072]:
+                  - generic [ref=e3073]: CC
+            - generic [ref=e3075]:
+              - link [ref=e3077] [cursor=pointer]:
+                - /url: /watch?v=rhln35954uo&list=RDrhln35954uo&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e3079] [cursor=pointer]:
+                - generic [ref=e3080]:
+                  - generic [ref=e3081]:
+                    - heading "Carol of the Bells from “Home Alone” - Official Lyric Video 1 minute, 32 seconds" [level=3] [ref=e3082]:
+                      - link "Carol of the Bells from “Home Alone” - Official Lyric Video 1 minute, 32 seconds" [ref=e3083]:
+                        - /url: /watch?v=rhln35954uo&list=RDrhln35954uo&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Carol of the Bells from “Home Alone” - Official Lyric Video
+                    - button "Action menu" [ref=e3087]:
+                      - generic [ref=e3090]:
+                        - img
+                  - generic [ref=e3093]:
+                    - generic [ref=e3094]: 1.2K views
+                    - generic [ref=e3095]: •1 year ago
+                - generic [ref=e3096]:
+                  - link "Go to channel Sony Music South" [ref=e3097]:
+                    - /url: /@SonyMusicSouthOfficial
+                  - generic [ref=e3098]:
+                    - link "Sony Music South" [ref=e3102]:
+                      - /url: /@SonyMusicSouthOfficial
+                    - img "Verified" [ref=e3107]:
+                      - generic [ref=e3110]:
+                        - img
+                - generic [ref=e3111]:
+                  - text: ஹோம் அலோன்” திரைப்படத்திலிருந்து கரோல் ஆஃப் தி பெல்ஸ் ...
+                  - tooltip "tooltip"
+            - generic [ref=e3113] [cursor=pointer]:
+              - link [ref=e3114]:
+                - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1
+                - generic [ref=e3124]:
+                  - generic [ref=e3127]:
+                    - img
+                  - generic [ref=e3128]: Mix
+              - generic [ref=e3131]:
+                - heading "Mix - Lindsey Stirling - Carol of the Bells (Official Music Video)" [level=3] [ref=e3132]:
+                  - link "Mix - Lindsey Stirling - Carol of the Bells (Official Music Video)" [ref=e3133]:
+                    - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1
+                - generic [ref=e3135]:
+                  - group [ref=e3136]:
+                    - generic [ref=e3137]: Lindsey Stirling and more
+                  - group [ref=e3138]
+                  - group [ref=e3139]:
+                    - link "Lindsey Stirling - Carol of the Bells (Official Music Video) · 3:07" [ref=e3141]:
+                      - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1
+                  - group [ref=e3142]:
+                    - link "Lindsey Stirling - Dance of the Sugar Plum Fairy (Official Music Video) · 2:52" [ref=e3144]:
+                      - /url: /watch?v=0RkSy6ElNIY&list=RDEKkzbbLYPuI&start_radio=1
+                  - group [ref=e3145]
+            - generic [ref=e3147]:
+              - link [ref=e3149] [cursor=pointer]:
+                - /url: /watch?v=WVvU-wKthG4&list=RDWVvU-wKthG4&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e3151] [cursor=pointer]:
+                - generic [ref=e3152]:
+                  - generic [ref=e3153]:
+                    - heading "Our biggest flashmob ever…! Carol of the bells with 100 musicians in the streets of Paris ! 3 minutes" [level=3] [ref=e3154]:
+                      - link "Our biggest flashmob ever…! Carol of the bells with 100 musicians in the streets of Paris ! 3 minutes" [ref=e3155]:
+                        - /url: /watch?v=WVvU-wKthG4&list=RDWVvU-wKthG4&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Our biggest flashmob ever…! Carol of the bells with 100 musicians in the streets of Paris !
+                    - button "Action menu" [ref=e3159]:
+                      - generic [ref=e3162]:
+                        - img
+                  - generic [ref=e3165]:
+                    - generic [ref=e3166]: 59M views
+                    - generic [ref=e3167]: •7 months ago
+                - generic [ref=e3168]:
+                  - link "Go to channel Violin Phonix" [ref=e3169]:
+                    - /url: /channel/UC4YyKY5o60Kckk-GXOnhT2g
+                  - generic [ref=e3170]:
+                    - link "Violin Phonix" [ref=e3174]:
+                      - /url: /channel/UC4YyKY5o60Kckk-GXOnhT2g
+                    - img "Official Artist Channel" [ref=e3179]:
+                      - generic [ref=e3182]:
+                        - img
+                - img "4K" [ref=e3187]:
+                  - generic [ref=e3188]: 4K
+            - generic [ref=e3190]:
+              - link [ref=e3192] [cursor=pointer]:
+                - /url: /watch?v=Igg7AxN5QPc&list=RDIgg7AxN5QPc&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+              - generic [ref=e3194] [cursor=pointer]:
+                - generic [ref=e3195]:
+                  - generic [ref=e3196]:
+                    - heading "Lindsey Stirling - Carol Of The Bells // (spedup) 2 minutes, 33 seconds" [level=3] [ref=e3197]:
+                      - link "Lindsey Stirling - Carol Of The Bells // (spedup) 2 minutes, 33 seconds" [ref=e3198]:
+                        - /url: /watch?v=Igg7AxN5QPc&list=RDIgg7AxN5QPc&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+                        - text: Lindsey Stirling - Carol Of The Bells // (spedup)
+                    - button "Action menu" [ref=e3202]:
+                      - generic [ref=e3205]:
+                        - img
+                  - generic [ref=e3208]:
+                    - generic [ref=e3209]: 8.3M views
+                    - generic [ref=e3210]: •3 years ago
+                - generic [ref=e3211]:
+                  - link "Go to channel infelix Ben" [ref=e3212]:
+                    - /url: /@infelix06
+                  - link "infelix Ben" [ref=e3217]:
+                    - /url: /@infelix06
+                - generic [ref=e3218]:
+                  - text: "LindseyStirling #carolofbells."
+                  - tooltip "tooltip"
+  - generic [ref=e3244]:
+    - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 27 seconds":
+      - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=ygUOY2Fyb2wgb2YgYmVsbHOgBwE%3D
+      - generic [ref=e3245] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic:
+              - img
+      - generic "YouTube Video Player" [ref=e3250] [cursor=pointer]
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic "Time elapsed 0:00":
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img
+                  - generic: 0:00

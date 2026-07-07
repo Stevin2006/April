@@ -1,0 +1,3 @@
+[     828ms] [INFO] LegacyDataMixin will be applied to all legacy elements.
+Set `_legacyUndefinedCheck: true` on element class to enable. @ https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.dpSv1Xt_-YE.es5.O/am=AAAAAAIABIDE/d=1/br=1/rs=AGKMywGxuyPct4Cqqm-d-Idh2vjY7hgWww/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:9944
+[    1433ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://www.youtube.com/:0

@@ -1,0 +1,865 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19]:
+              - img
+          - generic [ref=e20]: IN
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Skip navigation
+      - generic [ref=e29]:
+        - search [ref=e30]:
+          - generic [ref=e32]:
+            - combobox "Search" [expanded] [ref=e35]
+            - button "Search" [ref=e36] [cursor=pointer]:
+              - generic [ref=e39]:
+                - img
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]:
+            - generic [ref=e47]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e52]:
+        - button "Settings" [ref=e57] [cursor=pointer]:
+          - generic [ref=e60]:
+            - img
+        - link "Sign in" [ref=e63] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&hl=en&ec=65620
+          - generic [ref=e67]:
+            - img
+          - generic [ref=e68]: Sign in
+  - navigation [ref=e72]:
+    - generic [ref=e73]:
+      - link "Home" [ref=e75] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e78]:
+          - img
+        - generic [ref=e79]: Home
+      - link "Shorts" [ref=e81] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e84]:
+          - img
+        - generic [ref=e85]: Shorts
+      - link "Subscriptions" [ref=e87] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e90]:
+          - img
+        - generic [ref=e91]: Subscriptions
+      - link "You" [ref=e93] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e96]:
+          - img
+        - generic [ref=e97]: You
+  - generic [ref=e98]:
+    - main [ref=e99]:
+      - generic [ref=e102]:
+        - generic [ref=e106]:
+          - tablist [ref=e108]:
+            - tab "All" [selected] [ref=e112] [cursor=pointer]:
+              - generic [ref=e114]: All
+            - tab "Music" [ref=e121] [cursor=pointer]:
+              - generic [ref=e123]: Music
+            - tab "Christmas carol" [ref=e130] [cursor=pointer]:
+              - generic [ref=e132]: Christmas carol
+            - tab "Lindsey Stirling" [ref=e139] [cursor=pointer]:
+              - generic [ref=e141]: Lindsey Stirling
+            - tab "Gaming" [ref=e148] [cursor=pointer]:
+              - generic [ref=e150]: Gaming
+            - tab "Indie pop music" [ref=e157] [cursor=pointer]:
+              - generic [ref=e159]: Indie pop music
+            - tab "Playlists" [ref=e166] [cursor=pointer]:
+              - generic [ref=e168]: Playlists
+            - tab "News" [ref=e175] [cursor=pointer]:
+              - generic [ref=e177]: News
+            - tab "Electropop" [ref=e184] [cursor=pointer]:
+              - generic [ref=e186]: Electropop
+            - tab "Podcasts" [ref=e193] [cursor=pointer]:
+              - generic [ref=e195]: Podcasts
+            - tab "Theme music" [ref=e202] [cursor=pointer]:
+              - generic [ref=e204]: Theme music
+            - tab "Instrumentals" [ref=e211] [cursor=pointer]:
+              - generic [ref=e213]: Instrumentals
+            - tab "Musical Theatre" [ref=e220] [cursor=pointer]:
+              - generic [ref=e222]: Musical Theatre
+            - tab "Contemporary R&B" [ref=e229] [cursor=pointer]:
+              - generic [ref=e231]: Contemporary R&B
+            - tab "Live" [ref=e238] [cursor=pointer]:
+              - generic [ref=e240]: Live
+            - tab "Championships" [ref=e247] [cursor=pointer]:
+              - generic [ref=e249]: Championships
+            - tab "Indian soap operas" [ref=e256] [cursor=pointer]:
+              - generic [ref=e258]: Indian soap operas
+            - tab "Indian pop music" [ref=e265] [cursor=pointer]:
+              - generic [ref=e267]: Indian pop music
+            - tab "Latin Pop" [ref=e274] [cursor=pointer]:
+              - generic [ref=e276]: Latin Pop
+            - tab "Dramedy" [ref=e283] [cursor=pointer]:
+              - generic [ref=e285]: Dramedy
+            - tab "Recently uploaded" [ref=e292] [cursor=pointer]:
+              - generic [ref=e294]: Recently uploaded
+          - generic [ref=e300]:
+            - button "Next" [ref=e302] [cursor=pointer]:
+              - generic [ref=e306]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e310]:
+          - generic [ref=e317] [cursor=pointer]:
+            - generic [ref=e318]:
+              - link "Visit site" [ref=e323]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvIlz7SlLasP_B9miqL8PnZ3r4AfCmLOdiAGD25-oxRVkEAEgAGDlgoCA2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjZLIzT-pAoB1_y_jHIE-qAMEyAMKqgTQAU_Qhe8q1115L5HY8Lk2gchEywKbU8QWmLUzuhdt4DzKfQKe2-hnbCHpQcyr_3Vi082S0Djc-spaE5qjWVLmGsxkDS3VjNZsJGUXIJHUXvXYI2t66DeUOYRIDX0jlH9XYYvQs_s4QPWNVY8r8I5gWUzisY4KTPRLEC9UM8zcWpDNmlqPXTCpORTpzYqP-9A5HNVnh8qEpqd_P4XatmxPl2Cp7FJiMDf8XZ5bdp8ZvzqYzd7NkcO_JvCRrBbUJmMWrDTjvWBGXnFRl_yCiu9EsyWIBYKjm_JXkgUKCBNoAXi2yPWmHKAGboAHmaHsixyQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqJr6w5a9lQNgAZoJHWh0dHBzOi8vd3d3LmFsbG9mYXBrLmNvbS9nYW1lsQnoNR1pCUrVTMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDBXZpdHBl0AsS0gwCEAHaDCYKCxDA2ceJxqnrtf8BEgIBAxoNGIKjm_JXIICY1NHaBUABSgIQH5oNARKqDQJJTsgNAdINa2h0dHBzOi8vd3d3LmFsbG9mYXBrLmNvbS9nYW1lP2FpZD1RMDAwMSZ1dG1fc291cmNlPWFsbG9mYXBrLmNvbS8yODEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNTkzNDA2ODUwuBP___________8BsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF_C4J-0okvEguhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYASAAEgK8DfD_BwE&num=1&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&sig=AOD64_2bqueN2cxdFYKMy5NOfWfcTFHN8A&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e324]: Visit site
+                - img [ref=e326]:
+                  - generic [ref=e328]:
+                    - img
+              - img [ref=e336]:
+                - generic [ref=e338]:
+                  - img
+            - generic [ref=e340]:
+              - generic [ref=e341]:
+                - link "Play for free" [ref=e345]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvIlz7SlLasP_B9miqL8PnZ3r4AfCmLOdiAGD25-oxRVkEAEgAGDlgoCA2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjZLIzT-pAoB1_y_jHIE-qAMEyAMKqgTQAU_Qhe8q1115L5HY8Lk2gchEywKbU8QWmLUzuhdt4DzKfQKe2-hnbCHpQcyr_3Vi082S0Djc-spaE5qjWVLmGsxkDS3VjNZsJGUXIJHUXvXYI2t66DeUOYRIDX0jlH9XYYvQs_s4QPWNVY8r8I5gWUzisY4KTPRLEC9UM8zcWpDNmlqPXTCpORTpzYqP-9A5HNVnh8qEpqd_P4XatmxPl2Cp7FJiMDf8XZ5bdp8ZvzqYzd7NkcO_JvCRrBbUJmMWrDTjvWBGXnFRl_yCiu9EsyWIBYKjm_JXkgUKCBNoAXi2yPWmHKAGboAHmaHsixyQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqJr6w5a9lQNgAZoJHWh0dHBzOi8vd3d3LmFsbG9mYXBrLmNvbS9nYW1lsQnoNR1pCUrVTMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDBXZpdHBl0AsS0gwCEAHaDCYKCxDA2ceJxqnrtf8BEgIBAxoNGIKjm_JXIICY1NHaBUABSgIQH5oNARKqDQJJTsgNAdINa2h0dHBzOi8vd3d3LmFsbG9mYXBrLmNvbS9nYW1lP2FpZD1RMDAwMSZ1dG1fc291cmNlPWFsbG9mYXBrLmNvbS8yODEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNTkzNDA2ODUwuBP___________8BsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF_C4J-0okvEguhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYASAAEgK8DfD_BwE&num=1&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&sig=AOD64_2bqueN2cxdFYKMy5NOfWfcTFHN8A&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - link "Check out these games" [ref=e348]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvIlz7SlLasP_B9miqL8PnZ3r4AfCmLOdiAGD25-oxRVkEAEgAGDlgoCA2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjZLIzT-pAoB1_y_jHIE-qAMEyAMKqgTQAU_Qhe8q1115L5HY8Lk2gchEywKbU8QWmLUzuhdt4DzKfQKe2-hnbCHpQcyr_3Vi082S0Djc-spaE5qjWVLmGsxkDS3VjNZsJGUXIJHUXvXYI2t66DeUOYRIDX0jlH9XYYvQs_s4QPWNVY8r8I5gWUzisY4KTPRLEC9UM8zcWpDNmlqPXTCpORTpzYqP-9A5HNVnh8qEpqd_P4XatmxPl2Cp7FJiMDf8XZ5bdp8ZvzqYzd7NkcO_JvCRrBbUJmMWrDTjvWBGXnFRl_yCiu9EsyWIBYKjm_JXkgUKCBNoAXi2yPWmHKAGboAHmaHsixyQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYqJr6w5a9lQNgAZoJHWh0dHBzOi8vd3d3LmFsbG9mYXBrLmNvbS9nYW1lsQnoNR1pCUrVTMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDBXZpdHBl0AsS0gwCEAHaDCYKCxDA2ceJxqnrtf8BEgIBAxoNGIKjm_JXIICY1NHaBUABSgIQH5oNARKqDQJJTsgNAdINa2h0dHBzOi8vd3d3LmFsbG9mYXBrLmNvbS9nYW1lP2FpZD1RMDAwMSZ1dG1fc291cmNlPWFsbG9mYXBrLmNvbS8yODEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNTkzNDA2ODUwuBP___________8BsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF_C4J-0okvEguhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYASAAEgK8DfD_BwE&num=1&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&sig=AOD64_2bqueN2cxdFYKMy5NOfWfcTFHN8A&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e349]:
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: Sponsored
+                    - text: ·
+                  - generic [ref=e353]: allofapk.com
+              - button "My Ad Center" [ref=e356]:
+                - generic [ref=e360]:
+                  - img
+          - generic [ref=e367] [cursor=pointer]:
+            - link [ref=e368]:
+              - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=oAcB
+              - generic [ref=e374]:
+                - generic [ref=e377]:
+                  - img
+                - generic [ref=e378]: 1:27
+            - generic [ref=e380]:
+              - button "Go to channel Vibe Music" [ref=e384]
+              - generic [ref=e388]:
+                - heading "John Williams - Carol of the Bells (Lyrics)" [level=3] [ref=e389]:
+                  - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 27 seconds" [ref=e390]:
+                    - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=oAcB
+                    - text: John Williams - Carol of the Bells (Lyrics)
+                - generic [ref=e392]:
+                  - group [ref=e393]:
+                    - link "Vibe Music" [ref=e396]:
+                      - /url: /@vibemusic.
+                      - text: Vibe Music
+                      - img [ref=e399]:
+                        - generic [ref=e401]:
+                          - img
+                  - group [ref=e402]:
+                    - generic [ref=e403]: 4.7M views
+                    - generic [ref=e404]: •
+                    - generic "1 year ago" [ref=e405]
+              - button "More actions" [ref=e408]:
+                - generic [ref=e412]:
+                  - img
+          - generic [ref=e419] [cursor=pointer]:
+            - link [ref=e420]:
+              - /url: /watch?v=-C_5hzJCHaY&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e427]: 21:51
+            - generic [ref=e429]:
+              - button "Go to channel Mark Tilbury" [ref=e433]
+              - generic [ref=e437]:
+                - heading "How to Invest As a Teen With $0" [level=3] [ref=e438]:
+                  - link "How to Invest As a Teen With $0 21 minutes" [ref=e439]:
+                    - /url: /watch?v=-C_5hzJCHaY&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: How to Invest As a Teen With $0
+                - generic [ref=e441]:
+                  - group [ref=e442]:
+                    - link "Mark Tilbury" [ref=e445]:
+                      - /url: /@marktilbury
+                      - text: Mark Tilbury
+                      - img [ref=e448]:
+                        - generic [ref=e450]:
+                          - img
+                  - group [ref=e451]:
+                    - generic [ref=e452]: 7.6M views
+                    - generic [ref=e453]: •
+                    - generic "1 year ago" [ref=e454]
+              - button "More actions" [ref=e457]:
+                - generic [ref=e461]:
+                  - img
+          - generic [ref=e468] [cursor=pointer]:
+            - link [ref=e469]:
+              - /url: /watch?v=49x5rfxmv4E&list=RD49x5rfxmv4E&start_radio=1&pp=oAcB
+              - generic [ref=e475]:
+                - generic [ref=e478]:
+                  - img
+                - generic [ref=e479]: 4:24
+            - generic [ref=e481]:
+              - button "Go to channel Think Music India" [ref=e485]
+              - generic [ref=e489]:
+                - heading "Karuppa Kooda Va - Video Song | Suriya's Karuppu | RJ Balaji |@SaiAbhyankkar| VM Mahalingam" [level=3] [ref=e490]:
+                  - link "Karuppa Kooda Va - Video Song | Suriya's Karuppu | RJ Balaji |@SaiAbhyankkar| VM Mahalingam 4 minutes, 24 seconds" [ref=e491]:
+                    - /url: /watch?v=49x5rfxmv4E&list=RD49x5rfxmv4E&start_radio=1&pp=oAcB
+                    - text: Karuppa Kooda Va - Video Song | Suriya's Karuppu | RJ Balaji |@SaiAbhyankkar| VM Mahalingam
+                - generic [ref=e493]:
+                  - group [ref=e494]:
+                    - link "Think Music India" [ref=e497]:
+                      - /url: /@thinkmusicofficial
+                      - text: Think Music India
+                      - img [ref=e500]:
+                        - generic [ref=e502]:
+                          - img
+                  - group [ref=e503]:
+                    - generic [ref=e504]: 11M views
+                    - generic [ref=e505]: •
+                    - generic "12 days ago" [ref=e506]
+              - button "More actions" [ref=e509]:
+                - generic [ref=e513]:
+                  - img
+          - generic [ref=e520]:
+            - heading "Shorts" [level=2] [ref=e523]:
+              - generic [ref=e526]:
+                - img
+              - generic [ref=e529]: Shorts
+            - generic [ref=e532]:
+              - generic [ref=e536]:
+                - link [ref=e537] [cursor=pointer]:
+                  - /url: /shorts/7y81KUQBwr4
+                - generic [ref=e541] [cursor=pointer]:
+                  - link "The most EPIC Carol of the Bells FLASHMOB 🤯 Everyone was shocked 😱" [ref=e542]:
+                    - /url: /shorts/7y81KUQBwr4
+                  - generic [ref=e543]: 249M views
+                - button "More actions" [ref=e545] [cursor=pointer]:
+                  - generic [ref=e549]:
+                    - img
+              - generic [ref=e556]:
+                - link [ref=e557] [cursor=pointer]:
+                  - /url: /shorts/V8XMl5BjJa0
+                - generic [ref=e561] [cursor=pointer]:
+                  - link "Ranking the MOST Impressive Singing Moments In The World" [ref=e562]:
+                    - /url: /shorts/V8XMl5BjJa0
+                  - generic [ref=e563]: 2.5M views
+                - button "More actions" [ref=e565] [cursor=pointer]:
+                  - generic [ref=e569]:
+                    - img
+              - generic [ref=e576]:
+                - link [ref=e577] [cursor=pointer]:
+                  - /url: /shorts/ooZtmf2m8A4
+                - generic [ref=e581] [cursor=pointer]:
+                  - link "Five hidden talents only lucky people have...🥹💔…" [ref=e582]:
+                    - /url: /shorts/ooZtmf2m8A4
+                  - generic [ref=e583]: 822K views
+                - button "More actions" [ref=e585] [cursor=pointer]:
+                  - generic [ref=e589]:
+                    - img
+          - generic [ref=e596] [cursor=pointer]:
+            - link [ref=e597]:
+              - /url: /watch?v=x66BVT8gc1k&list=RDx66BVT8gc1k&start_radio=1&pp=oAcB
+              - generic [ref=e603]:
+                - generic [ref=e606]:
+                  - img
+                - generic [ref=e607]: 3:54
+            - generic [ref=e609]:
+              - button "Go to channel jaded" [ref=e613]
+              - generic [ref=e617]:
+                - heading "Ed Sheeran - Shape of You" [level=3] [ref=e618]:
+                  - link "Ed Sheeran - Shape of You 3 minutes, 54 seconds" [ref=e619]:
+                    - /url: /watch?v=x66BVT8gc1k&list=RDx66BVT8gc1k&start_radio=1&pp=oAcB
+                    - text: Ed Sheeran - Shape of You
+                - generic [ref=e621]:
+                  - group [ref=e622]:
+                    - link "jaded" [ref=e625]:
+                      - /url: /@jadedrnb
+                  - group [ref=e626]:
+                    - generic [ref=e627]: 13K views
+                    - generic [ref=e628]: •
+                    - generic "4 days ago" [ref=e629]
+              - button "More actions" [ref=e632]:
+                - generic [ref=e636]:
+                  - img
+          - generic [ref=e649] [cursor=pointer]:
+            - link [ref=e650]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXg3F7SlLasP_B9miqL8PnZ3r4Aft3YeciAHlroTOohWwkB8QAiAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoE9gFP0IXvKtddeS-R2PC5NoHIRMsCm1PEFpi1M7oXbeA8yn0CntvoZ2wh6UHMq_91YtPNktA43PrKWhOao1lS5hrMZA0t1YzWbCRlFyCR1F712CNreug3lDmESA19I5R_V2GL0LP7OED1jVWPK_COYFlM4rGOCkz0SxAvVDPM3FqQzZpaj10wqTkU6c2Kj_vQOQTVqh0IYqevf6TscpL-JVRzC-DsRMCB4602RqyU2rELq7vN91QpdFTgl1TG14xiskUmwwTUvZfitWfgmoDxL68l_ax_4RQFRVfRf08dQHx9zeRIkl0r_8As1MI4QE9FnqZ5lLSWgJiIBY_lnstXkgUKCBNoAXiLgPDgAqAGoQGAB92d9d8CkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAt3ZTBhTWp5YXoyb6gIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWKia-sOWvZUDYAGaCUNodHRwczovL3d3dy5hZG9iZS5jb20vaW4vYWNyb2JhdC9jYW1wYWlnbi9kby10aGF0LXdpdGgtYWNyb2JhdC5odG1ssQnst3OOUu-9JcgJF8gJjwHICcIByAmXAroLPQgCEAUYBCAHKAEwGUABSABYZGAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMFdml0cGXQCxLgCwGiDC9iEAoOY29tLmFkb2JlLnBvc3RqFgoUY29tLmFkb2JlLnNwYXJrLnBvc3R4AIgBANIMAhAB2gwlCgoQkIG1xoCj3swaEgIBAxoNGI_lnstXIOzMroXsBUABSgIQH5oNARKqDQJJTsgNAdINwwRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlqLVdleTFlb0FvdUE4T0FDc0FLUnVvWG5BMEE3RUpmbnVnSDVqYV8yMzdIMDFDZTJLZWFWV2twOTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JsOERheklsYVRkVy12UHd6UG9fVFBZR3l6OVp2a19zZDRKbm5hTElzYmw5c0JHT3dsUVNLVzVrenNnLU04MllrdkUwR3lkZjdBbE9Eak13O2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL2luL2Fjcm9iYXQvY2FtcGFpZ24vZG8tdGhhdC13aXRoLWFjcm9iYXQuaHRtbD9zZGlkPTNYNzI5UEI1Jm12PXNvY2lhbCZtdjI9cGFpZHNvYyZnYWRfc291cmNlPTKwE8nDqyO4E____________wGIFAOwFALAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXV7_CAho-GPC6FwYoADAAOAHQGAHwGAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYAiAAEgI1mvD_BwE&num=2&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_1tnIxgfaTfhBxFVYpXc7noPybIcQ&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e655]:
+                - generic [ref=e659]:
+                  - img
+            - generic [ref=e663]:
+              - generic [ref=e664]:
+                - button "Adobe Document Cloud Media" [ref=e668]
+                - generic [ref=e671]:
+                  - link "Use Acrobat to summarise key points in your documents quickly, using the AI Assistant." [ref=e675]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXg3F7SlLasP_B9miqL8PnZ3r4Aft3YeciAHlroTOohWwkB8QAiAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoE9gFP0IXvKtddeS-R2PC5NoHIRMsCm1PEFpi1M7oXbeA8yn0CntvoZ2wh6UHMq_91YtPNktA43PrKWhOao1lS5hrMZA0t1YzWbCRlFyCR1F712CNreug3lDmESA19I5R_V2GL0LP7OED1jVWPK_COYFlM4rGOCkz0SxAvVDPM3FqQzZpaj10wqTkU6c2Kj_vQOQTVqh0IYqevf6TscpL-JVRzC-DsRMCB4602RqyU2rELq7vN91QpdFTgl1TG14xiskUmwwTUvZfitWfgmoDxL68l_ax_4RQFRVfRf08dQHx9zeRIkl0r_8As1MI4QE9FnqZ5lLSWgJiIBY_lnstXkgUKCBNoAXiLgPDgAqAGoQGAB92d9d8CkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAt3ZTBhTWp5YXoyb6gIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWKia-sOWvZUDYAGaCUNodHRwczovL3d3dy5hZG9iZS5jb20vaW4vYWNyb2JhdC9jYW1wYWlnbi9kby10aGF0LXdpdGgtYWNyb2JhdC5odG1ssQnst3OOUu-9JcgJF8gJjwHICcIByAmXAroLPQgCEAUYBCAHKAEwGUABSABYZGAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMFdml0cGXQCxLgCwGiDC9iEAoOY29tLmFkb2JlLnBvc3RqFgoUY29tLmFkb2JlLnNwYXJrLnBvc3R4AIgBANIMAhAB2gwlCgoQkIG1xoCj3swaEgIBAxoNGI_lnstXIOzMroXsBUABSgIQH5oNARKqDQJJTsgNAdINwwRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlqLVdleTFlb0FvdUE4T0FDc0FLUnVvWG5BMEE3RUpmbnVnSDVqYV8yMzdIMDFDZTJLZWFWV2twOTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JsOERheklsYVRkVy12UHd6UG9fVFBZR3l6OVp2a19zZDRKbm5hTElzYmw5c0JHT3dsUVNLVzVrenNnLU04MllrdkUwR3lkZjdBbE9Eak13O2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL2luL2Fjcm9iYXQvY2FtcGFpZ24vZG8tdGhhdC13aXRoLWFjcm9iYXQuaHRtbD9zZGlkPTNYNzI5UEI1Jm12PXNvY2lhbCZtdjI9cGFpZHNvYyZnYWRfc291cmNlPTKwE8nDqyO4E____________wGIFAOwFALAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXV7_CAho-GPC6FwYoADAAOAHQGAHwGAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYAiAAEgI1mvD_BwE&num=2&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_1tnIxgfaTfhBxFVYpXc7noPybIcQ&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e676]:
+                    - generic [ref=e678]:
+                      - generic [ref=e679]: Sponsored
+                      - text: ·
+                    - generic [ref=e680]: Adobe Acrobat
+                - button "My Ad Center" [ref=e683]:
+                  - generic [ref=e687]:
+                    - img
+              - generic [ref=e693]:
+                - link "Watch" [ref=e696]:
+                  - /url: /watch?v=we0aMjyaz2o
+                  - generic [ref=e697]: Watch
+                - link "Learn more" [ref=e703]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXg3F7SlLasP_B9miqL8PnZ3r4Aft3YeciAHlroTOohWwkB8QAiAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGL4oqgAagDBMgDCqoE9gFP0IXvKtddeS-R2PC5NoHIRMsCm1PEFpi1M7oXbeA8yn0CntvoZ2wh6UHMq_91YtPNktA43PrKWhOao1lS5hrMZA0t1YzWbCRlFyCR1F712CNreug3lDmESA19I5R_V2GL0LP7OED1jVWPK_COYFlM4rGOCkz0SxAvVDPM3FqQzZpaj10wqTkU6c2Kj_vQOQTVqh0IYqevf6TscpL-JVRzC-DsRMCB4602RqyU2rELq7vN91QpdFTgl1TG14xiskUmwwTUvZfitWfgmoDxL68l_ax_4RQFRVfRf08dQHx9zeRIkl0r_8As1MI4QE9FnqZ5lLSWgJiIBY_lnstXkgUKCBNoAXiLgPDgAqAGoQGAB92d9d8CkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAt3ZTBhTWp5YXoyb6gIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWKia-sOWvZUDYAGaCUNodHRwczovL3d3dy5hZG9iZS5jb20vaW4vYWNyb2JhdC9jYW1wYWlnbi9kby10aGF0LXdpdGgtYWNyb2JhdC5odG1ssQnst3OOUu-9JcgJF8gJjwHICcIByAmXAroLPQgCEAUYBCAHKAEwGUABSABYZGAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMFdml0cGXQCxLgCwGiDC9iEAoOY29tLmFkb2JlLnBvc3RqFgoUY29tLmFkb2JlLnNwYXJrLnBvc3R4AIgBANIMAhAB2gwlCgoQkIG1xoCj3swaEgIBAxoNGI_lnstXIOzMroXsBUABSgIQH5oNARKqDQJJTsgNAdINwwRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlqLVdleTFlb0FvdUE4T0FDc0FLUnVvWG5BMEE3RUpmbnVnSDVqYV8yMzdIMDFDZTJLZWFWV2twOTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JsOERheklsYVRkVy12UHd6UG9fVFBZR3l6OVp2a19zZDRKbm5hTElzYmw5c0JHT3dsUVNLVzVrenNnLU04MllrdkUwR3lkZjdBbE9Eak13O2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL2luL2Fjcm9iYXQvY2FtcGFpZ24vZG8tdGhhdC13aXRoLWFjcm9iYXQuaHRtbD9zZGlkPTNYNzI5UEI1Jm12PXNvY2lhbCZtdjI9cGFpZHNvYyZnYWRfc291cmNlPTKwE8nDqyO4E____________wGIFAOwFALAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXV7_CAho-GPC6FwYoADAAOAHQGAHwGAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYAiAAEgI1mvD_BwE&num=2&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_1tnIxgfaTfhBxFVYpXc7noPybIcQ&ctype=110&video_id=we0aMjyaz2o&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e704]: Learn more
+          - generic [ref=e711]:
+            - heading "Shorts" [level=2] [ref=e714]:
+              - generic [ref=e717]:
+                - img
+              - generic [ref=e720]: Shorts
+            - generic [ref=e723]:
+              - generic [ref=e727]:
+                - link [ref=e728] [cursor=pointer]:
+                  - /url: /shorts/LTsyz5AlTcU
+                - generic [ref=e732] [cursor=pointer]:
+                  - link "This version is my fav 🤩" [ref=e733]:
+                    - /url: /shorts/LTsyz5AlTcU
+                  - generic [ref=e734]: 24M views
+                - button "More actions" [ref=e736] [cursor=pointer]:
+                  - generic [ref=e740]:
+                    - img
+              - generic [ref=e747]:
+                - link [ref=e748] [cursor=pointer]:
+                  - /url: /shorts/DE3f6acnOGM
+                - generic [ref=e752] [cursor=pointer]:
+                  - link "Voxford - Carol of the bells" [ref=e753]:
+                    - /url: /shorts/DE3f6acnOGM
+                  - generic [ref=e754]: 1M views
+                - button "More actions" [ref=e756] [cursor=pointer]:
+                  - generic [ref=e760]:
+                    - img
+              - generic [ref=e767]:
+                - link [ref=e768] [cursor=pointer]:
+                  - /url: /shorts/sMCyHpYvR0Y
+                - generic [ref=e772] [cursor=pointer]:
+                  - link "#edit" [ref=e773]:
+                    - /url: /shorts/sMCyHpYvR0Y
+                  - generic [ref=e774]: 5M views
+                - button "More actions" [ref=e776] [cursor=pointer]:
+                  - generic [ref=e780]:
+                    - img
+          - generic [ref=e787] [cursor=pointer]:
+            - link [ref=e788]:
+              - /url: /watch?v=dXZ8ed_1KUo&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e795]: 17:29
+            - generic [ref=e797]:
+              - button "Go to channel Brent Rivera" [ref=e801]
+              - generic [ref=e805]:
+                - heading "Exploring an Abandoned Shipping Container Lost at Sea!" [level=3] [ref=e806]:
+                  - link "Exploring an Abandoned Shipping Container Lost at Sea! 17 minutes" [ref=e807]:
+                    - /url: /watch?v=dXZ8ed_1KUo&pp=ugUEEgJlbg%3D%3D
+                    - text: Exploring an Abandoned Shipping Container Lost at Sea!
+                - generic [ref=e809]:
+                  - group [ref=e810]:
+                    - link "Brent Rivera" [ref=e813]:
+                      - /url: /@brentrivera
+                      - text: Brent Rivera
+                      - img [ref=e816]:
+                        - generic [ref=e818]:
+                          - img
+                  - group [ref=e819]:
+                    - generic [ref=e820]: 5.4M views
+                    - generic [ref=e821]: •
+                    - generic "3 days ago" [ref=e822]
+              - button "More actions" [ref=e825]:
+                - generic [ref=e829]:
+                  - img
+          - generic [ref=e836] [cursor=pointer]:
+            - link [ref=e837]:
+              - /url: /watch?v=GFzJSV3M4mQ&list=RDGFzJSV3M4mQ&start_radio=1&pp=oAcB
+              - generic [ref=e843]:
+                - generic [ref=e846]:
+                  - img
+                - generic [ref=e847]: 4:10
+            - generic [ref=e849]:
+              - button "Go to channel Vibe Music" [ref=e853]
+              - generic [ref=e857]:
+                - heading "Mario - Let Me Love You (Lyrics)" [level=3] [ref=e858]:
+                  - link "Mario - Let Me Love You (Lyrics) 4 minutes, 10 seconds" [ref=e859]:
+                    - /url: /watch?v=GFzJSV3M4mQ&list=RDGFzJSV3M4mQ&start_radio=1&pp=oAcB
+                    - text: Mario - Let Me Love You (Lyrics)
+                - generic [ref=e861]:
+                  - group [ref=e862]:
+                    - link "Vibe Music" [ref=e865]:
+                      - /url: /@vibemusic.
+                      - text: Vibe Music
+                      - img [ref=e868]:
+                        - generic [ref=e870]:
+                          - img
+                  - group [ref=e871]:
+                    - generic [ref=e872]: 33M views
+                    - generic [ref=e873]: •
+                    - generic "1 year ago" [ref=e874]
+              - button "More actions" [ref=e877]:
+                - generic [ref=e881]:
+                  - img
+          - generic [ref=e888] [cursor=pointer]:
+            - link [ref=e889]:
+              - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+              - generic [ref=e895]:
+                - generic [ref=e898]:
+                  - img
+                - generic [ref=e899]: 3:07
+            - generic [ref=e901]:
+              - button "Go to channel Lindsey Stirling" [ref=e905]
+              - generic [ref=e909]:
+                - heading "Lindsey Stirling - Carol of the Bells (Official Music Video)" [level=3] [ref=e910]:
+                  - link "Lindsey Stirling - Carol of the Bells (Official Music Video) 3 minutes, 7 seconds" [ref=e911]:
+                    - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+                    - text: Lindsey Stirling - Carol of the Bells (Official Music Video)
+                - generic [ref=e913]:
+                  - group [ref=e914]:
+                    - link "Lindsey Stirling" [ref=e917]:
+                      - /url: /channel/UCyC_4jvPzLiSkJkLIkA7B8g
+                      - text: Lindsey Stirling
+                      - img [ref=e920]:
+                        - generic [ref=e922]:
+                          - img
+                  - group [ref=e923]:
+                    - generic [ref=e924]: 194M views
+                    - generic [ref=e925]: •
+                    - generic "8 years ago" [ref=e926]
+              - button "More actions" [ref=e929]:
+                - generic [ref=e933]:
+                  - img
+          - generic [ref=e940] [cursor=pointer]:
+            - link [ref=e941]:
+              - /url: /watch?v=ayWQQCqbUN4
+              - generic [ref=e948]: 16:28
+            - generic [ref=e950]:
+              - button "Go to channel Mamunur Official" [ref=e954]
+              - generic [ref=e958]:
+                - heading "Brazil vs Norway 1-2 Highlights | Goals & Extended Highlights- brazil vs norway highlights" [level=3] [ref=e959]:
+                  - link "Brazil vs Norway 1-2 Highlights | Goals & Extended Highlights- brazil vs norway highlights 16 minutes" [ref=e960]:
+                    - /url: /watch?v=ayWQQCqbUN4
+                    - text: Brazil vs Norway 1-2 Highlights | Goals & Extended Highlights- brazil vs norway highlights
+                - generic [ref=e962]:
+                  - group [ref=e963]:
+                    - link "Mamunur Official" [ref=e966]:
+                      - /url: /channel/UC04TVgVT4Qvam48bE4bx7BQ
+                      - text: Mamunur Official
+                      - img [ref=e969]:
+                        - generic [ref=e971]:
+                          - img
+                  - group [ref=e972]:
+                    - generic [ref=e973]: 5.8K views
+                    - generic [ref=e974]: •
+                    - generic "2 hours ago" [ref=e975]
+              - button "More actions" [ref=e978]:
+                - generic [ref=e982]:
+                  - img
+          - generic [ref=e989] [cursor=pointer]:
+            - link [ref=e990]:
+              - /url: /watch?v=yBy5NnLTiWQ&pp=0gcJCUwLAYcqIYzv
+              - generic [ref=e997]: 36:19
+            - generic [ref=e999]:
+              - button "Go to channel FlameFrags" [ref=e1003]
+              - generic [ref=e1007]:
+                - heading "I Got Trained By the World's Deadliest Minecraft Player" [level=3] [ref=e1008]:
+                  - link "I Got Trained By the World's Deadliest Minecraft Player 36 minutes" [ref=e1009]:
+                    - /url: /watch?v=yBy5NnLTiWQ&pp=0gcJCUwLAYcqIYzv
+                    - text: I Got Trained By the World's Deadliest Minecraft Player
+                - generic [ref=e1011]:
+                  - group [ref=e1012]:
+                    - link "FlameFrags" [ref=e1015]:
+                      - /url: /@FlameFragsMC
+                      - text: FlameFrags
+                      - img [ref=e1018]:
+                        - generic [ref=e1020]:
+                          - img
+                  - group [ref=e1021]:
+                    - generic [ref=e1022]: 2.1M views
+                    - generic [ref=e1023]: •
+                    - generic "2 days ago" [ref=e1024]
+              - button "More actions" [ref=e1027]:
+                - generic [ref=e1031]:
+                  - img
+          - generic [ref=e1038] [cursor=pointer]:
+            - link [ref=e1039]:
+              - /url: /watch?v=rcVEQ5gjsho
+              - generic [ref=e1046]: 18:20
+            - generic [ref=e1048]:
+              - button "Go to channel Be superior" [ref=e1052]
+              - generic [ref=e1056]:
+                - heading "𝚆𝚑𝚎𝚗 𝙲𝚊𝚛𝚝𝚘𝚘𝚗 𝙲𝚑𝚊𝚛𝚊𝚌𝚝𝚎𝚛𝚜 𝚃𝚛𝚒𝚎𝚍 𝚃𝚘 𝚃𝚎𝚕𝚕 𝚄𝚜 𝚂𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐.." [level=3] [ref=e1057]:
+                  - link "𝚆𝚑𝚎𝚗 𝙲𝚊𝚛𝚝𝚘𝚘𝚗 𝙲𝚑𝚊𝚛𝚊𝚌𝚝𝚎𝚛𝚜 𝚃𝚛𝚒𝚎𝚍 𝚃𝚘 𝚃𝚎𝚕𝚕 𝚄𝚜 𝚂𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐.. 18 minutes" [ref=e1058]:
+                    - /url: /watch?v=rcVEQ5gjsho
+                    - text: 𝚆𝚑𝚎𝚗 𝙲𝚊𝚛𝚝𝚘𝚘𝚗 𝙲𝚑𝚊𝚛𝚊𝚌𝚝𝚎𝚛𝚜 𝚃𝚛𝚒𝚎𝚍 𝚃𝚘 𝚃𝚎𝚕𝚕 𝚄𝚜 𝚂𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐..
+                - generic [ref=e1060]:
+                  - group [ref=e1061]:
+                    - link "Be superior" [ref=e1064]:
+                      - /url: /@Besuperior-l8v
+                  - group [ref=e1065]:
+                    - generic [ref=e1066]: 3.3M views
+                    - generic [ref=e1067]: •
+                    - generic "1 year ago" [ref=e1068]
+              - button "More actions" [ref=e1071]:
+                - generic [ref=e1075]:
+                  - img
+          - generic [ref=e1088] [cursor=pointer]:
+            - link [ref=e1089]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CJRPn7SlLasP_B9miqL8PnZ3r4Afq6-GSiAG6ifnk0RRkEAMgAGDlgoCA2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjpDcsSioAwTIAwqqBNEBT9CF7yrXXXkvkdjwuTaByETLAptTxBaYtTO6F23gPMp9Ap7b6GdsIelBzKv_dWLTzZLQONz6yloTmqNZUuYazGQNLdWM1mwkZRcgkdRe9dgja3roN5Q5hEgNfSOUf1dhi9Cz-zhA9Y1VjyvwjmBZTOKxjgpM9EsQL1QzzNxakM2aWo9dMKk5FOnNio_70Dkc1WeHygdvZXH7Twj8ahFOn09BMRnmSeiHFlBn2qC9oiO5-gZ8GRxO8HN_9vUNQRagIEn8MUaDY3OX8pR49W6a7s2IBd-E76NXkgUJCBNoAXir1bMjoAahAYAH44nNIpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWU1LRG9sRHFXclGoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiomvrDlr2VA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQnryMyBBLCyysgJF8gJjwHICcIBugs9CAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6AwV2aXRwZdALEuALAaIMNWIXChVjb20uZ29vZ2xlLmNocm9tZS5pb3NqFQoTY29tLndhbG1hcnQuYW5kcm9pZHgAiAEA0gwCEAHaDCYKCxCQnri7raK8tIkBEgIBAxoNGN-E76NXINu0_PfKBUABSgIQH5oNARKqDQJJTsgNAdINiwNodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjUyOTUuNTA4NzgxM0RFTUFOREdFTi9CMzQ2MTQ2OTguNDM3NjQyMjEzO2RjX3Rya19haWQ9NjMwNzQyMDgyO2RjX3Rya19jaWQ9MjQ2NjExOTI1O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2dkcHI9JHtHRFBSfTtnZHByX2NvbnNlbnQ9JHtHRFBSX0NPTlNFTlRfNzU1fTtsdGQ9O2RjX3Rkdj0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNEaHJMWXI1eVc0RUFZRFEtY1hNSm5mNXNUU3B2aTZJU3p3MDRtdi1SbDg2c0ZlLUlhT2tFSmRYWGFsRGdxLUk2UGY2SllXLVU4enV1cFJOQTtkY19wdWJpZD02P2dhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzQyOTEwNDIyM7gT____________AYgUArAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYAyAAEgIehvD_BwE&num=3&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_3DGc2_jjo_TINmGtdYR_30pKjFjA&ctype=110&video_id=YMKDolDqWrQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e1094]:
+                - generic [ref=e1098]:
+                  - img
+            - generic [ref=e1102]:
+              - generic [ref=e1103]:
+                - button "Google Chrome" [ref=e1107]
+                - generic [ref=e1110]:
+                  - link "Download Chrome to automatically browse with built-in privacy and security features" [ref=e1114]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CJRPn7SlLasP_B9miqL8PnZ3r4Afq6-GSiAG6ifnk0RRkEAMgAGDlgoCA2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjpDcsSioAwTIAwqqBNEBT9CF7yrXXXkvkdjwuTaByETLAptTxBaYtTO6F23gPMp9Ap7b6GdsIelBzKv_dWLTzZLQONz6yloTmqNZUuYazGQNLdWM1mwkZRcgkdRe9dgja3roN5Q5hEgNfSOUf1dhi9Cz-zhA9Y1VjyvwjmBZTOKxjgpM9EsQL1QzzNxakM2aWo9dMKk5FOnNio_70Dkc1WeHygdvZXH7Twj8ahFOn09BMRnmSeiHFlBn2qC9oiO5-gZ8GRxO8HN_9vUNQRagIEn8MUaDY3OX8pR49W6a7s2IBd-E76NXkgUJCBNoAXir1bMjoAahAYAH44nNIpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWU1LRG9sRHFXclGoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiomvrDlr2VA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQnryMyBBLCyysgJF8gJjwHICcIBugs9CAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6AwV2aXRwZdALEuALAaIMNWIXChVjb20uZ29vZ2xlLmNocm9tZS5pb3NqFQoTY29tLndhbG1hcnQuYW5kcm9pZHgAiAEA0gwCEAHaDCYKCxCQnri7raK8tIkBEgIBAxoNGN-E76NXINu0_PfKBUABSgIQH5oNARKqDQJJTsgNAdINiwNodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjUyOTUuNTA4NzgxM0RFTUFOREdFTi9CMzQ2MTQ2OTguNDM3NjQyMjEzO2RjX3Rya19haWQ9NjMwNzQyMDgyO2RjX3Rya19jaWQ9MjQ2NjExOTI1O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2dkcHI9JHtHRFBSfTtnZHByX2NvbnNlbnQ9JHtHRFBSX0NPTlNFTlRfNzU1fTtsdGQ9O2RjX3Rkdj0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNEaHJMWXI1eVc0RUFZRFEtY1hNSm5mNXNUU3B2aTZJU3p3MDRtdi1SbDg2c0ZlLUlhT2tFSmRYWGFsRGdxLUk2UGY2SllXLVU4enV1cFJOQTtkY19wdWJpZD02P2dhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzQyOTEwNDIyM7gT____________AYgUArAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYAyAAEgIehvD_BwE&num=3&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_3DGc2_jjo_TINmGtdYR_30pKjFjA&ctype=110&video_id=YMKDolDqWrQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1115]:
+                    - generic [ref=e1117]:
+                      - generic [ref=e1118]: Sponsored
+                      - text: ·
+                    - generic [ref=e1119]: Google Chrome
+                - button "My Ad Center" [ref=e1122]:
+                  - generic [ref=e1126]:
+                    - img
+              - generic [ref=e1132]:
+                - link "Watch" [ref=e1135]:
+                  - /url: /watch?v=YMKDolDqWrQ
+                  - generic [ref=e1136]: Watch
+                - link "Download" [ref=e1142]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CJRPn7SlLasP_B9miqL8PnZ3r4Afq6-GSiAG6ifnk0RRkEAMgAGDlgoCA2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjpDcsSioAwTIAwqqBNEBT9CF7yrXXXkvkdjwuTaByETLAptTxBaYtTO6F23gPMp9Ap7b6GdsIelBzKv_dWLTzZLQONz6yloTmqNZUuYazGQNLdWM1mwkZRcgkdRe9dgja3roN5Q5hEgNfSOUf1dhi9Cz-zhA9Y1VjyvwjmBZTOKxjgpM9EsQL1QzzNxakM2aWo9dMKk5FOnNio_70Dkc1WeHygdvZXH7Twj8ahFOn09BMRnmSeiHFlBn2qC9oiO5-gZ8GRxO8HN_9vUNQRagIEn8MUaDY3OX8pR49W6a7s2IBd-E76NXkgUJCBNoAXir1bMjoAahAYAH44nNIpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWU1LRG9sRHFXclGoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiomvrDlr2VA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQnryMyBBLCyysgJF8gJjwHICcIBugs9CAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6AwV2aXRwZdALEuALAaIMNWIXChVjb20uZ29vZ2xlLmNocm9tZS5pb3NqFQoTY29tLndhbG1hcnQuYW5kcm9pZHgAiAEA0gwCEAHaDCYKCxCQnri7raK8tIkBEgIBAxoNGN-E76NXINu0_PfKBUABSgIQH5oNARKqDQJJTsgNAdINiwNodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjUyOTUuNTA4NzgxM0RFTUFOREdFTi9CMzQ2MTQ2OTguNDM3NjQyMjEzO2RjX3Rya19haWQ9NjMwNzQyMDgyO2RjX3Rya19jaWQ9MjQ2NjExOTI1O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2dkcHI9JHtHRFBSfTtnZHByX2NvbnNlbnQ9JHtHRFBSX0NPTlNFTlRfNzU1fTtsdGQ9O2RjX3Rkdj0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNEaHJMWXI1eVc0RUFZRFEtY1hNSm5mNXNUU3B2aTZJU3p3MDRtdi1SbDg2c0ZlLUlhT2tFSmRYWGFsRGdxLUk2UGY2SllXLVU4enV1cFJOQTtkY19wdWJpZD02P2dhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzQyOTEwNDIyM7gT____________AYgUArAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYAyAAEgIehvD_BwE&num=3&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_3DGc2_jjo_TINmGtdYR_30pKjFjA&ctype=110&video_id=YMKDolDqWrQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1143]: Download
+          - generic [ref=e1150] [cursor=pointer]:
+            - link [ref=e1151]:
+              - /url: /watch?v=U_LlX4t0A9I&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1158]: 26:10
+            - generic [ref=e1160]:
+              - button "Go to channel MrBeast" [ref=e1164]
+              - generic [ref=e1168]:
+                - heading "$10,000 Every Day You Survive In The Wilderness" [level=3] [ref=e1169]:
+                  - link "$10,000 Every Day You Survive In The Wilderness 26 minutes" [ref=e1170]:
+                    - /url: /watch?v=U_LlX4t0A9I&pp=ugUEEgJlbg%3D%3D
+                    - text: $10,000 Every Day You Survive In The Wilderness
+                - generic [ref=e1172]:
+                  - group [ref=e1173]:
+                    - link "MrBeast" [ref=e1176]:
+                      - /url: /@MrBeast
+                      - text: MrBeast
+                      - img [ref=e1179]:
+                        - generic [ref=e1181]:
+                          - img
+                  - group [ref=e1182]:
+                    - generic [ref=e1183]: 391M views
+                    - generic [ref=e1184]: •
+                    - generic "2 years ago" [ref=e1185]
+              - button "More actions" [ref=e1188]:
+                - generic [ref=e1192]:
+                  - img
+          - generic [ref=e1199] [cursor=pointer]:
+            - link [ref=e1200]:
+              - /url: /watch?v=salwJjShv2M&list=RDsalwJjShv2M&start_radio=1&pp=oAcB
+              - generic [ref=e1206]:
+                - generic [ref=e1209]:
+                  - img
+                - generic [ref=e1210]: 3:43
+            - generic [ref=e1212]:
+              - button "Go to channel 7clouds" [ref=e1216]
+              - generic [ref=e1220]:
+                - heading "Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026" [level=3] [ref=e1221]:
+                  - link "Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026 3 minutes, 43 seconds" [ref=e1222]:
+                    - /url: /watch?v=salwJjShv2M&list=RDsalwJjShv2M&start_radio=1&pp=oAcB
+                    - text: Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026
+                - generic [ref=e1224]:
+                  - group [ref=e1225]:
+                    - link "7clouds" [ref=e1228]:
+                      - /url: /@7clouds
+                      - text: 7clouds
+                      - img [ref=e1231]:
+                        - generic [ref=e1233]:
+                          - img
+                  - group [ref=e1234]:
+                    - generic [ref=e1235]: 11M views
+                    - generic [ref=e1236]: •
+                    - generic "1 month ago" [ref=e1237]
+              - button "More actions" [ref=e1240]:
+                - generic [ref=e1244]:
+                  - img
+          - generic [ref=e1251] [cursor=pointer]:
+            - link [ref=e1252]:
+              - /url: /watch?v=Gj8TdHnIfuk
+              - generic [ref=e1259]: 15:24
+            - generic [ref=e1261]:
+              - link "Collaboration channels" [ref=e1263]
+              - generic [ref=e1280]:
+                - heading "Discipline Changes Everything | Best Motivational Speech | Novak Djokovic" [level=3] [ref=e1281]:
+                  - link "Discipline Changes Everything | Best Motivational Speech | Novak Djokovic 15 minutes" [ref=e1282]:
+                    - /url: /watch?v=Gj8TdHnIfuk
+                    - text: Discipline Changes Everything | Best Motivational Speech | Novak Djokovic
+                - generic [ref=e1284]:
+                  - group [ref=e1285]:
+                    - generic [ref=e1286]: The Shift Archives and Stoic Shift
+                  - group [ref=e1287]:
+                    - generic [ref=e1288]: 821K views
+                    - generic [ref=e1289]: •
+                    - generic "1 month ago" [ref=e1290]
+              - button "More actions" [ref=e1293]:
+                - generic [ref=e1297]:
+                  - img
+          - generic [ref=e1304] [cursor=pointer]:
+            - link [ref=e1305]:
+              - /url: /watch?v=lacFcgcHx6I&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e1312]: 2:52:02
+            - generic [ref=e1314]:
+              - button "Go to channel Raj Shamani" [ref=e1318]
+              - generic [ref=e1322]:
+                - 'heading "Top Brain Scientist: Billionaire Brain, Anxiety & Addictions | Vidita Vaidya | FO518 Raj Shamani" [level=3] [ref=e1323]':
+                  - 'link "Top Brain Scientist: Billionaire Brain, Anxiety & Addictions | Vidita Vaidya | FO518 Raj Shamani 2 hours, 52 minutes" [ref=e1324]':
+                    - /url: /watch?v=lacFcgcHx6I&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: "Top Brain Scientist: Billionaire Brain, Anxiety & Addictions | Vidita Vaidya | FO518 Raj Shamani"
+                - generic [ref=e1326]:
+                  - group [ref=e1327]:
+                    - link "Raj Shamani" [ref=e1330]:
+                      - /url: /@rajshamani
+                      - text: Raj Shamani
+                      - img [ref=e1333]:
+                        - generic [ref=e1335]:
+                          - img
+                  - group [ref=e1336]:
+                    - generic [ref=e1337]: 2.4M views
+                    - generic [ref=e1338]: •
+                    - generic "1 month ago" [ref=e1339]
+              - button "More actions" [ref=e1342]:
+                - generic [ref=e1346]:
+                  - img
+          - generic [ref=e1353] [cursor=pointer]:
+            - link [ref=e1354]:
+              - /url: /watch?v=xvT1jH8B9AM&list=RDxvT1jH8B9AM&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e1360]:
+                - generic [ref=e1363]:
+                  - img
+                - generic [ref=e1364]: 4:48
+            - generic [ref=e1366]:
+              - link "Collaboration channels" [ref=e1368]
+              - generic [ref=e1385]:
+                - heading "KALYANI (with Shreya Ghoshal) OFFICIAL MUSIC VIDEO | ARJN | KDS | FIFTY4 | RONN | SHREYA GHOSHAL |" [level=3] [ref=e1386]:
+                  - link "KALYANI (with Shreya Ghoshal) OFFICIAL MUSIC VIDEO | ARJN | KDS | FIFTY4 | RONN | SHREYA GHOSHAL | 4 minutes, 48 seconds" [ref=e1387]:
+                    - /url: /watch?v=xvT1jH8B9AM&list=RDxvT1jH8B9AM&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: KALYANI (with Shreya Ghoshal) OFFICIAL MUSIC VIDEO | ARJN | KDS | FIFTY4 | RONN | SHREYA GHOSHAL |
+                - generic [ref=e1389]:
+                  - group [ref=e1390]:
+                    - generic [ref=e1392]:
+                      - text: MONEY VERSE RECORDS and ARJN
+                      - img [ref=e1395]:
+                        - generic [ref=e1397]:
+                          - img
+                  - group [ref=e1398]:
+                    - generic [ref=e1399]: 6.2M views
+                    - generic [ref=e1400]: •
+                    - generic "4 days ago" [ref=e1401]
+              - button "More actions" [ref=e1404]:
+                - generic [ref=e1408]:
+                  - img
+          - generic [ref=e1415] [cursor=pointer]:
+            - link [ref=e1416]:
+              - /url: /watch?v=wv9mAPP8nv8&list=RDwv9mAPP8nv8&start_radio=1&pp=oAcB
+              - generic [ref=e1422]:
+                - generic [ref=e1425]:
+                  - img
+                - generic [ref=e1426]: 27:29
+            - generic [ref=e1428]:
+              - button "Go to channel BIZBEA MUSIC" [ref=e1432]
+              - generic [ref=e1436]:
+                - heading "Fantasy Vibes Playlist | Royalty Kingdom Songs | Top Favorite Fictional World ~" [level=3] [ref=e1437]:
+                  - link "Fantasy Vibes Playlist | Royalty Kingdom Songs | Top Favorite Fictional World ~ 27 minutes" [ref=e1438]:
+                    - /url: /watch?v=wv9mAPP8nv8&list=RDwv9mAPP8nv8&start_radio=1&pp=oAcB
+                    - text: Fantasy Vibes Playlist | Royalty Kingdom Songs | Top Favorite Fictional World ~
+                - generic [ref=e1440]:
+                  - group [ref=e1441]:
+                    - link "BIZBEA MUSIC" [ref=e1444]:
+                      - /url: /@bizbeamusicofficial
+                  - group [ref=e1445]:
+                    - generic [ref=e1446]: 11M views
+                    - generic [ref=e1447]: •
+                    - generic "1 year ago" [ref=e1448]
+              - button "More actions" [ref=e1451]:
+                - generic [ref=e1455]:
+                  - img
+          - generic [ref=e1468] [cursor=pointer]:
+            - link [ref=e1469]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CRISM7SlLasP_B9miqL8PnZ3r4Aerk7iMiAG6p9OUlRawkB8QBCAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGXp9CRPqgDBMgDCqoE2AFP0IXvKtddeS-R2PC5NoHIRMsCm1PEFpi1M7oXbeA8yn0CntvoZ2wh6UHMq_91YtPNktA43PrKWhOao1lS5hrMZA0t1YzWbCRlFyCR1F712CNreug3lDmESA19I5R_V2GL0LP7OED1jVWPK_COYFlM4rGOCkz0SxAvVDPM3FqQzZpaj10wqTkU6c2Kj_vQORzVZ4fKIm9ldftPWoxnD0yfT0lkFWiNLY0_grGp4r-Cq0K-qwMrNvfnNFQU5wTr0zzEYS7nn25TXY96X_ykpWoV_Trk5Hnlv2SIBbnM7J5ZkgUKCBNoAXijgL-tHKAGoQGAB9yDgpIckAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtzWUtvQ21MR045SagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWKia-sOWvZUDYAGaCRRodHRwczovL2NoYXRncHQuY29tL7EJ28KmKVfYaXLICRfICY8ByAnCAZgLAboLPQgCEAUYBCAHKAEwGUABSABYZGAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdml0cGXQCxKiDBtqFAoSY29tLm9wZW5haS5jaGF0Z3B0eACIAQDSDAIQAdoMJQoKENCgtqXZjJizMRICAQMaDRi5zOyeWSCck9vM_wVAAUoCEB-aDQESqg0CSU7IDQHSDckCaHR0cHM6Ly9jaGF0Z3B0LmNvbS8_bW9kZT1kZWZhdWx0JnByb21wdD0_dXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1wcm9ncmFtbWF0aWMmdXRtX2NhbXBhaWduPUdPT0dfQ19QUkdfREdOX0NvcmVfQ0hUX0JBVV9BQ1FfUEVSX0VYVF9BTExfQVBBQ19JTl9FTl8wNzAxMjYmdXRtX2NvbnRlbnQ9R09PR19DX1BSR19ER05fQ29yZV9DSFRfQkFVX0FDUV9QRVJfRVhUX0FMTF9BUEFDX0lOX0VOXzA3MDEyNiZjX2lkPTIzOTU1NDQ5NDAxJmNfYWdpZD0yMDYwNTA4NzE3MDgmY19jcmlkPTgxMzE3ODcwMzE4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM5NTU0NDk0MDG4E____________wGIFAOwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXRmAiHz3GmEm6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYBCAAEgIEtfD_BwE&num=4&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_1xh_WGoE6EnlehpPDNBwdeN4n9UQ&ctype=110&video_id=sYKoCmLGN9I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e1474]:
+                - generic [ref=e1478]:
+                  - img
+            - generic [ref=e1482]:
+              - generic [ref=e1483]:
+                - button "ChatGPT" [ref=e1487]
+                - generic [ref=e1490]:
+                  - link "Everyday questions answered." [ref=e1494]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CRISM7SlLasP_B9miqL8PnZ3r4Aerk7iMiAG6p9OUlRawkB8QBCAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGXp9CRPqgDBMgDCqoE2AFP0IXvKtddeS-R2PC5NoHIRMsCm1PEFpi1M7oXbeA8yn0CntvoZ2wh6UHMq_91YtPNktA43PrKWhOao1lS5hrMZA0t1YzWbCRlFyCR1F712CNreug3lDmESA19I5R_V2GL0LP7OED1jVWPK_COYFlM4rGOCkz0SxAvVDPM3FqQzZpaj10wqTkU6c2Kj_vQORzVZ4fKIm9ldftPWoxnD0yfT0lkFWiNLY0_grGp4r-Cq0K-qwMrNvfnNFQU5wTr0zzEYS7nn25TXY96X_ykpWoV_Trk5Hnlv2SIBbnM7J5ZkgUKCBNoAXijgL-tHKAGoQGAB9yDgpIckAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtzWUtvQ21MR045SagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWKia-sOWvZUDYAGaCRRodHRwczovL2NoYXRncHQuY29tL7EJ28KmKVfYaXLICRfICY8ByAnCAZgLAboLPQgCEAUYBCAHKAEwGUABSABYZGAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdml0cGXQCxKiDBtqFAoSY29tLm9wZW5haS5jaGF0Z3B0eACIAQDSDAIQAdoMJQoKENCgtqXZjJizMRICAQMaDRi5zOyeWSCck9vM_wVAAUoCEB-aDQESqg0CSU7IDQHSDckCaHR0cHM6Ly9jaGF0Z3B0LmNvbS8_bW9kZT1kZWZhdWx0JnByb21wdD0_dXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1wcm9ncmFtbWF0aWMmdXRtX2NhbXBhaWduPUdPT0dfQ19QUkdfREdOX0NvcmVfQ0hUX0JBVV9BQ1FfUEVSX0VYVF9BTExfQVBBQ19JTl9FTl8wNzAxMjYmdXRtX2NvbnRlbnQ9R09PR19DX1BSR19ER05fQ29yZV9DSFRfQkFVX0FDUV9QRVJfRVhUX0FMTF9BUEFDX0lOX0VOXzA3MDEyNiZjX2lkPTIzOTU1NDQ5NDAxJmNfYWdpZD0yMDYwNTA4NzE3MDgmY19jcmlkPTgxMzE3ODcwMzE4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM5NTU0NDk0MDG4E____________wGIFAOwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXRmAiHz3GmEm6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYBCAAEgIEtfD_BwE&num=4&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_1xh_WGoE6EnlehpPDNBwdeN4n9UQ&ctype=110&video_id=sYKoCmLGN9I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1495]:
+                    - generic [ref=e1497]:
+                      - generic [ref=e1498]: Sponsored
+                      - text: ·
+                    - generic [ref=e1499]: OpenAI
+                - button "My Ad Center" [ref=e1502]:
+                  - generic [ref=e1506]:
+                    - img
+              - generic [ref=e1512]:
+                - link "Watch" [ref=e1515]:
+                  - /url: /watch?v=sYKoCmLGN9I
+                  - generic [ref=e1516]: Watch
+                - link "Sign up" [ref=e1522]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CRISM7SlLasP_B9miqL8PnZ3r4Aerk7iMiAG6p9OUlRawkB8QBCAAYOWCgIDYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGXp9CRPqgDBMgDCqoE2AFP0IXvKtddeS-R2PC5NoHIRMsCm1PEFpi1M7oXbeA8yn0CntvoZ2wh6UHMq_91YtPNktA43PrKWhOao1lS5hrMZA0t1YzWbCRlFyCR1F712CNreug3lDmESA19I5R_V2GL0LP7OED1jVWPK_COYFlM4rGOCkz0SxAvVDPM3FqQzZpaj10wqTkU6c2Kj_vQORzVZ4fKIm9ldftPWoxnD0yfT0lkFWiNLY0_grGp4r-Cq0K-qwMrNvfnNFQU5wTr0zzEYS7nn25TXY96X_ykpWoV_Trk5Hnlv2SIBbnM7J5ZkgUKCBNoAXijgL-tHKAGoQGAB9yDgpIckAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtzWUtvQ21MR045SagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWKia-sOWvZUDYAGaCRRodHRwczovL2NoYXRncHQuY29tL7EJ28KmKVfYaXLICRfICY8ByAnCAZgLAboLPQgCEAUYBCAHKAEwGUABSABYZGAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdml0cGXQCxKiDBtqFAoSY29tLm9wZW5haS5jaGF0Z3B0eACIAQDSDAIQAdoMJQoKENCgtqXZjJizMRICAQMaDRi5zOyeWSCck9vM_wVAAUoCEB-aDQESqg0CSU7IDQHSDckCaHR0cHM6Ly9jaGF0Z3B0LmNvbS8_bW9kZT1kZWZhdWx0JnByb21wdD0_dXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1wcm9ncmFtbWF0aWMmdXRtX2NhbXBhaWduPUdPT0dfQ19QUkdfREdOX0NvcmVfQ0hUX0JBVV9BQ1FfUEVSX0VYVF9BTExfQVBBQ19JTl9FTl8wNzAxMjYmdXRtX2NvbnRlbnQ9R09PR19DX1BSR19ER05fQ29yZV9DSFRfQkFVX0FDUV9QRVJfRVhUX0FMTF9BUEFDX0lOX0VOXzA3MDEyNiZjX2lkPTIzOTU1NDQ5NDAxJmNfYWdpZD0yMDYwNTA4NzE3MDgmY19jcmlkPTgxMzE3ODcwMzE4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM5NTU0NDk0MDG4E____________wGIFAOwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXRmAiHz3GmEm6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIg6r6w5a9lQMVWRHqAR2dzhp8EAEYBCAAEgIEtfD_BwE&num=4&cid=CAASqgHkaOT69YdshEWbf-PxPlK71bxc5hKg_bHGgS7bSjHHsZRESETJRJIOFkywPhDsjaNWbmkdDAIQhyk9PYrUtWRf4XJbTDZ4LEGvhYijcjA5UHQVnIhY0U1CD1OIr5OvGSJF4bH-CPVJbPggCLIol-SydA5BZLljkpadys6Xg-aiN_wU8C-P36CXY6fxcxVBmsc1lIKVJ7DNOP0ViyD1iAUyRt2Wiue-oHi7aw&ad_cpn=%5BCPN%5D&sig=AOD64_1xh_WGoE6EnlehpPDNBwdeN4n9UQ&ctype=110&video_id=sYKoCmLGN9I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1523]: Sign up
+          - generic [ref=e1530] [cursor=pointer]:
+            - link [ref=e1531]:
+              - /url: /watch?v=OXFCZzeEjBU
+              - generic [ref=e1538]: 9:10
+            - generic [ref=e1540]:
+              - button "Go to channel Thirstyy" [ref=e1544]
+              - generic [ref=e1548]:
+                - heading "Harry Potter Bloopers That Made Filming Impossible 😂" [level=3] [ref=e1549]:
+                  - link "Harry Potter Bloopers That Made Filming Impossible 😂 9 minutes, 10 seconds" [ref=e1550]:
+                    - /url: /watch?v=OXFCZzeEjBU
+                    - text: Harry Potter Bloopers That Made Filming Impossible 😂
+                - generic [ref=e1552]:
+                  - group [ref=e1553]:
+                    - link "Thirstyy" [ref=e1556]:
+                      - /url: /@officialthirstyy
+                  - group [ref=e1557]:
+                    - generic [ref=e1558]: 1.7M views
+                    - generic [ref=e1559]: •
+                    - generic "3 months ago" [ref=e1560]
+              - button "More actions" [ref=e1563]:
+                - generic [ref=e1567]:
+                  - img
+          - generic [ref=e1574] [cursor=pointer]:
+            - link [ref=e1575]:
+              - /url: /watch?v=uddbZ9dEZwI&list=RDuddbZ9dEZwI&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e1581]:
+                - generic [ref=e1584]:
+                  - img
+                - generic [ref=e1585]: 2:58
+            - generic [ref=e1587]:
+              - button "Go to channel Tommee Profitt" [ref=e1591]
+              - generic [ref=e1595]:
+                - heading "Carol of the Bells (10th Anniversary Edition) - Tommee Profitt" [level=3] [ref=e1596]:
+                  - link "Carol of the Bells (10th Anniversary Edition) - Tommee Profitt 2 minutes, 58 seconds" [ref=e1597]:
+                    - /url: /watch?v=uddbZ9dEZwI&list=RDuddbZ9dEZwI&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Carol of the Bells (10th Anniversary Edition) - Tommee Profitt
+                - generic [ref=e1599]:
+                  - group [ref=e1600]:
+                    - link "Tommee Profitt" [ref=e1603]:
+                      - /url: /channel/UC4e7J19VFdz05QPtdHnuLbQ
+                      - text: Tommee Profitt
+                      - img [ref=e1606]:
+                        - generic [ref=e1608]:
+                          - img
+                  - group [ref=e1609]:
+                    - generic [ref=e1610]: 1M views
+                    - generic [ref=e1611]: •
+                    - generic "1 year ago" [ref=e1612]
+              - button "More actions" [ref=e1615]:
+                - generic [ref=e1619]:
+                  - img
+          - generic [ref=e1626] [cursor=pointer]:
+            - link [ref=e1627]:
+              - /url: /watch?v=Vj2Q_11tol0
+              - generic [ref=e1634]: 21:52
+            - generic [ref=e1636]:
+              - button "Go to channel ChessBase India" [ref=e1640]
+              - generic [ref=e1644]:
+                - heading "World Champion Gukesh vs Women's World Cup winner Divya Deshmukh | FIDE Grand Swiss 2025" [level=3] [ref=e1645]:
+                  - link "World Champion Gukesh vs Women's World Cup winner Divya Deshmukh | FIDE Grand Swiss 2025 21 minutes" [ref=e1646]:
+                    - /url: /watch?v=Vj2Q_11tol0
+                    - text: World Champion Gukesh vs Women's World Cup winner Divya Deshmukh | FIDE Grand Swiss 2025
+                - generic [ref=e1648]:
+                  - group [ref=e1649]:
+                    - link "ChessBase India" [ref=e1652]:
+                      - /url: /@ChessBaseIndiachannel
+                      - text: ChessBase India
+                      - img [ref=e1655]:
+                        - generic [ref=e1657]:
+                          - img
+                  - group [ref=e1658]:
+                    - generic [ref=e1659]: 9.2M views
+                    - generic [ref=e1660]: •
+                    - generic "9 months ago" [ref=e1661]
+              - button "More actions" [ref=e1664]:
+                - generic [ref=e1668]:
+                  - img
+          - generic [ref=e1675] [cursor=pointer]:
+            - link [ref=e1676]:
+              - /url: /watch?v=2yQWdDt_C88&list=RD2yQWdDt_C88&start_radio=1&pp=oAcB
+              - generic [ref=e1682]:
+                - generic [ref=e1685]:
+                  - img
+                - generic [ref=e1686]: 15:15
+            - generic [ref=e1688]:
+              - button "Go to channel สมชาย งามใจ" [ref=e1692]
+              - generic [ref=e1696]:
+                - heading "Dominic Fike - Babydoll (Lyrics)" [level=3] [ref=e1697]:
+                  - link "Dominic Fike - Babydoll (Lyrics) 15 minutes" [ref=e1698]:
+                    - /url: /watch?v=2yQWdDt_C88&list=RD2yQWdDt_C88&start_radio=1&pp=oAcB
+                    - text: Dominic Fike - Babydoll (Lyrics)
+                - generic [ref=e1700]:
+                  - group [ref=e1701]:
+                    - link "สมชาย งามใจ" [ref=e1704]:
+                      - /url: /@%E0%B8%AA%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88-%E0%B8%8F6%E0%B8%8D
+                  - group [ref=e1705]:
+                    - generic [ref=e1706]: 107K views
+                    - generic [ref=e1707]: •
+                    - generic "9 days ago" [ref=e1708]
+              - button "More actions" [ref=e1711]:
+                - generic [ref=e1715]:
+                  - img
+          - generic [ref=e1722] [cursor=pointer]:
+            - link [ref=e1723]:
+              - /url: /watch?v=E-81lwxXIwQ&list=RDE-81lwxXIwQ&start_radio=1&pp=oAcB
+              - generic [ref=e1729]:
+                - generic [ref=e1732]:
+                  - img
+                - generic [ref=e1733]: 3:58
+            - generic [ref=e1735]:
+              - button "Go to channel Alex Solf" [ref=e1739]
+              - generic [ref=e1743]:
+                - heading "Suzume · Suzume no Tojimari Theme OST Version [Sub Español]" [level=3] [ref=e1744]:
+                  - link "Suzume · Suzume no Tojimari Theme OST Version [Sub Español] 3 minutes, 58 seconds" [ref=e1745]:
+                    - /url: /watch?v=E-81lwxXIwQ&list=RDE-81lwxXIwQ&start_radio=1&pp=oAcB
+                    - text: Suzume · Suzume no Tojimari Theme OST Version [Sub Español]
+                - generic [ref=e1747]:
+                  - group [ref=e1748]:
+                    - link "Alex Solf" [ref=e1751]:
+                      - /url: /@alexsolf
+                  - group [ref=e1752]:
+                    - generic [ref=e1753]: 5.5M views
+                    - generic [ref=e1754]: •
+                    - generic "3 years ago" [ref=e1755]
+              - button "More actions" [ref=e1758]:
+                - generic [ref=e1762]:
+                  - img
+          - generic [ref=e1769] [cursor=pointer]:
+            - link [ref=e1770]:
+              - /url: /watch?v=62bIsvRcPv0
+              - generic [ref=e1777]: 2:42
+            - generic [ref=e1779]:
+              - button "Go to channel Sony Pictures Entertainment" [ref=e1783]
+              - generic [ref=e1787]:
+                - 'heading "SPIDER-MAN: BRAND NEW DAY – New Trailer (4K)" [level=3] [ref=e1788]':
+                  - 'link "SPIDER-MAN: BRAND NEW DAY – New Trailer (4K) 2 minutes, 42 seconds" [ref=e1789]':
+                    - /url: /watch?v=62bIsvRcPv0
+                    - text: "SPIDER-MAN: BRAND NEW DAY – New Trailer (4K)"
+                - generic [ref=e1791]:
+                  - group [ref=e1792]:
+                    - link "Sony Pictures Entertainment" [ref=e1795]:
+                      - /url: /@sonypictures
+                      - text: Sony Pictures Entertainment
+                      - img [ref=e1798]:
+                        - generic [ref=e1800]:
+                          - img
+                  - group [ref=e1801]:
+                    - generic [ref=e1802]: 31M views
+                    - generic [ref=e1803]: •
+                    - generic "2 weeks ago" [ref=e1804]
+              - button "More actions" [ref=e1807]:
+                - generic [ref=e1811]:
+                  - img
+    - text: •

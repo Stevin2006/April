@@ -1,0 +1,644 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19]:
+              - img
+          - generic [ref=e20]: IN
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Skip navigation
+      - generic [ref=e29]:
+        - search [ref=e30]:
+          - generic [ref=e32]:
+            - combobox "Search" [expanded] [ref=e35]
+            - button "Search" [ref=e36] [cursor=pointer]:
+              - generic [ref=e39]:
+                - img
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e50]:
+        - button "Settings" [ref=e55] [cursor=pointer]
+        - link "Sign in" [ref=e59] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&hl=en&ec=65620
+          - generic [ref=e62]: Sign in
+  - navigation [ref=e66]:
+    - generic [ref=e67]:
+      - link "Home" [ref=e69] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e71]: Home
+      - link "Shorts" [ref=e73] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e75]: Shorts
+      - link "Subscriptions" [ref=e77] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e79]: Subscriptions
+      - link "You" [ref=e81] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e83]: You
+  - generic [ref=e84]:
+    - main [ref=e85]:
+      - generic [ref=e88]:
+        - generic [ref=e92]:
+          - tablist [ref=e94]:
+            - tab "All" [selected] [ref=e98] [cursor=pointer]:
+              - generic [ref=e100]: All
+            - tab "Music" [ref=e107] [cursor=pointer]:
+              - generic [ref=e109]: Music
+            - tab "Christmas carol" [ref=e116] [cursor=pointer]:
+              - generic [ref=e118]: Christmas carol
+            - tab "Violins" [ref=e125] [cursor=pointer]:
+              - generic [ref=e127]: Violins
+            - tab "Indie pop music" [ref=e134] [cursor=pointer]:
+              - generic [ref=e136]: Indie pop music
+            - tab "Indila" [ref=e143] [cursor=pointer]:
+              - generic [ref=e145]: Indila
+            - tab "Disco" [ref=e152] [cursor=pointer]:
+              - generic [ref=e154]: Disco
+            - tab "Theme music" [ref=e161] [cursor=pointer]:
+              - generic [ref=e163]: Theme music
+            - tab "Symphonies" [ref=e170] [cursor=pointer]:
+              - generic [ref=e172]: Symphonies
+            - tab "Rhythm & Blues" [ref=e179] [cursor=pointer]:
+              - generic [ref=e181]: Rhythm & Blues
+            - tab "Soul Music" [ref=e188] [cursor=pointer]:
+              - generic [ref=e190]: Soul Music
+            - tab "Dance-Pop" [ref=e197] [cursor=pointer]:
+              - generic [ref=e199]: Dance-Pop
+            - tab "Playlists" [ref=e206] [cursor=pointer]:
+              - generic [ref=e208]: Playlists
+            - tab "Indian pop music" [ref=e215] [cursor=pointer]:
+              - generic [ref=e217]: Indian pop music
+            - tab "T-Series" [ref=e224] [cursor=pointer]:
+              - generic [ref=e226]: T-Series
+            - tab "Tamil Cinema" [ref=e233] [cursor=pointer]:
+              - generic [ref=e235]: Tamil Cinema
+            - tab "Live" [ref=e242] [cursor=pointer]:
+              - generic [ref=e244]: Live
+            - tab "Gaming" [ref=e251] [cursor=pointer]:
+              - generic [ref=e253]: Gaming
+            - tab "Indian classical music" [ref=e260] [cursor=pointer]:
+              - generic [ref=e262]: Indian classical music
+            - tab "Country Music" [ref=e269] [cursor=pointer]:
+              - generic [ref=e271]: Country Music
+            - tab "Recently uploaded" [ref=e278] [cursor=pointer]:
+              - generic [ref=e280]: Recently uploaded
+          - generic [ref=e286]:
+            - button "Next" [ref=e288] [cursor=pointer]
+            - tooltip "tooltip"
+        - generic [ref=e300]:
+          - text: ·
+          - generic [ref=e302]:
+            - button [pressed] [ref=e307] [cursor=pointer]
+            - generic [ref=e313]:
+              - 'link "Ad: Flipkart GOAT Sale - Starts Midnight." [ref=e314] [cursor=pointer]':
+                - /url: /watch?v=l_AKJWwrYY0&pp=CkcIDxAIQhdHLU5IYXZXcU5vX0tyN3dQMm9hTWlBd4oDJyAZKAIwBjgIShMItaShyfa2lQMVD-WLAR1aAwPBUgQIAlgBaAFwOroGFQGFlF-v9pu49DZw5nsxMlExildjFw%3D%3D
+              - generic "YouTube Video Player" [ref=e317]
+          - generic [ref=e320]:
+            - link [ref=e321] [cursor=pointer]:
+              - /url: /@flipkart
+            - generic [ref=e323]:
+              - generic [ref=e324]:
+                - generic "Flipkart GOAT Sale - Starts Midnight" [ref=e325]
+                - button [ref=e329] [cursor=pointer]
+              - generic [ref=e331]:
+                - generic [ref=e334] [cursor=pointer]:
+                  - generic [ref=e335]: Sponsored
+                  - text: ·
+                - generic "Flipkart" [ref=e336]:
+                  - link "Flipkart" [ref=e337] [cursor=pointer]:
+                    - /url: /@flipkart
+              - link "See More" [ref=e341] [cursor=pointer]:
+                - /url: https://www.flipkart.com/goat-sale-store?cmpid=socialorg_GOATSale_Intr_YTMH&gad_source=2&gad_campaignid=23956626674
+                - generic [ref=e342]: See More
+        - generic [ref=e346]:
+          - generic [ref=e350] [cursor=pointer]:
+            - link [ref=e351]:
+              - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=oAcB
+              - generic [ref=e359]: 1:27
+            - generic [ref=e361]:
+              - button "Go to channel Vibe Music" [ref=e365]
+              - generic [ref=e369]:
+                - heading "John Williams - Carol of the Bells (Lyrics)" [level=3] [ref=e370]:
+                  - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 27 seconds" [ref=e371]:
+                    - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=oAcB
+                    - text: John Williams - Carol of the Bells (Lyrics)
+                - generic [ref=e373]:
+                  - group [ref=e374]:
+                    - link "Vibe Music" [ref=e377]:
+                      - /url: /@vibemusic.
+                      - text: Vibe Music
+                      - img [ref=e380]
+                  - group [ref=e381]:
+                    - generic [ref=e382]: 4.7M views
+                    - generic [ref=e383]: •
+                    - generic "1 year ago" [ref=e384]
+              - button "More actions" [ref=e387]
+          - generic [ref=e396] [cursor=pointer]:
+            - link [ref=e397]:
+              - /url: /watch?v=O09fZHa5xv8&list=RDO09fZHa5xv8&start_radio=1&pp=oAcB
+              - generic [ref=e405]: 2:23
+            - generic [ref=e407]:
+              - button "Go to channel pianopaus" [ref=e411]
+              - generic [ref=e415]:
+                - heading "Love Story x Golden Brown (Piano Cover)" [level=3] [ref=e416]:
+                  - link "Love Story x Golden Brown (Piano Cover) 2 minutes, 23 seconds" [ref=e417]:
+                    - /url: /watch?v=O09fZHa5xv8&list=RDO09fZHa5xv8&start_radio=1&pp=oAcB
+                    - text: Love Story x Golden Brown (Piano Cover)
+                - generic [ref=e419]:
+                  - group [ref=e420]:
+                    - link "pianopaus" [ref=e423]:
+                      - /url: /@pianopaus
+                  - group [ref=e424]:
+                    - generic [ref=e425]: 466K views
+                    - generic [ref=e426]: •
+                    - generic "2 months ago" [ref=e427]
+              - button "More actions" [ref=e430]
+          - generic [ref=e439]:
+            - heading "Shorts" [level=2] [ref=e442]:
+              - generic [ref=e446]: Shorts
+            - generic [ref=e449]:
+              - generic [ref=e453]:
+                - link [ref=e454] [cursor=pointer]:
+                  - /url: /shorts/rcQ_OLJ0vzk
+                - generic [ref=e458] [cursor=pointer]:
+                  - 'link "Carols of the bells (lyrics)~Music Cinnamon #lyrics Talent 💯❤️" [ref=e459]':
+                    - /url: /shorts/rcQ_OLJ0vzk
+                  - generic [ref=e460]: 20M views
+                - button "More actions" [ref=e462] [cursor=pointer]
+              - generic [ref=e471]:
+                - link [ref=e472] [cursor=pointer]:
+                  - /url: /shorts/gY-uhWeG7b0
+                - generic [ref=e476] [cursor=pointer]:
+                  - link "All TOPPERS in one Frame 🔥☠️ [Part-4]…" [ref=e477]:
+                    - /url: /shorts/gY-uhWeG7b0
+                  - generic [ref=e478]: 4.5M views
+                - button "More actions" [ref=e480] [cursor=pointer]
+              - generic [ref=e489]:
+                - link [ref=e490] [cursor=pointer]:
+                  - /url: /shorts/Bj4W9RAYWnI
+                - generic [ref=e494] [cursor=pointer]:
+                  - link "Aasa Pulla 🎶💞✨ - GV Prakash × Ken Karunaas × Meenakshi 🥰💖💎✨" [ref=e495]:
+                    - /url: /shorts/Bj4W9RAYWnI
+                  - generic [ref=e496]: 6.4M views
+                - button "More actions" [ref=e498] [cursor=pointer]
+          - generic [ref=e507] [cursor=pointer]:
+            - link [ref=e508]:
+              - /url: /watch?v=JBI7dO8Ky40&list=RDJBI7dO8Ky40&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e516]: 3:01
+            - generic [ref=e518]:
+              - button "Go to channel Metaphor Lyrics" [ref=e522]
+              - generic [ref=e526]:
+                - heading "Fairytale Lyrics - Alexander Rybak✨🎻" [level=3] [ref=e527]:
+                  - link "Fairytale Lyrics - Alexander Rybak✨🎻 3 minutes, 1 second" [ref=e528]:
+                    - /url: /watch?v=JBI7dO8Ky40&list=RDJBI7dO8Ky40&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Fairytale Lyrics - Alexander Rybak✨🎻
+                - generic [ref=e530]:
+                  - group [ref=e531]:
+                    - link "Metaphor Lyrics" [ref=e534]:
+                      - /url: /@metaphorlyrics
+                  - group [ref=e535]:
+                    - generic [ref=e536]: 499K views
+                    - generic [ref=e537]: •
+                    - generic "2 months ago" [ref=e538]
+              - button "More actions" [ref=e541]
+          - generic [ref=e550] [cursor=pointer]:
+            - link [ref=e551]:
+              - /url: /watch?v=x5Oag4hISgU&list=RDx5Oag4hISgU&start_radio=1&pp=oAcB
+              - generic [ref=e559]: 3:41
+            - generic [ref=e561]:
+              - button "Go to channel 7clouds" [ref=e565]
+              - generic [ref=e569]:
+                - heading "Boney M - Rasputin (Lyrics)" [level=3] [ref=e570]:
+                  - link "Boney M - Rasputin (Lyrics) 3 minutes, 41 seconds" [ref=e571]:
+                    - /url: /watch?v=x5Oag4hISgU&list=RDx5Oag4hISgU&start_radio=1&pp=oAcB
+                    - text: Boney M - Rasputin (Lyrics)
+                - generic [ref=e573]:
+                  - group [ref=e574]:
+                    - link "7clouds" [ref=e577]:
+                      - /url: /@7clouds
+                      - text: 7clouds
+                      - img [ref=e580]
+                  - group [ref=e581]:
+                    - generic [ref=e582]: 101M views
+                    - generic [ref=e583]: •
+                    - generic "3 years ago" [ref=e584]
+              - button "More actions" [ref=e587]
+          - generic [ref=e596]:
+            - heading "Shorts" [level=2] [ref=e599]:
+              - generic [ref=e603]: Shorts
+            - generic [ref=e606]:
+              - generic [ref=e610]:
+                - link [ref=e611] [cursor=pointer]:
+                  - /url: /shorts/LDqhgWPRiV8
+                - generic [ref=e615] [cursor=pointer]:
+                  - link "generation goated too..no hate to any other skin tone,every skin tone is goated..♡…" [ref=e616]:
+                    - /url: /shorts/LDqhgWPRiV8
+                  - generic [ref=e617]: 1.3M views
+                - button "More actions" [ref=e619] [cursor=pointer]
+              - generic [ref=e628]:
+                - link [ref=e629] [cursor=pointer]:
+                  - /url: /shorts/wn6gsUg9zTM
+                - generic [ref=e633] [cursor=pointer]:
+                  - link "\"Carol of the bells\" like never before?" [ref=e634]:
+                    - /url: /shorts/wn6gsUg9zTM
+                  - generic [ref=e635]: 22M views
+                - button "More actions" [ref=e637] [cursor=pointer]
+              - generic [ref=e646]:
+                - link [ref=e647] [cursor=pointer]:
+                  - /url: /shorts/WUSF6yXk2Gw
+                - generic [ref=e651] [cursor=pointer]:
+                  - link "Afghan Jalebi || Girls Dance || WhatsApp (Lyrics) Dance Status ||…" [ref=e652]:
+                    - /url: /shorts/WUSF6yXk2Gw
+                  - generic [ref=e653]: 4.9M views
+                - button "More actions" [ref=e655] [cursor=pointer]
+          - generic [ref=e664] [cursor=pointer]:
+            - link [ref=e665]:
+              - /url: /watch?v=I4AouzFFVE4&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e672]: 1:08:20
+            - generic [ref=e674]:
+              - button "Tap to watch live, Raj News Tamil channel" [ref=e678]:
+                - generic [ref=e682]: LIVE
+              - generic [ref=e684]:
+                - 'heading "🔴 LIVE | அப்பா இங்கதான் இருக்கார். | DMK GENz MEET UP #dmk #tvk #cmvijay #stalin #udhayanidhistalin" [level=3] [ref=e685]':
+                  - 'link "🔴 LIVE | அப்பா இங்கதான் இருக்கார். | DMK GENz MEET UP #dmk #tvk #cmvijay #stalin #udhayanidhistalin 1 hour, 8 minutes" [ref=e686]':
+                    - /url: /watch?v=I4AouzFFVE4&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: "🔴 LIVE | அப்பா இங்கதான் இருக்கார். | DMK GENz MEET UP #dmk #tvk #cmvijay #stalin #udhayanidhistalin"
+                - generic [ref=e688]:
+                  - group [ref=e689]:
+                    - link "Raj News Tamil" [ref=e692]:
+                      - /url: /@rajnewstamil
+                      - text: Raj News Tamil
+                      - img [ref=e695]
+                  - group [ref=e696]:
+                    - generic [ref=e697]: 23K views
+                    - generic [ref=e698]: •
+                    - generic "Streamed 6 days ago" [ref=e699]
+                  - group [ref=e700]:
+                    - generic [ref=e705]: Auto-dubbed
+              - button "More actions" [ref=e708]
+          - generic [ref=e717] [cursor=pointer]:
+            - link [ref=e718]:
+              - /url: /watch?v=aE5OHFKZ8DY&list=RDaE5OHFKZ8DY&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e726]: 2:42
+            - generic [ref=e728]:
+              - button "Go to channel Cakes & Eclairs" [ref=e732]
+              - generic [ref=e736]:
+                - heading "Peter, Paul and Mary - Lord Im 1 Lord I'm 2 (500 Miles) (Lyrics)" [level=3] [ref=e737]:
+                  - link "Peter, Paul and Mary - Lord Im 1 Lord I'm 2 (500 Miles) (Lyrics) 2 minutes, 42 seconds" [ref=e738]:
+                    - /url: /watch?v=aE5OHFKZ8DY&list=RDaE5OHFKZ8DY&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Peter, Paul and Mary - Lord Im 1 Lord I'm 2 (500 Miles) (Lyrics)
+                - generic [ref=e740]:
+                  - group [ref=e741]:
+                    - link "Cakes & Eclairs" [ref=e744]:
+                      - /url: /@CakesEclairsMusic
+                      - text: Cakes & Eclairs
+                      - img [ref=e747]
+                  - group [ref=e748]:
+                    - generic [ref=e749]: 2.4M views
+                    - generic [ref=e750]: •
+                    - generic "1 month ago" [ref=e751]
+              - button "More actions" [ref=e754]
+          - generic [ref=e763] [cursor=pointer]:
+            - link [ref=e764]:
+              - /url: /watch?v=QlueTdEB34M&list=RDQlueTdEB34M&start_radio=1&pp=oAcB
+              - generic [ref=e772]: 4:10
+            - generic [ref=e774]:
+              - button "Go to channel Vibe Music" [ref=e778]
+              - generic [ref=e782]:
+                - heading "AURORA - Runaway (Lyrics)" [level=3] [ref=e783]:
+                  - link "AURORA - Runaway (Lyrics) 4 minutes, 10 seconds" [ref=e784]:
+                    - /url: /watch?v=QlueTdEB34M&list=RDQlueTdEB34M&start_radio=1&pp=oAcB
+                    - text: AURORA - Runaway (Lyrics)
+                - generic [ref=e786]:
+                  - group [ref=e787]:
+                    - link "Vibe Music" [ref=e790]:
+                      - /url: /@vibemusic.
+                      - text: Vibe Music
+                      - img [ref=e793]
+                  - group [ref=e794]:
+                    - generic [ref=e795]: 12M views
+                    - generic [ref=e796]: •
+                    - generic "5 years ago" [ref=e797]
+              - button "More actions" [ref=e800]
+          - generic [ref=e809] [cursor=pointer]:
+            - link [ref=e810]:
+              - /url: /watch?v=49x5rfxmv4E&list=RD49x5rfxmv4E&start_radio=1&pp=oAcB
+              - generic [ref=e818]: 4:24
+            - generic [ref=e820]:
+              - button "Go to channel Think Music India" [ref=e824]
+              - generic [ref=e828]:
+                - heading "Karuppa Kooda Va - Video Song | Suriya's Karuppu | RJ Balaji |@SaiAbhyankkar| VM Mahalingam" [level=3] [ref=e829]:
+                  - link "Karuppa Kooda Va - Video Song | Suriya's Karuppu | RJ Balaji |@SaiAbhyankkar| VM Mahalingam 4 minutes, 24 seconds" [ref=e830]:
+                    - /url: /watch?v=49x5rfxmv4E&list=RD49x5rfxmv4E&start_radio=1&pp=oAcB
+                    - text: Karuppa Kooda Va - Video Song | Suriya's Karuppu | RJ Balaji |@SaiAbhyankkar| VM Mahalingam
+                - generic [ref=e832]:
+                  - group [ref=e833]:
+                    - link "Think Music India" [ref=e836]:
+                      - /url: /@thinkmusicofficial
+                      - text: Think Music India
+                      - img [ref=e839]
+                  - group [ref=e840]:
+                    - generic [ref=e841]: 9.5M views
+                    - generic [ref=e842]: •
+                    - generic "10 days ago" [ref=e843]
+              - button "More actions" [ref=e846]
+          - generic [ref=e855] [cursor=pointer]:
+            - link [ref=e856]:
+              - /url: /watch?v=E-81lwxXIwQ&list=RDE-81lwxXIwQ&start_radio=1&pp=oAcB
+              - generic [ref=e864]: 3:58
+            - generic [ref=e866]:
+              - button "Go to channel Alex Solf" [ref=e870]
+              - generic [ref=e874]:
+                - heading "Suzume · Suzume no Tojimari Theme OST Version [Sub Español]" [level=3] [ref=e875]:
+                  - link "Suzume · Suzume no Tojimari Theme OST Version [Sub Español] 3 minutes, 58 seconds" [ref=e876]:
+                    - /url: /watch?v=E-81lwxXIwQ&list=RDE-81lwxXIwQ&start_radio=1&pp=oAcB
+                    - text: Suzume · Suzume no Tojimari Theme OST Version [Sub Español]
+                - generic [ref=e878]:
+                  - group [ref=e879]:
+                    - link "Alex Solf" [ref=e882]:
+                      - /url: /@alexsolf
+                  - group [ref=e883]:
+                    - generic [ref=e884]: 5.5M views
+                    - generic [ref=e885]: •
+                    - generic "3 years ago" [ref=e886]
+              - button "More actions" [ref=e889]
+          - generic [ref=e898] [cursor=pointer]:
+            - link [ref=e899]:
+              - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+              - generic [ref=e907]: 3:07
+            - generic [ref=e909]:
+              - button "Go to channel Lindsey Stirling" [ref=e913]
+              - generic [ref=e917]:
+                - heading "Lindsey Stirling - Carol of the Bells (Official Music Video)" [level=3] [ref=e918]:
+                  - link "Lindsey Stirling - Carol of the Bells (Official Music Video) 3 minutes, 7 seconds" [ref=e919]:
+                    - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+                    - text: Lindsey Stirling - Carol of the Bells (Official Music Video)
+                - generic [ref=e921]:
+                  - group [ref=e922]:
+                    - link "Lindsey Stirling" [ref=e925]:
+                      - /url: /channel/UCyC_4jvPzLiSkJkLIkA7B8g
+                      - text: Lindsey Stirling
+                      - img [ref=e928]
+                  - group [ref=e929]:
+                    - generic [ref=e930]: 194M views
+                    - generic [ref=e931]: •
+                    - generic "8 years ago" [ref=e932]
+              - button "More actions" [ref=e935]
+          - generic [ref=e944] [cursor=pointer]:
+            - link [ref=e945]:
+              - /url: /watch?v=5X-Kue5B54Y&list=RD5X-Kue5B54Y&start_radio=1&pp=oAcB
+              - generic [ref=e953]: 4:09
+            - generic [ref=e955]:
+              - button "Go to channel JoeFancy" [ref=e959]
+              - generic [ref=e963]:
+                - heading "Bella Ciao - La Casa De Papel (Money Heist) [4K]" [level=3] [ref=e964]:
+                  - link "Bella Ciao - La Casa De Papel (Money Heist) [4K] 4 minutes, 9 seconds" [ref=e965]:
+                    - /url: /watch?v=5X-Kue5B54Y&list=RD5X-Kue5B54Y&start_radio=1&pp=oAcB
+                    - text: Bella Ciao - La Casa De Papel (Money Heist) [4K]
+                - generic [ref=e967]:
+                  - group [ref=e968]:
+                    - link "JoeFancy" [ref=e971]:
+                      - /url: /channel/UC53aFFx91VWnxLplgZBuXOQ
+                      - text: JoeFancy
+                      - img [ref=e974]
+                  - group [ref=e975]:
+                    - generic [ref=e976]: 4.6M views
+                    - generic [ref=e977]: •
+                    - generic "5 months ago" [ref=e978]
+              - button "More actions" [ref=e981]
+          - generic [ref=e990] [cursor=pointer]:
+            - link [ref=e991]:
+              - /url: /watch?v=lU-csIO1x0E&list=RDlU-csIO1x0E&start_radio=1&pp=oAcB
+              - generic [ref=e999]: 2:56
+            - generic [ref=e1001]:
+              - button "Go to channel Alpha Noise" [ref=e1005]
+              - generic [ref=e1009]:
+                - heading "Stephen Sanchez, Em Beihold - Until I Found You (Lyrics)(I would never fall in love again)" [level=3] [ref=e1010]:
+                  - link "Stephen Sanchez, Em Beihold - Until I Found You (Lyrics)(I would never fall in love again) 2 minutes, 56 seconds" [ref=e1011]:
+                    - /url: /watch?v=lU-csIO1x0E&list=RDlU-csIO1x0E&start_radio=1&pp=oAcB
+                    - text: Stephen Sanchez, Em Beihold - Until I Found You (Lyrics)(I would never fall in love again)
+                - generic [ref=e1013]:
+                  - group [ref=e1014]:
+                    - link "Alpha Noise" [ref=e1017]:
+                      - /url: /@alphanoise2273
+                  - group [ref=e1018]:
+                    - generic [ref=e1019]: 22M views
+                    - generic [ref=e1020]: •
+                    - generic "3 years ago" [ref=e1021]
+              - button "More actions" [ref=e1024]
+          - generic [ref=e1033] [cursor=pointer]:
+            - link [ref=e1034]:
+              - /url: /watch?v=-7Zf96aYQYE&list=RD-7Zf96aYQYE&start_radio=1&pp=oAcB
+              - generic [ref=e1042]: 4:44
+            - generic [ref=e1044]:
+              - button "Go to channel Sing Pronunce Repeat / English with Lyrics" [ref=e1048]
+              - generic [ref=e1052]:
+                - heading "Skyfall – Adele | Lyrics & Pronunciation" [level=3] [ref=e1053]:
+                  - link "Skyfall – Adele | Lyrics & Pronunciation 4 minutes, 44 seconds" [ref=e1054]:
+                    - /url: /watch?v=-7Zf96aYQYE&list=RD-7Zf96aYQYE&start_radio=1&pp=oAcB
+                    - text: Skyfall – Adele | Lyrics & Pronunciation
+                - generic [ref=e1056]:
+                  - group [ref=e1057]:
+                    - link "Sing Pronunce Repeat / English with Lyrics" [ref=e1060]:
+                      - /url: /@SingPronunceRepeat
+                  - group [ref=e1061]:
+                    - generic [ref=e1062]: 726K views
+                    - generic [ref=e1063]: •
+                    - generic "4 months ago" [ref=e1064]
+              - button "More actions" [ref=e1067]
+          - generic [ref=e1076] [cursor=pointer]:
+            - link [ref=e1077]:
+              - /url: /watch?v=hjblGL4-0y8&list=RDhjblGL4-0y8&start_radio=1&pp=oAcB
+              - generic [ref=e1085]: 15:55
+            - generic [ref=e1087]:
+              - button "Go to channel Vivian Lyrics" [ref=e1091]
+              - generic [ref=e1095]:
+                - heading "A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics)" [level=3] [ref=e1096]:
+                  - link "A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics) 15 minutes" [ref=e1097]:
+                    - /url: /watch?v=hjblGL4-0y8&list=RDhjblGL4-0y8&start_radio=1&pp=oAcB
+                    - text: A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics)
+                - generic [ref=e1099]:
+                  - group [ref=e1100]:
+                    - link "Vivian Lyrics" [ref=e1103]:
+                      - /url: /@cheybtecheybte8581
+                  - group [ref=e1104]:
+                    - generic [ref=e1105]: 1.2M views
+                    - generic [ref=e1106]: •
+                    - generic "2 years ago" [ref=e1107]
+              - button "More actions" [ref=e1110]
+          - generic [ref=e1119] [cursor=pointer]:
+            - link [ref=e1120]:
+              - /url: /watch?v=4591dCHe_sE&list=RD4591dCHe_sE&start_radio=1&pp=oAcB
+              - generic [ref=e1128]: 17:26
+            - generic [ref=e1130]:
+              - button "Go to channel Rousseau" [ref=e1134]
+              - generic [ref=e1138]:
+                - heading "Beethoven - Moonlight Sonata (Full)" [level=3] [ref=e1139]:
+                  - link "Beethoven - Moonlight Sonata (Full) 17 minutes" [ref=e1140]:
+                    - /url: /watch?v=4591dCHe_sE&list=RD4591dCHe_sE&start_radio=1&pp=oAcB
+                    - text: Beethoven - Moonlight Sonata (Full)
+                - generic [ref=e1142]:
+                  - group [ref=e1143]:
+                    - link "Rousseau" [ref=e1146]:
+                      - /url: /@Rousseau
+                      - text: Rousseau
+                      - img [ref=e1149]
+                  - group [ref=e1150]:
+                    - generic [ref=e1151]: 40M views
+                    - generic [ref=e1152]: •
+                    - generic "7 years ago" [ref=e1153]
+              - button "More actions" [ref=e1156]
+          - generic [ref=e1165] [cursor=pointer]:
+            - link [ref=e1166]:
+              - /url: /watch?v=gn10nLEx-GE&list=RDgn10nLEx-GE&start_radio=1&pp=oAcB
+              - generic [ref=e1174]: 2:45
+            - generic [ref=e1176]:
+              - button "Go to channel Jack" [ref=e1180]
+              - generic [ref=e1184]:
+                - heading "Snowman - Sia" [level=3] [ref=e1185]:
+                  - link "Snowman - Sia 2 minutes, 45 seconds" [ref=e1186]:
+                    - /url: /watch?v=gn10nLEx-GE&list=RDgn10nLEx-GE&start_radio=1&pp=oAcB
+                    - text: Snowman - Sia
+                - generic [ref=e1188]:
+                  - group [ref=e1189]:
+                    - link "Jack" [ref=e1192]:
+                      - /url: /@jack8fall
+                  - group [ref=e1193]:
+                    - generic [ref=e1194]: 29M views
+                    - generic [ref=e1195]: •
+                    - generic "3 years ago" [ref=e1196]
+              - button "More actions" [ref=e1199]
+          - generic [ref=e1208] [cursor=pointer]:
+            - link [ref=e1209]:
+              - /url: /watch?v=KBYSpR8N6pc&list=RDKBYSpR8N6pc&start_radio=1&pp=oAcB
+              - generic [ref=e1217]: 3:26
+            - generic [ref=e1219]:
+              - button "Go to channel Rishab Rikhiram Sharma" [ref=e1223]
+              - generic [ref=e1227]:
+                - heading "Chanakya - Rishab Rikhiram Sharma (Live from Mumbai) | Sitar for Mental Health Tour 2024" [level=3] [ref=e1228]:
+                  - link "Chanakya - Rishab Rikhiram Sharma (Live from Mumbai) | Sitar for Mental Health Tour 2024 3 minutes, 26 seconds" [ref=e1229]:
+                    - /url: /watch?v=KBYSpR8N6pc&list=RDKBYSpR8N6pc&start_radio=1&pp=oAcB
+                    - text: Chanakya - Rishab Rikhiram Sharma (Live from Mumbai) | Sitar for Mental Health Tour 2024
+                - generic [ref=e1231]:
+                  - group [ref=e1232]:
+                    - link "Rishab Rikhiram Sharma" [ref=e1235]:
+                      - /url: /channel/UCjT3WfzAkYhKqbOBC0A-OHg
+                      - text: Rishab Rikhiram Sharma
+                      - img [ref=e1238]
+                  - group [ref=e1239]:
+                    - generic [ref=e1240]: 59M views
+                    - generic [ref=e1241]: •
+                    - generic "1 year ago" [ref=e1242]
+              - button "More actions" [ref=e1245]
+          - generic [ref=e1254] [cursor=pointer]:
+            - link [ref=e1255]:
+              - /url: /watch?v=qLRSxp11lEQ&list=RDqLRSxp11lEQ&start_radio=1&pp=oAcB
+              - generic [ref=e1263]: 4:40
+            - generic [ref=e1265]:
+              - button "Go to channel Jibon Krishna Das" [ref=e1269]
+              - generic [ref=e1273]:
+                - heading "FA9LA- Rehman Dakait Entry 🔥 Sher-e-Baloch | Dhurandhar | Balochi Theme Song" [level=3] [ref=e1274]:
+                  - link "FA9LA- Rehman Dakait Entry 🔥 Sher-e-Baloch | Dhurandhar | Balochi Theme Song 4 minutes, 40 seconds" [ref=e1275]:
+                    - /url: /watch?v=qLRSxp11lEQ&list=RDqLRSxp11lEQ&start_radio=1&pp=oAcB
+                    - text: FA9LA- Rehman Dakait Entry 🔥 Sher-e-Baloch | Dhurandhar | Balochi Theme Song
+                - generic [ref=e1277]:
+                  - group [ref=e1278]:
+                    - link "Jibon Krishna Das" [ref=e1281]:
+                      - /url: /channel/UCJPh_w1zKuYenzlgC9OgzkQ
+                      - text: Jibon Krishna Das
+                      - img [ref=e1284]
+                  - group [ref=e1285]:
+                    - generic [ref=e1286]: 26M views
+                    - generic [ref=e1287]: •
+                    - generic "5 months ago" [ref=e1288]
+              - button "More actions" [ref=e1291]
+          - generic [ref=e1300] [cursor=pointer]:
+            - link [ref=e1301]:
+              - /url: /watch?v=DG4Pnskdt64&list=RDDG4Pnskdt64&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e1309]: 22:43
+            - generic [ref=e1311]:
+              - button "Go to channel Sammie" [ref=e1315]
+              - generic [ref=e1319]:
+                - heading "Tame Impala, JENNIE - Dracula (JENNIE Remix) (Lyrics)" [level=3] [ref=e1320]:
+                  - link "Tame Impala, JENNIE - Dracula (JENNIE Remix) (Lyrics) 22 minutes" [ref=e1321]:
+                    - /url: /watch?v=DG4Pnskdt64&list=RDDG4Pnskdt64&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Tame Impala, JENNIE - Dracula (JENNIE Remix) (Lyrics)
+                - generic [ref=e1323]:
+                  - group [ref=e1324]:
+                    - link "Sammie" [ref=e1327]:
+                      - /url: /@Sammies-ily4
+                  - group [ref=e1328]:
+                    - generic [ref=e1329]: 207K views
+                    - generic [ref=e1330]: •
+                    - generic "1 month ago" [ref=e1331]
+              - button "More actions" [ref=e1334]
+          - generic [ref=e1343] [cursor=pointer]:
+            - link [ref=e1344]:
+              - /url: /watch?v=nb_fFj_0rq8&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e1351]: 2:26
+            - generic [ref=e1353]:
+              - button "Go to channel Avatar" [ref=e1357]
+              - generic [ref=e1361]:
+                - 'heading "Avatar: Fire and Ash | Official Trailer" [level=3] [ref=e1362]':
+                  - 'link "Avatar: Fire and Ash | Official Trailer 2 minutes, 26 seconds" [ref=e1363]':
+                    - /url: /watch?v=nb_fFj_0rq8&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: "Avatar: Fire and Ash | Official Trailer"
+                - generic [ref=e1365]:
+                  - group [ref=e1366]:
+                    - link "Avatar" [ref=e1369]:
+                      - /url: /@AvatarOfficial
+                      - text: Avatar
+                      - img [ref=e1372]
+                  - group [ref=e1373]:
+                    - generic [ref=e1374]: 45M views
+                    - generic [ref=e1375]: •
+                    - generic "11 months ago" [ref=e1376]
+              - button "More actions" [ref=e1379]
+          - generic [ref=e1388] [cursor=pointer]:
+            - link [ref=e1389]:
+              - /url: /watch?v=Skhaf0yQrQc&list=RDSkhaf0yQrQc&start_radio=1&pp=oAcB
+              - generic [ref=e1397]: 2:10
+            - generic [ref=e1399]:
+              - button "Go to channel ilia mihaylov" [ref=e1403]
+              - generic [ref=e1407]:
+                - heading "THE GREAT VOICES OF BULGARIA - Bre Petrunko" [level=3] [ref=e1408]:
+                  - link "THE GREAT VOICES OF BULGARIA - Bre Petrunko 2 minutes, 10 seconds" [ref=e1409]:
+                    - /url: /watch?v=Skhaf0yQrQc&list=RDSkhaf0yQrQc&start_radio=1&pp=oAcB
+                    - text: THE GREAT VOICES OF BULGARIA - Bre Petrunko
+                - generic [ref=e1411]:
+                  - group [ref=e1412]:
+                    - link "ilia mihaylov" [ref=e1415]:
+                      - /url: /@iliamihaylov6545
+                  - group [ref=e1416]:
+                    - generic [ref=e1417]: 3.8M views
+                    - generic [ref=e1418]: •
+                    - generic "5 years ago" [ref=e1419]
+              - button "More actions" [ref=e1422]
+          - generic [ref=e1431] [cursor=pointer]:
+            - link [ref=e1432]:
+              - /url: /watch?v=AuN864j86oc&list=RDAuN864j86oc&start_radio=1&pp=oAcB
+              - generic [ref=e1440]: 4:57
+            - generic [ref=e1442]:
+              - button "Go to channel Star Corporation" [ref=e1446]
+              - generic [ref=e1450]:
+                - heading "Kate Bush - Running Up That Hill (Lyrics) | Max Mayfield (Stranger Things)" [level=3] [ref=e1451]:
+                  - link "Kate Bush - Running Up That Hill (Lyrics) | Max Mayfield (Stranger Things) 4 minutes, 57 seconds" [ref=e1452]:
+                    - /url: /watch?v=AuN864j86oc&list=RDAuN864j86oc&start_radio=1&pp=oAcB
+                    - text: Kate Bush - Running Up That Hill (Lyrics) | Max Mayfield (Stranger Things)
+                - generic [ref=e1454]:
+                  - group [ref=e1455]:
+                    - link "Star Corporation" [ref=e1458]:
+                      - /url: /@straight-till-morning
+                  - group [ref=e1459]:
+                    - generic [ref=e1460]: 752K views
+                    - generic [ref=e1461]: •
+                    - generic "1 month ago" [ref=e1462]
+              - button "More actions" [ref=e1465]
+    - text: •

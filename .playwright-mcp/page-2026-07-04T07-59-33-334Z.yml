@@ -1,0 +1,808 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19]:
+              - img
+          - generic [ref=e20]: IN
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Skip navigation
+      - generic [ref=e29]:
+        - search [ref=e30]:
+          - generic [ref=e32]:
+            - combobox "Search" [expanded] [ref=e35]
+            - button "Search" [ref=e36] [cursor=pointer]:
+              - generic [ref=e39]:
+                - img
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]:
+            - generic [ref=e47]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e52]:
+        - button "Settings" [ref=e57] [cursor=pointer]:
+          - generic [ref=e60]:
+            - img
+        - link "Sign in" [ref=e63] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&hl=en&ec=65620
+          - generic [ref=e67]:
+            - img
+          - generic [ref=e68]: Sign in
+  - navigation [ref=e72]:
+    - generic [ref=e73]:
+      - link "Home" [ref=e75] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e78]:
+          - img
+        - generic [ref=e79]: Home
+      - link "Shorts" [ref=e81] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e84]:
+          - img
+        - generic [ref=e85]: Shorts
+      - link "Subscriptions" [ref=e87] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e90]:
+          - img
+        - generic [ref=e91]: Subscriptions
+      - link "You" [ref=e93] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e96]:
+          - img
+        - generic [ref=e97]: You
+  - generic [ref=e98]:
+    - main [ref=e99]:
+      - generic [ref=e102]:
+        - generic [ref=e106]:
+          - tablist [ref=e108]:
+            - tab "All" [selected] [ref=e112] [cursor=pointer]:
+              - generic [ref=e114]: All
+            - tab "Music" [ref=e121] [cursor=pointer]:
+              - generic [ref=e123]: Music
+            - tab "Christmas carol" [ref=e130] [cursor=pointer]:
+              - generic [ref=e132]: Christmas carol
+            - tab "Indie pop music" [ref=e139] [cursor=pointer]:
+              - generic [ref=e141]: Indie pop music
+            - tab "Electropop" [ref=e148] [cursor=pointer]:
+              - generic [ref=e150]: Electropop
+            - tab "Gaming" [ref=e157] [cursor=pointer]:
+              - generic [ref=e159]: Gaming
+            - tab "AURORA" [ref=e166] [cursor=pointer]:
+              - generic [ref=e168]: AURORA
+            - tab "Christina Perri" [ref=e175] [cursor=pointer]:
+              - generic [ref=e177]: Christina Perri
+            - tab "Alan Walker" [ref=e184] [cursor=pointer]:
+              - generic [ref=e186]: Alan Walker
+            - tab "Khalid" [ref=e193] [cursor=pointer]:
+              - generic [ref=e195]: Khalid
+            - tab "Playlists" [ref=e202] [cursor=pointer]:
+              - generic [ref=e204]: Playlists
+            - tab "Pop Rock" [ref=e211] [cursor=pointer]:
+              - generic [ref=e213]: Pop Rock
+            - tab "Ed Sheeran" [ref=e220] [cursor=pointer]:
+              - generic [ref=e222]: Ed Sheeran
+            - tab "Bruno Mars" [ref=e229] [cursor=pointer]:
+              - generic [ref=e231]: Bruno Mars
+            - tab "Contemporary R&B" [ref=e238] [cursor=pointer]:
+              - generic [ref=e240]: Contemporary R&B
+            - tab "Disco" [ref=e247] [cursor=pointer]:
+              - generic [ref=e249]: Disco
+            - tab "Theme music" [ref=e256] [cursor=pointer]:
+              - generic [ref=e258]: Theme music
+            - tab "Instrumentals" [ref=e265] [cursor=pointer]:
+              - generic [ref=e267]: Instrumentals
+            - tab "Jazz" [ref=e274] [cursor=pointer]:
+              - generic [ref=e276]: Jazz
+            - tab "Lo-fi" [ref=e283] [cursor=pointer]:
+              - generic [ref=e285]: Lo-fi
+            - tab "Recently uploaded" [ref=e292] [cursor=pointer]:
+              - generic [ref=e294]: Recently uploaded
+          - generic [ref=e300]:
+            - button "Next" [ref=e302] [cursor=pointer]:
+              - generic [ref=e306]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e310]:
+          - generic [ref=e314] [cursor=pointer]:
+            - link [ref=e315]:
+              - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=oAcB
+              - generic [ref=e321]:
+                - generic [ref=e324]:
+                  - img
+                - generic [ref=e325]: 1:27
+            - generic [ref=e327]:
+              - button "Go to channel Vibe Music" [ref=e331]
+              - generic [ref=e335]:
+                - heading "John Williams - Carol of the Bells (Lyrics)" [level=3] [ref=e336]:
+                  - link "John Williams - Carol of the Bells (Lyrics) 1 minute, 27 seconds" [ref=e337]:
+                    - /url: /watch?v=TLAnwt90VZk&list=RDTLAnwt90VZk&start_radio=1&pp=oAcB
+                    - text: John Williams - Carol of the Bells (Lyrics)
+                - generic [ref=e339]:
+                  - group [ref=e340]:
+                    - link "Vibe Music" [ref=e343]:
+                      - /url: /@vibemusic.
+                      - text: Vibe Music
+                      - img [ref=e346]:
+                        - generic [ref=e348]:
+                          - img
+                  - group [ref=e349]:
+                    - generic [ref=e350]: 4.7M views
+                    - generic [ref=e351]: •
+                    - generic "1 year ago" [ref=e352]
+              - button "More actions" [ref=e355]:
+                - generic [ref=e359]:
+                  - img
+          - generic [ref=e366] [cursor=pointer]:
+            - link [ref=e367]:
+              - /url: /watch?v=JBI7dO8Ky40&list=RDJBI7dO8Ky40&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e373]:
+                - generic [ref=e376]:
+                  - img
+                - generic [ref=e377]: 3:01
+            - generic [ref=e379]:
+              - button "Go to channel Metaphor Lyrics" [ref=e383]
+              - generic [ref=e387]:
+                - heading "Fairytale Lyrics - Alexander Rybak✨🎻" [level=3] [ref=e388]:
+                  - link "Fairytale Lyrics - Alexander Rybak✨🎻 3 minutes, 1 second" [ref=e389]:
+                    - /url: /watch?v=JBI7dO8Ky40&list=RDJBI7dO8Ky40&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Fairytale Lyrics - Alexander Rybak✨🎻
+                - generic [ref=e391]:
+                  - group [ref=e392]:
+                    - link "Metaphor Lyrics" [ref=e395]:
+                      - /url: /@metaphorlyrics
+                  - group [ref=e396]:
+                    - generic [ref=e397]: 504K views
+                    - generic [ref=e398]: •
+                    - generic "2 months ago" [ref=e399]
+              - button "More actions" [ref=e402]:
+                - generic [ref=e406]:
+                  - img
+          - generic [ref=e413] [cursor=pointer]:
+            - link [ref=e414]:
+              - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+              - generic [ref=e420]:
+                - generic [ref=e423]:
+                  - img
+                - generic [ref=e424]: 3:07
+            - generic [ref=e426]:
+              - button "Go to channel Lindsey Stirling" [ref=e430]
+              - generic [ref=e434]:
+                - heading "Lindsey Stirling - Carol of the Bells (Official Music Video)" [level=3] [ref=e435]:
+                  - link "Lindsey Stirling - Carol of the Bells (Official Music Video) 3 minutes, 7 seconds" [ref=e436]:
+                    - /url: /watch?v=EKkzbbLYPuI&list=RDEKkzbbLYPuI&start_radio=1&pp=oAcB
+                    - text: Lindsey Stirling - Carol of the Bells (Official Music Video)
+                - generic [ref=e438]:
+                  - group [ref=e439]:
+                    - link "Lindsey Stirling" [ref=e442]:
+                      - /url: /channel/UCyC_4jvPzLiSkJkLIkA7B8g
+                      - text: Lindsey Stirling
+                      - img [ref=e445]:
+                        - generic [ref=e447]:
+                          - img
+                  - group [ref=e448]:
+                    - generic [ref=e449]: 194M views
+                    - generic [ref=e450]: •
+                    - generic "8 years ago" [ref=e451]
+              - button "More actions" [ref=e454]:
+                - generic [ref=e458]:
+                  - img
+          - generic [ref=e465] [cursor=pointer]:
+            - link [ref=e466]:
+              - /url: /watch?v=salwJjShv2M&list=RDsalwJjShv2M&start_radio=1&pp=oAcB
+              - generic [ref=e472]:
+                - generic [ref=e475]:
+                  - img
+                - generic [ref=e476]: 3:43
+            - generic [ref=e478]:
+              - button "Go to channel 7clouds" [ref=e482]
+              - generic [ref=e486]:
+                - heading "Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026" [level=3] [ref=e487]:
+                  - link "Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026 3 minutes, 43 seconds" [ref=e488]:
+                    - /url: /watch?v=salwJjShv2M&list=RDsalwJjShv2M&start_radio=1&pp=oAcB
+                    - text: Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026
+                - generic [ref=e490]:
+                  - group [ref=e491]:
+                    - link "7clouds" [ref=e494]:
+                      - /url: /@7clouds
+                      - text: 7clouds
+                      - img [ref=e497]:
+                        - generic [ref=e499]:
+                          - img
+                  - group [ref=e500]:
+                    - generic [ref=e501]: 10M views
+                    - generic [ref=e502]: •
+                    - generic "1 month ago" [ref=e503]
+              - button "More actions" [ref=e506]:
+                - generic [ref=e510]:
+                  - img
+          - generic [ref=e517]:
+            - heading "Shorts" [level=2] [ref=e520]:
+              - generic [ref=e523]:
+                - img
+              - generic [ref=e526]: Shorts
+            - generic [ref=e529]:
+              - generic [ref=e533]:
+                - link [ref=e534] [cursor=pointer]:
+                  - /url: /shorts/DE3f6acnOGM
+                - generic [ref=e538] [cursor=pointer]:
+                  - link "Voxford - Carol of the bells" [ref=e539]:
+                    - /url: /shorts/DE3f6acnOGM
+                  - generic [ref=e540]: 1M views
+                - button "More actions" [ref=e542] [cursor=pointer]:
+                  - generic [ref=e546]:
+                    - img
+              - generic [ref=e553]:
+                - link [ref=e554] [cursor=pointer]:
+                  - /url: /shorts/jf4adc_IzaI
+                - generic [ref=e558] [cursor=pointer]:
+                  - link "Ranking the best violin sounds with music moment…" [ref=e559]:
+                    - /url: /shorts/jf4adc_IzaI
+                  - generic [ref=e560]: 3.8M views
+                - button "More actions" [ref=e562] [cursor=pointer]:
+                  - generic [ref=e566]:
+                    - img
+              - generic [ref=e573]:
+                - link [ref=e574] [cursor=pointer]:
+                  - /url: /shorts/ooZtmf2m8A4
+                - generic [ref=e578] [cursor=pointer]:
+                  - link "Five hidden talents only lucky people have...🥹💔…" [ref=e579]:
+                    - /url: /shorts/ooZtmf2m8A4
+                  - generic [ref=e580]: 781K views
+                - button "More actions" [ref=e582] [cursor=pointer]:
+                  - generic [ref=e586]:
+                    - img
+          - generic [ref=e593] [cursor=pointer]:
+            - link [ref=e594]:
+              - /url: /watch?v=ivVPqwFiocg&list=RDivVPqwFiocg&start_radio=1&pp=oAcB
+              - generic [ref=e600]:
+                - generic [ref=e603]:
+                  - img
+                - generic [ref=e604]: 3:04
+            - generic [ref=e606]:
+              - link "Collaboration channels" [ref=e608]
+              - generic [ref=e625]:
+                - 'heading "The BIGGEST Flashmob Ever: Carol of the Bells with 100 Musicians in Paris!!" [level=3] [ref=e626]':
+                  - 'link "The BIGGEST Flashmob Ever: Carol of the Bells with 100 Musicians in Paris!! 3 minutes, 4 seconds" [ref=e627]':
+                    - /url: /watch?v=ivVPqwFiocg&list=RDivVPqwFiocg&start_radio=1&pp=oAcB
+                    - text: "The BIGGEST Flashmob Ever: Carol of the Bells with 100 Musicians in Paris!!"
+                - generic [ref=e629]:
+                  - group [ref=e630]:
+                    - generic [ref=e632]:
+                      - text: Julien Cohen and Violin Phonix
+                      - img [ref=e635]:
+                        - generic [ref=e637]:
+                          - img
+                  - group [ref=e638]:
+                    - generic [ref=e639]: 10M views
+                    - generic [ref=e640]: •
+                    - generic "7 months ago" [ref=e641]
+              - button "More actions" [ref=e644]:
+                - generic [ref=e648]:
+                  - img
+          - generic [ref=e655] [cursor=pointer]:
+            - link [ref=e656]:
+              - /url: /watch?v=WyrZYGmoaFM&list=RDWyrZYGmoaFM&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e662]:
+                - generic [ref=e665]:
+                  - img
+                - generic [ref=e666]: 3:28
+            - generic [ref=e668]:
+              - button "Go to channel Billie Eilish" [ref=e672]
+              - generic [ref=e676]:
+                - heading "Billie Eilish - The 30th (Live From Singapore’s Cloud Forest)" [level=3] [ref=e677]:
+                  - link "Billie Eilish - The 30th (Live From Singapore’s Cloud Forest) 3 minutes, 28 seconds" [ref=e678]:
+                    - /url: /watch?v=WyrZYGmoaFM&list=RDWyrZYGmoaFM&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Billie Eilish - The 30th (Live From Singapore’s Cloud Forest)
+                - generic [ref=e680]:
+                  - group [ref=e681]:
+                    - link "Billie Eilish" [ref=e684]:
+                      - /url: /channel/UCiGm_E4ZwYSHV3bcW1pnSeQ
+                      - text: Billie Eilish
+                      - img [ref=e687]:
+                        - generic [ref=e689]:
+                          - img
+                  - group [ref=e690]:
+                    - generic [ref=e691]: 14M views
+                    - generic [ref=e692]: •
+                    - generic "3 years ago" [ref=e693]
+              - button "More actions" [ref=e696]:
+                - generic [ref=e700]:
+                  - img
+          - generic [ref=e707]:
+            - heading "Shorts" [level=2] [ref=e710]:
+              - generic [ref=e713]:
+                - img
+              - generic [ref=e716]: Shorts
+            - generic [ref=e719]:
+              - generic [ref=e723]:
+                - link [ref=e724] [cursor=pointer]:
+                  - /url: /shorts/lA_GfXhZBlQ
+                - generic [ref=e728] [cursor=pointer]:
+                  - link "Try Not To Cry 😢" [ref=e729]:
+                    - /url: /shorts/lA_GfXhZBlQ
+                  - generic [ref=e730]: 5.5M views
+                - button "More actions" [ref=e732] [cursor=pointer]:
+                  - generic [ref=e736]:
+                    - img
+              - generic [ref=e743]:
+                - link [ref=e744] [cursor=pointer]:
+                  - /url: /shorts/Qx33HDieRZc
+                - generic [ref=e748] [cursor=pointer]:
+                  - link "Tips For looking pretty at school…" [ref=e749]:
+                    - /url: /shorts/Qx33HDieRZc
+                  - generic [ref=e750]: 1.9M views
+                - button "More actions" [ref=e752] [cursor=pointer]:
+                  - generic [ref=e756]:
+                    - img
+              - generic [ref=e763]:
+                - link [ref=e764] [cursor=pointer]:
+                  - /url: /shorts/sMCyHpYvR0Y
+                - generic [ref=e768] [cursor=pointer]:
+                  - link "#edit" [ref=e769]:
+                    - /url: /shorts/sMCyHpYvR0Y
+                  - generic [ref=e770]: 4.7M views
+                - button "More actions" [ref=e772] [cursor=pointer]:
+                  - generic [ref=e776]:
+                    - img
+          - generic [ref=e783] [cursor=pointer]:
+            - link [ref=e784]:
+              - /url: /watch?v=ykqluWe5lzI&list=RDykqluWe5lzI&start_radio=1&pp=oAcB
+              - generic [ref=e790]:
+                - generic [ref=e793]:
+                  - img
+                - generic [ref=e794]: 2:49
+            - generic [ref=e796]:
+              - button "Go to channel Cakes & Eclairs" [ref=e800]
+              - generic [ref=e804]:
+                - heading "Laufey - She's so perfect blah blah blah (From The Start) (Lyrics)" [level=3] [ref=e805]:
+                  - link "Laufey - She's so perfect blah blah blah (From The Start) (Lyrics) 2 minutes, 49 seconds" [ref=e806]:
+                    - /url: /watch?v=ykqluWe5lzI&list=RDykqluWe5lzI&start_radio=1&pp=oAcB
+                    - text: Laufey - She's so perfect blah blah blah (From The Start) (Lyrics)
+                - generic [ref=e808]:
+                  - group [ref=e809]:
+                    - link "Cakes & Eclairs" [ref=e812]:
+                      - /url: /@CakesEclairsMusic
+                      - text: Cakes & Eclairs
+                      - img [ref=e815]:
+                        - generic [ref=e817]:
+                          - img
+                  - group [ref=e818]:
+                    - generic [ref=e819]: 5.4M views
+                    - generic [ref=e820]: •
+                    - generic "4 months ago" [ref=e821]
+              - button "More actions" [ref=e824]:
+                - generic [ref=e828]:
+                  - img
+          - generic [ref=e835] [cursor=pointer]:
+            - link [ref=e836]:
+              - /url: /watch?v=hO9HrM4JL9A&list=RDhO9HrM4JL9A&start_radio=1&pp=oAcB
+              - generic [ref=e842]:
+                - generic [ref=e845]:
+                  - img
+                - generic [ref=e846]: 26:15
+            - generic [ref=e848]:
+              - button "Go to channel VelvetNoise" [ref=e852]
+              - generic [ref=e856]:
+                - heading "Arctic Monkeys - I Wanna Be Yours (Lyrics)" [level=3] [ref=e857]:
+                  - link "Arctic Monkeys - I Wanna Be Yours (Lyrics) 26 minutes" [ref=e858]:
+                    - /url: /watch?v=hO9HrM4JL9A&list=RDhO9HrM4JL9A&start_radio=1&pp=oAcB
+                    - text: Arctic Monkeys - I Wanna Be Yours (Lyrics)
+                - generic [ref=e860]:
+                  - group [ref=e861]:
+                    - link "VelvetNoise" [ref=e864]:
+                      - /url: /@VelvetNoise-j9g
+                  - group [ref=e865]:
+                    - generic [ref=e866]: 152K views
+                    - generic [ref=e867]: •
+                    - generic "1 month ago" [ref=e868]
+              - button "More actions" [ref=e871]:
+                - generic [ref=e875]:
+                  - img
+          - generic [ref=e882] [cursor=pointer]:
+            - link [ref=e883]:
+              - /url: /watch?v=O09fZHa5xv8&list=RDO09fZHa5xv8&start_radio=1&pp=oAcB
+              - generic [ref=e889]:
+                - generic [ref=e892]:
+                  - img
+                - generic [ref=e893]: 2:23
+            - generic [ref=e895]:
+              - button "Go to channel pianopaus" [ref=e899]
+              - generic [ref=e903]:
+                - heading "Love Story x Golden Brown (Piano Cover)" [level=3] [ref=e904]:
+                  - link "Love Story x Golden Brown (Piano Cover) 2 minutes, 23 seconds" [ref=e905]:
+                    - /url: /watch?v=O09fZHa5xv8&list=RDO09fZHa5xv8&start_radio=1&pp=oAcB
+                    - text: Love Story x Golden Brown (Piano Cover)
+                - generic [ref=e907]:
+                  - group [ref=e908]:
+                    - link "pianopaus" [ref=e911]:
+                      - /url: /@pianopaus
+                  - group [ref=e912]:
+                    - generic [ref=e913]: 470K views
+                    - generic [ref=e914]: •
+                    - generic "3 months ago" [ref=e915]
+              - button "More actions" [ref=e918]:
+                - generic [ref=e922]:
+                  - img
+          - generic [ref=e929] [cursor=pointer]:
+            - link [ref=e930]:
+              - /url: /watch?v=P1glwe1Xe00&list=RDP1glwe1Xe00&start_radio=1&pp=oAcB
+              - generic [ref=e936]:
+                - generic [ref=e939]:
+                  - img
+                - generic [ref=e940]: 4:11
+            - generic [ref=e942]:
+              - button "Go to channel Nahu Music" [ref=e946]
+              - generic [ref=e950]:
+                - heading "AURORA - Runaway (Lyrics)" [level=3] [ref=e951]:
+                  - link "AURORA - Runaway (Lyrics) 4 minutes, 11 seconds" [ref=e952]:
+                    - /url: /watch?v=P1glwe1Xe00&list=RDP1glwe1Xe00&start_radio=1&pp=oAcB
+                    - text: AURORA - Runaway (Lyrics)
+                - generic [ref=e954]:
+                  - group [ref=e955]:
+                    - link "Nahu Music" [ref=e958]:
+                      - /url: /@nahumuzik
+                  - group [ref=e959]:
+                    - generic [ref=e960]: 8.6M views
+                    - generic [ref=e961]: •
+                    - generic "3 years ago" [ref=e962]
+              - button "More actions" [ref=e965]:
+                - generic [ref=e969]:
+                  - img
+          - generic [ref=e976] [cursor=pointer]:
+            - link [ref=e977]:
+              - /url: /watch?v=lJzVc2uN5tc&list=RDlJzVc2uN5tc&start_radio=1&pp=oAcB
+              - generic [ref=e983]:
+                - generic [ref=e986]:
+                  - img
+                - generic [ref=e987]: 15:42
+            - generic [ref=e989]:
+              - button "Go to channel Jolie Lyrics" [ref=e993]
+              - generic [ref=e997]:
+                - heading "A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics)" [level=3] [ref=e998]:
+                  - link "A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics) 15 minutes" [ref=e999]:
+                    - /url: /watch?v=lJzVc2uN5tc&list=RDlJzVc2uN5tc&start_radio=1&pp=oAcB
+                    - text: A Thousand Years - Christina Perri (Lyrics) | Adele, Coldplay (Mix Lyrics)
+                - generic [ref=e1001]:
+                  - group [ref=e1002]:
+                    - link "Jolie Lyrics" [ref=e1005]:
+                      - /url: /@JolieLyrics-j6o
+                  - group [ref=e1006]:
+                    - generic [ref=e1007]: 7.2M views
+                    - generic [ref=e1008]: •
+                    - generic "1 year ago" [ref=e1009]
+              - button "More actions" [ref=e1012]:
+                - generic [ref=e1016]:
+                  - img
+          - generic [ref=e1023] [cursor=pointer]:
+            - link [ref=e1024]:
+              - /url: /watch?v=JSenqvnuGfI&list=RDJSenqvnuGfI&start_radio=1&pp=oAcB
+              - generic [ref=e1030]:
+                - generic [ref=e1033]:
+                  - img
+                - generic [ref=e1034]: 3:46
+            - generic [ref=e1036]:
+              - button "Go to channel Samuel Ramos Piano" [ref=e1040]
+              - generic [ref=e1044]:
+                - heading "Carol of the Bells - Epic Version (Piano Cover)" [level=3] [ref=e1045]:
+                  - link "Carol of the Bells - Epic Version (Piano Cover) 3 minutes, 46 seconds" [ref=e1046]:
+                    - /url: /watch?v=JSenqvnuGfI&list=RDJSenqvnuGfI&start_radio=1&pp=oAcB
+                    - text: Carol of the Bells - Epic Version (Piano Cover)
+                - generic [ref=e1048]:
+                  - group [ref=e1049]:
+                    - link "Samuel Ramos Piano" [ref=e1052]:
+                      - /url: /@samuelramos712
+                  - group [ref=e1053]:
+                    - generic [ref=e1054]: 4.4M views
+                    - generic [ref=e1055]: •
+                    - generic "4 years ago" [ref=e1056]
+              - button "More actions" [ref=e1059]:
+                - generic [ref=e1063]:
+                  - img
+          - generic [ref=e1076] [cursor=pointer]:
+            - link [ref=e1077]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CU0VCYr1IarXWLoqD0-kPz6q-uQz9jPqRiAGcs5uA5hRkEAEgAGDlkuiD2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjpDcsSioAwTIAwqqBNcBT9BHAHwqn5qC0pFNNNWR_XCZwu71WR0dhllwqi6VGYc6nMI4-_CsVKYAVLEFhAUYlUKnRMC7hIMuf_72Kl-TVFaBbv3RiEbGt5ppmYE3NqKnOoFRfh5KhenmsVmuy3Cgbbr5-UbF3pmbg3uuEx9ej_EgckPzv3lk-2FJStXAmSpdDTEEcxqNPU0fwMXLgGZ318dzlUlAyC5-1JTOWkBmWXC3yu8tkaprBGFJ5VJ7N6EJQ2oGVhnh80QJmUU4bi9N9WmcvTm1zy6UuSHEPZXxb_vA53D-O4KIBerAtPhRkgUJCBNoAXir1bMjoAahAYAH44nNIpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLQ1BXRXlCMUpsOWeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiQ-rDexriVA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQlqB7TImLqU_MgJF8gJjwHICcIBugtBCAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aXRwZXphYWHQCxLgCwGiDDViFwoVY29tLmdvb2dsZS5jaHJvbWUuaW9zahUKE2NvbS53YWxtYXJ0LmFuZHJvaWR4AIgBANIMAhAB2gwmCgsQoMPw4_7vibr7ARICAQMaDRjqwLT4USD43IHrgwVAAUoCEB-aDQESqg0CSU7IDQHSDYsDaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041Mjk1LjUwODc4MTNERU1BTkRHRU4vQjM0NjE0Njk4LjQzNTE2NDU2MTtkY190cmtfYWlkPTYyODUyMzIwOTtkY190cmtfY2lkPTI0NjYxMTkyNTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjQmZUYV9XVl9jUE5ILWxramNseDU5T3EySHU4cHY4M01xUUx1SWoyQUwtMnpoaEt2YVZXTFVVWUdQRUhIb19XM0pNX1FlVWw1RmxaX01kLVE7ZGNfcHViaWQ9Nj9nYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE5OTU3OTA0NDK4E____________wGIFAGwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMItY-x3sa4lQMVisE0Bx1PlS_HEAEYASAAEgJnvfD_BwE&num=1&cid=CAASwwHkaMO0QM10Y_Q1A78rgHLLdoyLpHSotGzucR3wURoufYoehafH9G8eOhif6C-Noe1Z-gX-4Rlxr081AvXBhdO2RjCRbhUD8JQCJ76ArXvw4uv80gy0QKJ4K_USJZHJ2UYfkByp2wY5oqdr6Egz1S8m7HMUoamvlG4agwTKM1tECKftHUV8ycnrc3NGNwfqunKK8Y0MMKTbIbdsQhGbULgXYePSeAMtflpGwJwmhqylKMulNDYmuWGXG4XJmRnTs4shmSk&ad_cpn=%5BCPN%5D&sig=AOD64_0jNVFERTBBIBh21Uon1fyX9C3KCQ&ctype=110&video_id=CPWEyB1Jl9g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e1082]:
+                - generic [ref=e1086]:
+                  - img
+            - generic [ref=e1090]:
+              - generic [ref=e1091]:
+                - button "Google Chrome" [ref=e1095]
+                - generic [ref=e1098]:
+                  - link "Download Chrome to automatically browse with built-in privacy and security features" [ref=e1102]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CU0VCYr1IarXWLoqD0-kPz6q-uQz9jPqRiAGcs5uA5hRkEAEgAGDlkuiD2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjpDcsSioAwTIAwqqBNcBT9BHAHwqn5qC0pFNNNWR_XCZwu71WR0dhllwqi6VGYc6nMI4-_CsVKYAVLEFhAUYlUKnRMC7hIMuf_72Kl-TVFaBbv3RiEbGt5ppmYE3NqKnOoFRfh5KhenmsVmuy3Cgbbr5-UbF3pmbg3uuEx9ej_EgckPzv3lk-2FJStXAmSpdDTEEcxqNPU0fwMXLgGZ318dzlUlAyC5-1JTOWkBmWXC3yu8tkaprBGFJ5VJ7N6EJQ2oGVhnh80QJmUU4bi9N9WmcvTm1zy6UuSHEPZXxb_vA53D-O4KIBerAtPhRkgUJCBNoAXir1bMjoAahAYAH44nNIpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLQ1BXRXlCMUpsOWeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiQ-rDexriVA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQlqB7TImLqU_MgJF8gJjwHICcIBugtBCAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aXRwZXphYWHQCxLgCwGiDDViFwoVY29tLmdvb2dsZS5jaHJvbWUuaW9zahUKE2NvbS53YWxtYXJ0LmFuZHJvaWR4AIgBANIMAhAB2gwmCgsQoMPw4_7vibr7ARICAQMaDRjqwLT4USD43IHrgwVAAUoCEB-aDQESqg0CSU7IDQHSDYsDaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041Mjk1LjUwODc4MTNERU1BTkRHRU4vQjM0NjE0Njk4LjQzNTE2NDU2MTtkY190cmtfYWlkPTYyODUyMzIwOTtkY190cmtfY2lkPTI0NjYxMTkyNTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjQmZUYV9XVl9jUE5ILWxramNseDU5T3EySHU4cHY4M01xUUx1SWoyQUwtMnpoaEt2YVZXTFVVWUdQRUhIb19XM0pNX1FlVWw1RmxaX01kLVE7ZGNfcHViaWQ9Nj9nYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE5OTU3OTA0NDK4E____________wGIFAGwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMItY-x3sa4lQMVisE0Bx1PlS_HEAEYASAAEgJnvfD_BwE&num=1&cid=CAASwwHkaMO0QM10Y_Q1A78rgHLLdoyLpHSotGzucR3wURoufYoehafH9G8eOhif6C-Noe1Z-gX-4Rlxr081AvXBhdO2RjCRbhUD8JQCJ76ArXvw4uv80gy0QKJ4K_USJZHJ2UYfkByp2wY5oqdr6Egz1S8m7HMUoamvlG4agwTKM1tECKftHUV8ycnrc3NGNwfqunKK8Y0MMKTbIbdsQhGbULgXYePSeAMtflpGwJwmhqylKMulNDYmuWGXG4XJmRnTs4shmSk&ad_cpn=%5BCPN%5D&sig=AOD64_0jNVFERTBBIBh21Uon1fyX9C3KCQ&ctype=110&video_id=CPWEyB1Jl9g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1103]:
+                    - generic [ref=e1105]:
+                      - generic [ref=e1106]: Sponsored
+                      - text: ·
+                    - generic [ref=e1107]: Google Chrome
+                - button "My Ad Center" [ref=e1110]:
+                  - generic [ref=e1114]:
+                    - img
+              - generic [ref=e1120]:
+                - link "Watch" [ref=e1123]:
+                  - /url: /watch?v=CPWEyB1Jl9g
+                  - generic [ref=e1124]: Watch
+                - link "Download" [ref=e1130]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CU0VCYr1IarXWLoqD0-kPz6q-uQz9jPqRiAGcs5uA5hRkEAEgAGDlkuiD2A6CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABjpDcsSioAwTIAwqqBNcBT9BHAHwqn5qC0pFNNNWR_XCZwu71WR0dhllwqi6VGYc6nMI4-_CsVKYAVLEFhAUYlUKnRMC7hIMuf_72Kl-TVFaBbv3RiEbGt5ppmYE3NqKnOoFRfh5KhenmsVmuy3Cgbbr5-UbF3pmbg3uuEx9ej_EgckPzv3lk-2FJStXAmSpdDTEEcxqNPU0fwMXLgGZ318dzlUlAyC5-1JTOWkBmWXC3yu8tkaprBGFJ5VJ7N6EJQ2oGVhnh80QJmUU4bi9N9WmcvTm1zy6UuSHEPZXxb_vA53D-O4KIBerAtPhRkgUJCBNoAXir1bMjoAahAYAH44nNIpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLQ1BXRXlCMUpsOWeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiQ-rDexriVA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQlqB7TImLqU_MgJF8gJjwHICcIBugtBCAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aXRwZXphYWHQCxLgCwGiDDViFwoVY29tLmdvb2dsZS5jaHJvbWUuaW9zahUKE2NvbS53YWxtYXJ0LmFuZHJvaWR4AIgBANIMAhAB2gwmCgsQoMPw4_7vibr7ARICAQMaDRjqwLT4USD43IHrgwVAAUoCEB-aDQESqg0CSU7IDQHSDYsDaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041Mjk1LjUwODc4MTNERU1BTkRHRU4vQjM0NjE0Njk4LjQzNTE2NDU2MTtkY190cmtfYWlkPTYyODUyMzIwOTtkY190cmtfY2lkPTI0NjYxMTkyNTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjQmZUYV9XVl9jUE5ILWxramNseDU5T3EySHU4cHY4M01xUUx1SWoyQUwtMnpoaEt2YVZXTFVVWUdQRUhIb19XM0pNX1FlVWw1RmxaX01kLVE7ZGNfcHViaWQ9Nj9nYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE5OTU3OTA0NDK4E____________wGIFAGwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMItY-x3sa4lQMVisE0Bx1PlS_HEAEYASAAEgJnvfD_BwE&num=1&cid=CAASwwHkaMO0QM10Y_Q1A78rgHLLdoyLpHSotGzucR3wURoufYoehafH9G8eOhif6C-Noe1Z-gX-4Rlxr081AvXBhdO2RjCRbhUD8JQCJ76ArXvw4uv80gy0QKJ4K_USJZHJ2UYfkByp2wY5oqdr6Egz1S8m7HMUoamvlG4agwTKM1tECKftHUV8ycnrc3NGNwfqunKK8Y0MMKTbIbdsQhGbULgXYePSeAMtflpGwJwmhqylKMulNDYmuWGXG4XJmRnTs4shmSk&ad_cpn=%5BCPN%5D&sig=AOD64_0jNVFERTBBIBh21Uon1fyX9C3KCQ&ctype=110&video_id=CPWEyB1Jl9g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1131]: Download
+          - generic [ref=e1138] [cursor=pointer]:
+            - link [ref=e1139]:
+              - /url: /watch?v=kqFLQG484pg&list=RDkqFLQG484pg&start_radio=1&pp=oAcB
+              - generic [ref=e1145]:
+                - generic [ref=e1148]:
+                  - img
+                - generic [ref=e1149]: 3:54
+            - generic [ref=e1151]:
+              - button "Go to channel LatinHype" [ref=e1155]
+              - generic [ref=e1159]:
+                - heading "Lukas Graham - 7 Years" [level=3] [ref=e1160]:
+                  - link "Lukas Graham - 7 Years 3 minutes, 54 seconds" [ref=e1161]:
+                    - /url: /watch?v=kqFLQG484pg&list=RDkqFLQG484pg&start_radio=1&pp=oAcB
+                    - text: Lukas Graham - 7 Years
+                - generic [ref=e1163]:
+                  - group [ref=e1164]:
+                    - link "LatinHype" [ref=e1167]:
+                      - /url: /@LatinHype.
+                  - group [ref=e1168]:
+                    - generic [ref=e1169]: 149M views
+                    - generic [ref=e1170]: •
+                    - generic "3 years ago" [ref=e1171]
+              - button "More actions" [ref=e1174]:
+                - generic [ref=e1178]:
+                  - img
+          - generic [ref=e1185] [cursor=pointer]:
+            - link [ref=e1186]:
+              - /url: /watch?v=81W8sHUC0bw&list=RD81W8sHUC0bw&start_radio=1&pp=oAcB
+              - generic [ref=e1192]:
+                - generic [ref=e1195]:
+                  - img
+                - generic [ref=e1196]: 2:38
+            - generic [ref=e1198]:
+              - button "Go to channel RTX_RETRO" [ref=e1202]
+              - generic [ref=e1206]:
+                - heading "Sunflower - Post Malone, Swae Lee ( Marvel Spider-Man 2 )" [level=3] [ref=e1207]:
+                  - link "Sunflower - Post Malone, Swae Lee ( Marvel Spider-Man 2 ) 2 minutes, 38 seconds" [ref=e1208]:
+                    - /url: /watch?v=81W8sHUC0bw&list=RD81W8sHUC0bw&start_radio=1&pp=oAcB
+                    - text: Sunflower - Post Malone, Swae Lee ( Marvel Spider-Man 2 )
+                - generic [ref=e1210]:
+                  - group [ref=e1211]:
+                    - link "RTX_RETRO" [ref=e1214]:
+                      - /url: /@RetroRubix123
+                  - group [ref=e1215]:
+                    - generic [ref=e1216]: 1.9M views
+                    - generic [ref=e1217]: •
+                    - generic "6 months ago" [ref=e1218]
+              - button "More actions" [ref=e1221]:
+                - generic [ref=e1225]:
+                  - img
+          - generic [ref=e1232] [cursor=pointer]:
+            - link [ref=e1233]:
+              - /url: /watch?v=B7jymWH2wlw
+              - generic [ref=e1240]: 27:55
+            - generic [ref=e1242]:
+              - button "Go to channel Track.01" [ref=e1246]
+              - generic [ref=e1250]:
+                - heading "Alok & Alan Walker - Headlights (Lyrics) feat. KIDDO" [level=3] [ref=e1251]:
+                  - link "Alok & Alan Walker - Headlights (Lyrics) feat. KIDDO 27 minutes" [ref=e1252]:
+                    - /url: /watch?v=B7jymWH2wlw
+                    - text: Alok & Alan Walker - Headlights (Lyrics) feat. KIDDO
+                - generic [ref=e1254]:
+                  - group [ref=e1255]:
+                    - link "Track.01" [ref=e1258]:
+                      - /url: /@Track.01-p1i
+                  - group [ref=e1259]:
+                    - generic [ref=e1260]: 213K views
+                    - generic [ref=e1261]: •
+                    - generic "2 weeks ago" [ref=e1262]
+              - button "More actions" [ref=e1265]:
+                - generic [ref=e1269]:
+                  - img
+          - generic [ref=e1276] [cursor=pointer]:
+            - link [ref=e1277]:
+              - /url: /watch?v=qLRSxp11lEQ&list=RDqLRSxp11lEQ&start_radio=1&pp=oAcB
+              - generic [ref=e1283]:
+                - generic [ref=e1286]:
+                  - img
+                - generic [ref=e1287]: 4:40
+            - generic [ref=e1289]:
+              - button "Go to channel Jibon Krishna Das" [ref=e1293]
+              - generic [ref=e1297]:
+                - heading "FA9LA- Rehman Dakait Entry 🔥 Sher-e-Baloch | Dhurandhar | Balochi Theme Song" [level=3] [ref=e1298]:
+                  - link "FA9LA- Rehman Dakait Entry 🔥 Sher-e-Baloch | Dhurandhar | Balochi Theme Song 4 minutes, 40 seconds" [ref=e1299]:
+                    - /url: /watch?v=qLRSxp11lEQ&list=RDqLRSxp11lEQ&start_radio=1&pp=oAcB
+                    - text: FA9LA- Rehman Dakait Entry 🔥 Sher-e-Baloch | Dhurandhar | Balochi Theme Song
+                - generic [ref=e1301]:
+                  - group [ref=e1302]:
+                    - link "Jibon Krishna Das" [ref=e1305]:
+                      - /url: /channel/UCJPh_w1zKuYenzlgC9OgzkQ
+                      - text: Jibon Krishna Das
+                      - img [ref=e1308]:
+                        - generic [ref=e1310]:
+                          - img
+                  - group [ref=e1311]:
+                    - generic [ref=e1312]: 27M views
+                    - generic [ref=e1313]: •
+                    - generic "5 months ago" [ref=e1314]
+              - button "More actions" [ref=e1317]:
+                - generic [ref=e1321]:
+                  - img
+          - generic [ref=e1328] [cursor=pointer]:
+            - link [ref=e1329]:
+              - /url: /watch?v=sQtWPcAyL6g&list=RDsQtWPcAyL6g&start_radio=1&pp=oAcB
+              - generic [ref=e1335]:
+                - generic [ref=e1338]:
+                  - img
+                - generic [ref=e1339]: 4:08
+            - generic [ref=e1341]:
+              - button "Go to channel 7cloudsnation" [ref=e1345]
+              - generic [ref=e1349]:
+                - heading "Die With a Smile - Lady Gaga, Bruno Mars - (Lyrics)🎵" [level=3] [ref=e1350]:
+                  - link "Die With a Smile - Lady Gaga, Bruno Mars - (Lyrics)🎵 4 minutes, 8 seconds" [ref=e1351]:
+                    - /url: /watch?v=sQtWPcAyL6g&list=RDsQtWPcAyL6g&start_radio=1&pp=oAcB
+                    - text: Die With a Smile - Lady Gaga, Bruno Mars - (Lyrics)🎵
+                - generic [ref=e1353]:
+                  - group [ref=e1354]:
+                    - link "7cloudsnation" [ref=e1357]:
+                      - /url: /@7cloudsnation
+                  - group [ref=e1358]:
+                    - generic [ref=e1359]: 8.9M views
+                    - generic [ref=e1360]: •
+                    - generic "1 year ago" [ref=e1361]
+              - button "More actions" [ref=e1364]:
+                - generic [ref=e1368]:
+                  - img
+          - generic [ref=e1375] [cursor=pointer]:
+            - link [ref=e1376]:
+              - /url: /watch?v=f6COwmcIA3E&list=RDf6COwmcIA3E&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+              - generic [ref=e1382]:
+                - generic [ref=e1385]:
+                  - img
+                - generic [ref=e1386]: 15:31
+            - generic [ref=e1388]:
+              - button "Go to channel Kassia" [ref=e1392]
+              - generic [ref=e1396]:
+                - heading "Beethoven - Moonlight Sonata (Full) [by Kassia]" [level=3] [ref=e1397]:
+                  - link "Beethoven - Moonlight Sonata (Full) [by Kassia] 15 minutes" [ref=e1398]:
+                    - /url: /watch?v=f6COwmcIA3E&list=RDf6COwmcIA3E&start_radio=1&pp=oAcB0gcJCUwLAYcqIYzv
+                    - text: Beethoven - Moonlight Sonata (Full) [by Kassia]
+                - generic [ref=e1400]:
+                  - group [ref=e1401]:
+                    - link "Kassia" [ref=e1404]:
+                      - /url: /channel/UCPmCaKjzYF3pXYLfaRhacwA
+                      - text: Kassia
+                      - img [ref=e1407]:
+                        - generic [ref=e1409]:
+                          - img
+                  - group [ref=e1410]:
+                    - generic [ref=e1411]: 3.8M views
+                    - generic [ref=e1412]: •
+                    - generic "2 years ago" [ref=e1413]
+              - button "More actions" [ref=e1416]:
+                - generic [ref=e1420]:
+                  - img
+          - generic [ref=e1430] [cursor=pointer]:
+            - img [ref=e1437]:
+              - generic [ref=e1439]:
+                - img
+            - generic [ref=e1441]:
+              - generic [ref=e1442]:
+                - link "EMI starting at ₹38,422*." [ref=e1446]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CLKlnYr1IarXWLoqD0-kPz6q-uQzW2YaLiAGyjs67_hWwkB8QAiAAYOWS6IPYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHQi_aTA6kCHxYWP06NRj6oAwTIAwqqBNUBT9BHAHwqn5qC0pFNNNWR_XCZwu71WR0dhllwqi6VGYc6nMI4-_CsVKYAVLEFhAUYlUKnRMC7hIMuf_72Kl-TVFaBbv3RiEbGt5ppmYE3NqKnOoFRfh5KhenmsVmuy3Cgbbr5-UbF3pmbg3uuEx9ej_EgckPzv3lk-2FJStXAmSpdDTEEcxqNPU0fwMXLgGZ318dzlY-zCiCzHn65HH7GuJYaz4yoMG9tiX7QA4JxtTLeFfjd5dDDHqZrPvcKxstvzGOVnzWtTKGbmvMLDbf_dyxByXcpiAW6pZSZWJIFCQgTaAF40NCmbKAGboAHmPSJbJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiQ-rDexriVA2ABmgkzaHR0cHM6Ly93d3cuYm13aW5kaWEuY28uaW4vb2ZmZXJzL3Rlc3Rkcml2ZS9pWDFMV0IvsQkvjv9t-3LIFcgJAMgJigK6C0EIAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDCXZpdHBlemFhYdALEuALAdIMAhAB2gwlCgoQoObzsuLU4Y0yEgIBAxoNGLqllJlYIL-T_-TRBUABSgIQH5oNARKqDQJJTsgNAdIN5gRodHRwczovL2NsaWNrc2VydmUuZGFydHNlYXJjaC5uZXQvbGluay9jbGljaz8mZHNfYV9jaWQ9MjI3MTI1MzI4JmRzX2FfY2FpZD0yMzY3NTA4MTQwMiZkc19hX2FnaWQ9MTkzNzUzNzYyMjM5JmRzX2FfZmlpZD0mZHNfYV9saWQ9YXVkLTI0NzI3NzcxMzcxOTMmZHNfYV9leHRpZD0mJmRzX2VfYWRpZD04MTMyNDU5ODU3OTImZHNfZV9tYXRjaHR5cGU9JmRzX2VfZGV2aWNlPWMmZHNfZV9uZXR3b3JrPSYmZHNfdXJsX3Y9MiZkc19kZXN0X3VybD1odHRwczovL3d3dy5ibXdpbmRpYS5jby5pbi9vZmZlcnMvdGVzdGRyaXZlL2lYMUxXQi8_Ym13X2xlYWRzb3VyY2U9R29vZ2xlX2lYMV9TUF9EZW1hbmRfR2VuX1VLTCZNS0xfTEFMXzIwMjZfQ2FtcGFpZ24mdXRtX3NvdXJjZT1Hb29nbGVfaVgxX1NQX0RlbWFuZF9HZW5fVUtMJk1LTF9MQUxfMjAyNl9DYW1wYWlnbiZ1dG1fbWVkaXVtPUdvb2dsZV9pWDFfU1BfRGVtYW5kX0dlbl9VS0wmTUtMX0xBTF8yMDI2X0NhbXBhaWduJnV0bV9jYW1wYWlnbj1CTVdfaVgxX0gxX1NQX0RlbWFuZF9HZW5fVUtMJk1LTF9MQUxfQ2FtcGFpZ25fTWFyY2hfMjYmZ2Nsc3JjPWF3LmRzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY3NTA4MTQwMrgT____________AbAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRebKESrBSLRVLoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMItY-x3sa4lQMVisE0Bx1PlS_HEAEYAiAAEgL-F_D_BwE&num=2&cid=CAASwwHkaMO0QM10Y_Q1A78rgHLLdoyLpHSotGzucR3wURoufYoehafH9G8eOhif6C-Noe1Z-gX-4Rlxr081AvXBhdO2RjCRbhUD8JQCJ76ArXvw4uv80gy0QKJ4K_USJZHJ2UYfkByp2wY5oqdr6Egz1S8m7HMUoamvlG4agwTKM1tECKftHUV8ycnrc3NGNwfqunKK8Y0MMKTbIbdsQhGbULgXYePSeAMtflpGwJwmhqylKMulNDYmuWGXG4XJmRnTs4shmSk&sig=AOD64_0aDe97YnwS1uWPdipecYnrdN_4JQ&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - link "Drive your match with Flexible Down Payment and Assured Buyback on BMW Smart Finance." [ref=e1449]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CLKlnYr1IarXWLoqD0-kPz6q-uQzW2YaLiAGyjs67_hWwkB8QAiAAYOWS6IPYDoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHQi_aTA6kCHxYWP06NRj6oAwTIAwqqBNUBT9BHAHwqn5qC0pFNNNWR_XCZwu71WR0dhllwqi6VGYc6nMI4-_CsVKYAVLEFhAUYlUKnRMC7hIMuf_72Kl-TVFaBbv3RiEbGt5ppmYE3NqKnOoFRfh5KhenmsVmuy3Cgbbr5-UbF3pmbg3uuEx9ej_EgckPzv3lk-2FJStXAmSpdDTEEcxqNPU0fwMXLgGZ318dzlY-zCiCzHn65HH7GuJYaz4yoMG9tiX7QA4JxtTLeFfjd5dDDHqZrPvcKxstvzGOVnzWtTKGbmvMLDbf_dyxByXcpiAW6pZSZWJIFCQgTaAF40NCmbKAGboAHmPSJbJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiQ-rDexriVA2ABmgkzaHR0cHM6Ly93d3cuYm13aW5kaWEuY28uaW4vb2ZmZXJzL3Rlc3Rkcml2ZS9pWDFMV0IvsQkvjv9t-3LIFcgJAMgJigK6C0EIAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDCXZpdHBlemFhYdALEuALAdIMAhAB2gwlCgoQoObzsuLU4Y0yEgIBAxoNGLqllJlYIL-T_-TRBUABSgIQH5oNARKqDQJJTsgNAdIN5gRodHRwczovL2NsaWNrc2VydmUuZGFydHNlYXJjaC5uZXQvbGluay9jbGljaz8mZHNfYV9jaWQ9MjI3MTI1MzI4JmRzX2FfY2FpZD0yMzY3NTA4MTQwMiZkc19hX2FnaWQ9MTkzNzUzNzYyMjM5JmRzX2FfZmlpZD0mZHNfYV9saWQ9YXVkLTI0NzI3NzcxMzcxOTMmZHNfYV9leHRpZD0mJmRzX2VfYWRpZD04MTMyNDU5ODU3OTImZHNfZV9tYXRjaHR5cGU9JmRzX2VfZGV2aWNlPWMmZHNfZV9uZXR3b3JrPSYmZHNfdXJsX3Y9MiZkc19kZXN0X3VybD1odHRwczovL3d3dy5ibXdpbmRpYS5jby5pbi9vZmZlcnMvdGVzdGRyaXZlL2lYMUxXQi8_Ym13X2xlYWRzb3VyY2U9R29vZ2xlX2lYMV9TUF9EZW1hbmRfR2VuX1VLTCZNS0xfTEFMXzIwMjZfQ2FtcGFpZ24mdXRtX3NvdXJjZT1Hb29nbGVfaVgxX1NQX0RlbWFuZF9HZW5fVUtMJk1LTF9MQUxfMjAyNl9DYW1wYWlnbiZ1dG1fbWVkaXVtPUdvb2dsZV9pWDFfU1BfRGVtYW5kX0dlbl9VS0wmTUtMX0xBTF8yMDI2X0NhbXBhaWduJnV0bV9jYW1wYWlnbj1CTVdfaVgxX0gxX1NQX0RlbWFuZF9HZW5fVUtMJk1LTF9MQUxfQ2FtcGFpZ25fTWFyY2hfMjYmZ2Nsc3JjPWF3LmRzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY3NTA4MTQwMrgT____________AbAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRebKESrBSLRVLoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMItY-x3sa4lQMVisE0Bx1PlS_HEAEYAiAAEgL-F_D_BwE&num=2&cid=CAASwwHkaMO0QM10Y_Q1A78rgHLLdoyLpHSotGzucR3wURoufYoehafH9G8eOhif6C-Noe1Z-gX-4Rlxr081AvXBhdO2RjCRbhUD8JQCJ76ArXvw4uv80gy0QKJ4K_USJZHJ2UYfkByp2wY5oqdr6Egz1S8m7HMUoamvlG4agwTKM1tECKftHUV8ycnrc3NGNwfqunKK8Y0MMKTbIbdsQhGbULgXYePSeAMtflpGwJwmhqylKMulNDYmuWGXG4XJmRnTs4shmSk&sig=AOD64_0aDe97YnwS1uWPdipecYnrdN_4JQ&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e1450]:
+                  - generic [ref=e1452]:
+                    - generic [ref=e1453]: Sponsored
+                    - text: ·
+                  - generic [ref=e1454]: BMW India
+              - button "My Ad Center" [ref=e1457]:
+                - generic [ref=e1461]:
+                  - img
+          - generic [ref=e1468] [cursor=pointer]:
+            - link [ref=e1469]:
+              - /url: /watch?v=DKSongRW0RM&list=RDDKSongRW0RM&start_radio=1&pp=oAcB
+              - generic [ref=e1475]:
+                - generic [ref=e1478]:
+                  - img
+                - generic [ref=e1479]: 2:00
+            - generic [ref=e1481]:
+              - button "Go to channel Dark Dollar Secrets" [ref=e1485]
+              - generic [ref=e1489]:
+                - heading "Dominic Fike - Babydoll (Lyrics)" [level=3] [ref=e1490]:
+                  - link "Dominic Fike - Babydoll (Lyrics) 2 minutes" [ref=e1491]:
+                    - /url: /watch?v=DKSongRW0RM&list=RDDKSongRW0RM&start_radio=1&pp=oAcB
+                    - text: Dominic Fike - Babydoll (Lyrics)
+                - generic [ref=e1493]:
+                  - group [ref=e1494]:
+                    - link "Dark Dollar Secrets" [ref=e1497]:
+                      - /url: /@DarkDollarSecrets
+                  - group [ref=e1498]:
+                    - generic [ref=e1499]: 135K views
+                    - generic [ref=e1500]: •
+                    - generic "3 weeks ago" [ref=e1501]
+              - button "More actions" [ref=e1504]:
+                - generic [ref=e1508]:
+                  - img
+          - generic [ref=e1515] [cursor=pointer]:
+            - link [ref=e1516]:
+              - /url: /watch?v=qQzf-xzZO7M
+              - generic [ref=e1523]: 2:00:01
+            - generic [ref=e1525]:
+              - button "Go to channel Study Sonic Focus" [ref=e1529]
+              - generic [ref=e1533]:
+                - heading "Exam Study Music - 40Hz Gamma Binaural Beats, Brainwave Music for Improved Memory" [level=3] [ref=e1534]:
+                  - link "Exam Study Music - 40Hz Gamma Binaural Beats, Brainwave Music for Improved Memory 2 hours" [ref=e1535]:
+                    - /url: /watch?v=qQzf-xzZO7M
+                    - text: Exam Study Music - 40Hz Gamma Binaural Beats, Brainwave Music for Improved Memory
+                - generic [ref=e1537]:
+                  - group [ref=e1538]:
+                    - link "Study Sonic Focus" [ref=e1541]:
+                      - /url: /@StudySonicFocus
+                  - group [ref=e1542]:
+                    - generic [ref=e1543]: 16M views
+                    - generic [ref=e1544]: •
+                    - generic "2 years ago" [ref=e1545]
+              - button "More actions" [ref=e1548]:
+                - generic [ref=e1552]:
+                  - img
+          - generic [ref=e1559] [cursor=pointer]:
+            - link [ref=e1560]:
+              - /url: /watch?v=-7Zf96aYQYE&list=RD-7Zf96aYQYE&start_radio=1&pp=oAcB
+              - generic [ref=e1566]:
+                - generic [ref=e1569]:
+                  - img
+                - generic [ref=e1570]: 4:44
+            - generic [ref=e1572]:
+              - button "Go to channel Sing Pronunce Repeat / English with Lyrics" [ref=e1576]
+              - generic [ref=e1580]:
+                - heading "Skyfall – Adele | Lyrics & Pronunciation" [level=3] [ref=e1581]:
+                  - link "Skyfall – Adele | Lyrics & Pronunciation 4 minutes, 44 seconds" [ref=e1582]:
+                    - /url: /watch?v=-7Zf96aYQYE&list=RD-7Zf96aYQYE&start_radio=1&pp=oAcB
+                    - text: Skyfall – Adele | Lyrics & Pronunciation
+                - generic [ref=e1584]:
+                  - group [ref=e1585]:
+                    - link "Sing Pronunce Repeat / English with Lyrics" [ref=e1588]:
+                      - /url: /@SingPronunceRepeat
+                  - group [ref=e1589]:
+                    - generic [ref=e1590]: 733K views
+                    - generic [ref=e1591]: •
+                    - generic "4 months ago" [ref=e1592]
+              - button "More actions" [ref=e1595]:
+                - generic [ref=e1599]:
+                  - img
+          - generic [ref=e1606] [cursor=pointer]:
+            - link [ref=e1607]:
+              - /url: /watch?v=SQadcm_dwEM&list=RDSQadcm_dwEM&start_radio=1&pp=oAcB
+              - generic [ref=e1613]:
+                - generic [ref=e1616]:
+                  - img
+                - generic [ref=e1617]: 3:05
+            - generic [ref=e1619]:
+              - button "Go to channel Libera Official" [ref=e1623]
+              - generic [ref=e1627]:
+                - heading "Libera - Carol of the Bells" [level=3] [ref=e1628]:
+                  - link "Libera - Carol of the Bells 3 minutes, 5 seconds" [ref=e1629]:
+                    - /url: /watch?v=SQadcm_dwEM&list=RDSQadcm_dwEM&start_radio=1&pp=oAcB
+                    - text: Libera - Carol of the Bells
+                - generic [ref=e1631]:
+                  - group [ref=e1632]:
+                    - link "Libera Official" [ref=e1635]:
+                      - /url: /channel/UCd0Y5kNcb6DKSDyAkQXtMpg
+                      - text: Libera Official
+                      - img [ref=e1638]:
+                        - generic [ref=e1640]:
+                          - img
+                  - group [ref=e1641]:
+                    - generic [ref=e1642]: 42M views
+                    - generic [ref=e1643]: •
+                    - generic "6 years ago" [ref=e1644]
+              - button "More actions" [ref=e1647]:
+                - generic [ref=e1651]:
+                  - img
+    - text: •
